@@ -1,0 +1,36 @@
+id: 175
+slug: lac-brenet
+name: Lac Brenet
+country:
+- CH
+elevation_m: 1001.0
+outline:
+  eu_hydro:
+  - IW26001643
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/175.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_brenet_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_brenet_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 6.3169
+  - 46.6659
+  - 6.3313
+  - 46.6794

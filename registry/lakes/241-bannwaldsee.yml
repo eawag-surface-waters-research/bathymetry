@@ -1,0 +1,17 @@
+id: 241
+slug: bannwaldsee
+name: Bannwaldsee
+country:
+- DE
+elevation_m: 785.9
+outline:
+  eu_hydro:
+  - IW35015149
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/241.json
+  citation: null

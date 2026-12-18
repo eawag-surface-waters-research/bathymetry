@@ -1,0 +1,56 @@
+{
+  "id": 139,
+  "slug": "graeppelensee",
+  "name": "Gräppelensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1307.0,
+  "max_depth": 7.86,
+  "mean_depth": 3.7,
+  "area": 22821.0,
+  "volume": 84514.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.28756,
+    47.21145
+  ],
+  "bbox": [
+    9.2863,
+    47.2108,
+    9.2887,
+    47.2121
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/139/awe-sg.json",
+        "csv": "hypsometry/139/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 7.86,
+        "surface_area": 22821.0,
+        "volume": 84514.1,
+        "mean_depth": 3.7
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/139/outline.geojson"
+}

@@ -1,0 +1,16 @@
+id: 137
+slug: atzenholzweiher
+name: Atzenholzweiher
+country:
+- CH
+elevation_m: 529.0
+outline:
+  file: raw/outlines/datalakes/137.geojson
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/137.json
+  citation: Amt für Wasser und Energie St. Gallen

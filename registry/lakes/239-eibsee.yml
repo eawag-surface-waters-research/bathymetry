@@ -1,0 +1,17 @@
+id: 239
+slug: eibsee
+name: Eibsee
+country:
+- DE
+elevation_m: 972.7
+outline:
+  eu_hydro:
+  - IW35015086
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/239.json
+  citation: null

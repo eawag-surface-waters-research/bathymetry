@@ -1,0 +1,55 @@
+{
+  "id": 236,
+  "slug": "hopfensee",
+  "name": "Hopfensee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 783.8,
+  "max_depth": 10.5,
+  "mean_depth": 4.57,
+  "area": 1936995.6,
+  "volume": 8851428.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.66903,
+    47.59991
+  ],
+  "bbox": [
+    10.66031,
+    47.59161,
+    10.68245,
+    47.60822
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/236/unknown.json",
+        "csv": "hypsometry/236/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 10.5,
+        "surface_area": 1936995.6,
+        "volume": 8851428.2,
+        "mean_depth": 4.57
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/236/outline.geojson"
+}

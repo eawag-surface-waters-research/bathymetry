@@ -1,0 +1,55 @@
+{
+  "id": 201,
+  "slug": "lake-bled",
+  "name": "Lake Bled",
+  "aliases": [],
+  "country": [
+    "SI"
+  ],
+  "elevation": 475.0,
+  "max_depth": 30.0,
+  "mean_depth": 18.51,
+  "area": 1417008.0,
+  "volume": 26234092.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    14.09395,
+    46.36401
+  ],
+  "bbox": [
+    14.08206,
+    46.35837,
+    14.10842,
+    46.36956
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/201/unknown.json",
+        "csv": "hypsometry/201/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 30.0,
+        "surface_area": 1417008.0,
+        "volume": 26234092.0,
+        "mean_depth": 18.51
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/201/outline.geojson"
+}

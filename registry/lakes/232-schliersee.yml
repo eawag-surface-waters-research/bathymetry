@@ -1,0 +1,17 @@
+id: 232
+slug: schliersee
+name: Schliersee
+country:
+- DE
+elevation_m: 776.8
+outline:
+  eu_hydro:
+  - IW35015229
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/232.json
+  citation: null

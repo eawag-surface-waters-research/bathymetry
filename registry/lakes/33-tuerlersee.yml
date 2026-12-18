@@ -1,0 +1,19 @@
+id: 33
+slug: tuerlersee
+name: Türlersee
+aliases:
+- Tuerlersee
+country:
+- CH
+elevation_m: 643.0
+outline:
+  eu_hydro:
+  - IW26001237
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/33.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)

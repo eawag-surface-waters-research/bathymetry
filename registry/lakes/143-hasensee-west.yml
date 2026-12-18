@@ -1,0 +1,16 @@
+id: 143
+slug: hasensee-west
+name: Hasensee West
+country:
+- CH
+elevation_m: 435.0
+outline:
+  file: raw/outlines/datalakes/143.geojson
+datasets:
+- id: afu-tg
+  type: hypsometry
+  default: true
+  provider: afu-tg
+  format: datalakes
+  source: raw/hypsometry/datalakes/143.json
+  citation: Amt für Umwelt, Kanton Thurgau

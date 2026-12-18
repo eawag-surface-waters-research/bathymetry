@@ -1,0 +1,19 @@
+id: 11
+slug: huettwilersee
+name: Hüttwilersee
+aliases:
+- Huettwilersee
+country:
+- CH
+elevation_m: 434.0
+outline:
+  eu_hydro:
+  - IW26001358
+datasets:
+- id: afu-tg
+  type: hypsometry
+  default: true
+  provider: afu-tg
+  format: datalakes
+  source: raw/hypsometry/datalakes/11.json
+  citation: Amt für Umwelt, Kanton Thurgau

@@ -1,0 +1,19 @@
+id: 168
+slug: unterer-engisee
+name: Unterer Engisee
+aliases:
+- Aengiseen
+country:
+- CH
+elevation_m: 1990.0
+outline:
+  eu_hydro:
+  - IW26009805
+datasets:
+- id: afue-gl
+  type: hypsometry
+  default: true
+  provider: afue-gl
+  format: datalakes
+  source: raw/hypsometry/datalakes/168.json
+  citation: Amt für Umwelt und Energie, Kanton Glarus

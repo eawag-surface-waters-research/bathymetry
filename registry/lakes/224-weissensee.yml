@@ -1,0 +1,17 @@
+id: 224
+slug: weissensee
+name: Weissensee
+country:
+- DE
+elevation_m: 787.3
+outline:
+  eu_hydro:
+  - IW35000867
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/224.json
+  citation: null

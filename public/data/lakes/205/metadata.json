@@ -1,0 +1,58 @@
+{
+  "id": 205,
+  "slug": "attersee",
+  "name": "Attersee",
+  "aliases": [
+    "Attersee (Kammersee)"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 469.0,
+  "max_depth": 168.0,
+  "mean_depth": 86.6,
+  "area": 45873300.0,
+  "volume": 3972810333.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.54444,
+    47.86977
+  ],
+  "bbox": [
+    13.48336,
+    47.78906,
+    13.59475,
+    47.95051
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/205/gzuv-at.json",
+        "csv": "hypsometry/205/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 168.0,
+        "surface_area": 45873300.0,
+        "volume": 3972810333.0,
+        "mean_depth": 86.6
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/205/outline.geojson"
+}

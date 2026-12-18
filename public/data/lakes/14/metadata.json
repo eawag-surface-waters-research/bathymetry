@@ -1,0 +1,117 @@
+{
+  "id": 14,
+  "slug": "lake-maggiore",
+  "name": "Lake Maggiore",
+  "aliases": [
+    "Lago Maggiore"
+  ],
+  "country": [
+    "CH",
+    "IT"
+  ],
+  "elevation": 193.0,
+  "max_depth": 370.0,
+  "mean_depth": 178.61,
+  "area": 212520867.0,
+  "volume": 37958421329.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "dresti-fenocchi-2023",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.62678,
+    45.94266
+  ],
+  "bbox": [
+    8.48055,
+    45.70558,
+    8.86337,
+    46.17979
+  ],
+  "datasets": [
+    {
+      "id": "dresti-fenocchi-2023",
+      "type": "hypsometry",
+      "provider": {
+        "id": "dresti-fenocchi-2023",
+        "name": "Dresti & Fenocchi (2023)",
+        "url": "https://doi.org/10.5281/zenodo.7585971"
+      },
+      "citation": "Dresti, Claudia, & Fenocchi, Andrea. (2023). Lake Maggiore bathymetry [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7585971",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/14/dresti-fenocchi-2023.json",
+        "csv": "hypsometry/14/dresti-fenocchi-2023.csv"
+      },
+      "stats": {
+        "max_depth": 370.0,
+        "surface_area": 212520867.0,
+        "volume": 37958421329.0,
+        "mean_depth": 178.61
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_maggiore_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_maggiore_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.4823,
+        45.7223,
+        8.8661,
+        46.1791
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lagomaggiore/swissbathy3d_lagomaggiore_2056_5728.esriasciigrid.zip",
+          "size": 38847732
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lagomaggiore/swissbathy3d_lagomaggiore_2056_5728.xyz.zip",
+          "size": 74267182
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/14/outline.geojson"
+}

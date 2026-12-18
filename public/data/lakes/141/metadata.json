@@ -1,0 +1,56 @@
+{
+  "id": 141,
+  "slug": "voralpsee",
+  "name": "Voralpsee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1124.0,
+  "max_depth": 11.81,
+  "mean_depth": 7.96,
+  "area": 192507.0,
+  "volume": 1531791.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.37666,
+    47.15645
+  ],
+  "bbox": [
+    9.3721,
+    47.1536,
+    9.3801,
+    47.1591
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/141/awe-sg.json",
+        "csv": "hypsometry/141/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 11.81,
+        "surface_area": 192507.0,
+        "volume": 1531791.7,
+        "mean_depth": 7.96
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/141/outline.geojson"
+}

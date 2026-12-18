@@ -1,0 +1,56 @@
+{
+  "id": 184,
+  "slug": "lac-des-chavonnes",
+  "name": "Lac des Chavonnes",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1692.0,
+  "max_depth": 30.0,
+  "mean_depth": 11.23,
+  "area": 51346.0,
+  "volume": 576394.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "dge-vd"
+  ],
+  "centroid": [
+    7.08584,
+    46.33293
+  ],
+  "bbox": [
+    7.08381,
+    46.33197,
+    7.0881,
+    46.33409
+  ],
+  "datasets": [
+    {
+      "id": "dge-vd",
+      "type": "hypsometry",
+      "provider": {
+        "id": "dge-vd",
+        "name": "DGE, Canton of Vaud",
+        "url": null
+      },
+      "citation": "Direction générale de l'environnement, Canton de Vaud",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/184/dge-vd.json",
+        "csv": "hypsometry/184/dge-vd.csv"
+      },
+      "stats": {
+        "max_depth": 30.0,
+        "surface_area": 51346.0,
+        "volume": 576394.0,
+        "mean_depth": 11.23
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/184/outline.geojson"
+}

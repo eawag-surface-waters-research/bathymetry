@@ -1,0 +1,53 @@
+id: 5
+slug: lower-lake-zurich
+name: Lower Lake Zurich
+aliases:
+- Zürichsee
+country:
+- CH
+elevation_m: 406.0
+outline:
+  file: raw/outlines/datalakes/5.geojson
+datasets:
+- id: epfl-kiefer
+  type: hypsometry
+  default: true
+  provider: epfl-kiefer
+  format: datalakes
+  source: raw/hypsometry/datalakes/5.json
+  citation: Data sourced from Isabel Kiefer at EPFL.
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_zurich_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_zurich_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.5368
+  - 47.1917
+  - 8.9466
+  - 47.3663
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D (whole lake)
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zuerichsee/swissbathy3d_zuerichsee_2056_5728.esriasciigrid.zip
+    size: 189916775
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zuerichsee/swissbathy3d_zuerichsee_2056_5728.xyz.zip
+    size: 312581568

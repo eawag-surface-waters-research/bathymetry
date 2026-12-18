@@ -1,0 +1,20 @@
+id: 125
+slug: triebtenseewli
+name: Triebtenseewli
+aliases:
+- Triebtensee
+country:
+- CH
+elevation_m: 2365.0
+outline:
+  eu_hydro:
+  - IW26001383
+datasets:
+- id: canton-bern
+  type: hypsometry
+  default: true
+  provider: canton-bern
+  format: datalakes
+  source: raw/hypsometry/datalakes/125.json
+  citation: Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements
+    by hand using echo sounding.

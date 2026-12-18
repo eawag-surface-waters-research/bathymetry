@@ -1,0 +1,116 @@
+{
+  "id": 12,
+  "slug": "lake-brienz",
+  "name": "Lake Brienz",
+  "aliases": [
+    "Brienzer See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 564.0,
+  "max_depth": 260.0,
+  "mean_depth": 177.37,
+  "area": 29094234.0,
+  "volume": 5160425587.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "eawag-swissbathy3d",
+    "swisstopo"
+  ],
+  "centroid": [
+    7.96483,
+    46.72289
+  ],
+  "bbox": [
+    7.88433,
+    46.68803,
+    8.04982,
+    46.75797
+  ],
+  "datasets": [
+    {
+      "id": "eawag-swissbathy3d",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-swissbathy3d",
+        "name": "Eawag (from swisstopo swissBATHY3D)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/12/eawag-swissbathy3d.json",
+        "csv": "hypsometry/12/eawag-swissbathy3d.csv"
+      },
+      "stats": {
+        "max_depth": 260.0,
+        "surface_area": 29094234.0,
+        "volume": 5160425587.0,
+        "mean_depth": 177.37
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_brienz_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_brienz_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        7.8844,
+        46.6884,
+        8.0488,
+        46.7572
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_brienzersee/swissbathy3d_brienzersee_2056_5728.esriasciigrid.zip",
+          "size": 129499470
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_brienzersee/swissbathy3d_brienzersee_2056_5728.xyz.zip",
+          "size": 186319535
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/12/outline.geojson"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 215,
+  "slug": "ossiacher-see",
+  "name": "Ossiacher See",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 501.0,
+  "max_depth": 51.0,
+  "mean_depth": 19.52,
+  "area": 10487676.0,
+  "volume": 204696860.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.96502,
+    46.6718
+  ],
+  "bbox": [
+    13.89171,
+    46.64846,
+    14.0195,
+    46.69515
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/215/gzuv-at.json",
+        "csv": "hypsometry/215/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 51.0,
+        "surface_area": 10487676.0,
+        "volume": 204696860.0,
+        "mean_depth": 19.52
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/215/outline.geojson"
+}

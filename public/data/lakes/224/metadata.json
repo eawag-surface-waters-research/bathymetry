@@ -1,0 +1,55 @@
+{
+  "id": 224,
+  "slug": "weissensee",
+  "name": "Weissensee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 787.3,
+  "max_depth": 24.8,
+  "mean_depth": 12.2,
+  "area": 1355663.4,
+  "volume": 16543372.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.6371,
+    47.57206
+  ],
+  "bbox": [
+    10.62443,
+    47.56743,
+    10.65359,
+    47.57672
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/224/unknown.json",
+        "csv": "hypsometry/224/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 24.8,
+        "surface_area": 1355663.4,
+        "volume": 16543372.1,
+        "mean_depth": 12.2
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/224/outline.geojson"
+}

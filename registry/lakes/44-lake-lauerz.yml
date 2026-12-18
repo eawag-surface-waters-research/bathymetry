@@ -1,0 +1,38 @@
+id: 44
+slug: lake-lauerz
+name: Lake Lauerz
+aliases:
+- Lauerzer See
+country:
+- CH
+elevation_m: 447.0
+outline:
+  eu_hydro:
+  - IW26001604
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/44.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_lauerz_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_lauerz_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.5845
+  - 47.027
+  - 8.6208
+  - 47.0444

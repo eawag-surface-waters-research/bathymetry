@@ -1,0 +1,58 @@
+{
+  "id": 169,
+  "slug": "vorder-schwendisee",
+  "name": "Vorder Schwendisee",
+  "aliases": [
+    "Schwendiseen"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1159.0,
+  "max_depth": 10.9,
+  "mean_depth": 5.91,
+  "area": 31250.0,
+  "volume": 184787.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.3313,
+    47.18724
+  ],
+  "bbox": [
+    9.32997,
+    47.18629,
+    9.33224,
+    47.18832
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/169/awe-sg.json",
+        "csv": "hypsometry/169/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 10.9,
+        "surface_area": 31250.0,
+        "volume": 184787.2,
+        "mean_depth": 5.91
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/169/outline.geojson"
+}

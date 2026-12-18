@@ -1,0 +1,116 @@
+{
+  "id": 27,
+  "slug": "lake-neuchatel",
+  "name": "Lake Neuchâtel",
+  "aliases": [
+    "Lac de Neuchatel"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 429.0,
+  "max_depth": 152.0,
+  "mean_depth": 63.84,
+  "area": 217537645.0,
+  "volume": 13888009425.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "eawag-swissbathy3d",
+    "swisstopo"
+  ],
+  "centroid": [
+    6.84284,
+    46.89757
+  ],
+  "bbox": [
+    6.63465,
+    46.78467,
+    7.04994,
+    47.01078
+  ],
+  "datasets": [
+    {
+      "id": "eawag-swissbathy3d",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-swissbathy3d",
+        "name": "Eawag (from swisstopo swissBATHY3D)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/27/eawag-swissbathy3d.json",
+        "csv": "hypsometry/27/eawag-swissbathy3d.csv"
+      },
+      "stats": {
+        "max_depth": 152.0,
+        "surface_area": 217537645.0,
+        "volume": 13888009425.0,
+        "mean_depth": 63.84
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_neuchatel_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_neuchatel_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        6.6355,
+        46.7845,
+        7.0491,
+        47.0095
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacneuchatel/swissbathy3d_lacneuchatel_2056_5728.esriasciigrid.zip",
+          "size": 723407650
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacneuchatel/swissbathy3d_lacneuchatel_2056_5728.xyz.zip",
+          "size": 1170719518
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/27/outline.geojson"
+}

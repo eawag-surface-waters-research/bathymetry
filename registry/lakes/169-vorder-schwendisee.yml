@@ -1,0 +1,19 @@
+id: 169
+slug: vorder-schwendisee
+name: Vorder Schwendisee
+aliases:
+- Schwendiseen
+country:
+- CH
+elevation_m: 1159.0
+outline:
+  eu_hydro:
+  - IW26009837
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/169.json
+  citation: Amt für Wasser und Energie, Kanton St. Gallen

@@ -1,0 +1,9 @@
+# Amplify response headers for /data/ (pipeline output in public/data).
+# No CORS header on purpose: scripts and local applications (Python, R, curl, ...) can download the
+# files, but JavaScript on other websites cannot fetch them. A 1 hour cache keeps data updates visible
+# soon after a deploy.
+customHeaders:
+  - pattern: "/data/**"
+    headers:
+      - key: Cache-Control
+        value: "public, max-age=3600"

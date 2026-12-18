@@ -1,0 +1,16 @@
+id: 166
+slug: oberer-engisee
+name: Oberer Engisee
+country:
+- CH
+elevation_m: 2013.0
+outline:
+  file: raw/outlines/datalakes/166.geojson
+datasets:
+- id: afue-gl
+  type: hypsometry
+  default: true
+  provider: afue-gl
+  format: datalakes
+  source: raw/hypsometry/datalakes/166.json
+  citation: Amt für Umwelt und Energie, Kanton Glarus

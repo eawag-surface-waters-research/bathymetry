@@ -1,0 +1,55 @@
+{
+  "id": 223,
+  "slug": "woerthsee",
+  "name": "Woerthsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 560.4,
+  "max_depth": 34.0,
+  "mean_depth": 14.95,
+  "area": 4182819.6,
+  "volume": 62523433.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.18062,
+    48.05877
+  ],
+  "bbox": [
+    11.16075,
+    48.0445,
+    11.20036,
+    48.0731
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/223/unknown.json",
+        "csv": "hypsometry/223/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 34.0,
+        "surface_area": 4182819.6,
+        "volume": 62523433.5,
+        "mean_depth": 14.95
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/223/outline.geojson"
+}

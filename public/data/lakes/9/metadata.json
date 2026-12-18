@@ -1,0 +1,87 @@
+{
+  "id": 9,
+  "slug": "oeschinensee",
+  "name": "Oeschinensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1578.0,
+  "max_depth": 56.0,
+  "mean_depth": 33.07,
+  "area": 1147078.5,
+  "volume": 37929121.5,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern",
+    "swisstopo"
+  ],
+  "centroid": [
+    7.7269,
+    46.49852
+  ],
+  "bbox": [
+    7.71534,
+    46.49425,
+    7.73701,
+    46.5027
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/9/canton-bern.json",
+        "csv": "hypsometry/9/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 56.0,
+        "surface_area": 1147078.5,
+        "volume": 37929121.5,
+        "mean_depth": 33.07
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_oeschinensee_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_oeschinensee_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        7.7146,
+        46.4941,
+        7.7365,
+        46.5023
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/9/outline.geojson"
+}

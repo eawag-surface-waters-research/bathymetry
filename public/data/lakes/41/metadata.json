@@ -1,0 +1,89 @@
+{
+  "id": 41,
+  "slug": "lake-st-moritz",
+  "name": "Lake St. Moritz",
+  "aliases": [
+    "Lej da S. Murezzan"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1768.0,
+  "max_depth": 44.0,
+  "mean_depth": 25.38,
+  "area": 780000.0,
+  "volume": 19800129.6,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": false,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    9.84634,
+    46.49352
+  ],
+  "bbox": [
+    9.83576,
+    46.48909,
+    9.85653,
+    46.49784
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/41/ribi-1975.json",
+        "csv": "hypsometry/41/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 44.0,
+        "surface_area": 780000.0,
+        "volume": 19800129.6,
+        "mean_depth": 25.38
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_stmoritz_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_stmoritz_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        9.8365,
+        46.4893,
+        9.8559,
+        46.4972
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/41/outline.geojson"
+}

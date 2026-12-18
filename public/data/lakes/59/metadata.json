@@ -1,0 +1,57 @@
+{
+  "id": 59,
+  "slug": "lake-garda",
+  "name": "Lake Garda",
+  "aliases": [
+    "Lago Di Garda"
+  ],
+  "country": [
+    "IT"
+  ],
+  "elevation": 65.0,
+  "max_depth": 350.0,
+  "mean_depth": 133.08,
+  "area": 367000000.0,
+  "volume": 48839800000.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.68578,
+    45.66224
+  ],
+  "bbox": [
+    10.51105,
+    45.43993,
+    10.87655,
+    45.88436
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/59/unknown.json",
+        "csv": "hypsometry/59/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 350.0,
+        "surface_area": 367000000.0,
+        "volume": 48839800000.0,
+        "mean_depth": 133.08
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/59/outline.geojson"
+}

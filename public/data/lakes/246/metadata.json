@@ -1,0 +1,57 @@
+{
+  "id": 246,
+  "slug": "lake-aiguebelette",
+  "name": "Lake Aiguebelette",
+  "aliases": [
+    "Lac d'Aiguebelette"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 373.0,
+  "max_depth": 70.0,
+  "mean_depth": 31.85,
+  "area": 5176420.0,
+  "volume": 164864102.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    5.8006,
+    45.55757
+  ],
+  "bbox": [
+    5.77564,
+    45.53898,
+    5.81264,
+    45.57592
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/246/unknown.json",
+        "csv": "hypsometry/246/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 70.0,
+        "surface_area": 5176420.0,
+        "volume": 164864102.0,
+        "mean_depth": 31.85
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/246/outline.geojson"
+}

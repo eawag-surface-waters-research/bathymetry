@@ -1,0 +1,33 @@
+id: 45
+slug: rotsee
+name: Rotsee
+country:
+- CH
+elevation_m: 419.0
+outline:
+  eu_hydro:
+  - IW26001603
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/45.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_rotsee/swissbathy3d_rotsee_2056_5728.esriasciigrid.zip
+    size: 1557872
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_rotsee/swissbathy3d_rotsee_2056_5728.xyz.zip
+    size: 2141769

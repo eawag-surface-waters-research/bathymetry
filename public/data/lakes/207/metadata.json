@@ -1,0 +1,56 @@
+{
+  "id": 207,
+  "slug": "fuschlsee",
+  "name": "Fuschlsee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 664.0,
+  "max_depth": 66.0,
+  "mean_depth": 38.48,
+  "area": 2543080.0,
+  "volume": 97850012.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.28091,
+    47.80272
+  ],
+  "bbox": [
+    13.25109,
+    47.79206,
+    13.29938,
+    47.81329
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/207/gzuv-at.json",
+        "csv": "hypsometry/207/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 66.0,
+        "surface_area": 2543080.0,
+        "volume": 97850012.0,
+        "mean_depth": 38.48
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/207/outline.geojson"
+}

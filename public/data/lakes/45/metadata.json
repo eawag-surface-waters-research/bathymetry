@@ -1,0 +1,84 @@
+{
+  "id": 45,
+  "slug": "rotsee",
+  "name": "Rotsee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 419.0,
+  "max_depth": 16.0,
+  "mean_depth": 8.16,
+  "area": 467500.0,
+  "volume": 3814650.9,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.3134,
+    47.06929
+  ],
+  "bbox": [
+    8.30018,
+    47.06319,
+    8.32596,
+    47.07547
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/45/ribi-1975.json",
+        "csv": "hypsometry/45/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 16.0,
+        "surface_area": 467500.0,
+        "volume": 3814650.9,
+        "mean_depth": 8.16
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_rotsee/swissbathy3d_rotsee_2056_5728.esriasciigrid.zip",
+          "size": 1557872
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_rotsee/swissbathy3d_rotsee_2056_5728.xyz.zip",
+          "size": 2141769
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/45/outline.geojson"
+}

@@ -1,0 +1,16 @@
+id: 165
+slug: milchspueelersee
+name: Milchspüelersee
+country:
+- CH
+elevation_m: 2196.0
+outline:
+  file: raw/outlines/datalakes/165.geojson
+datasets:
+- id: afue-gl
+  type: hypsometry
+  default: true
+  provider: afue-gl
+  format: datalakes
+  source: raw/hypsometry/datalakes/165.json
+  citation: Amt für Umwelt und Energie, Kanton Glarus

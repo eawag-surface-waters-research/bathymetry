@@ -1,0 +1,19 @@
+id: 59
+slug: lake-garda
+name: Lake Garda
+aliases:
+- Lago Di Garda
+country:
+- IT
+elevation_m: 65.0
+outline:
+  eu_hydro:
+  - IW24002134
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/59.json
+  citation: null

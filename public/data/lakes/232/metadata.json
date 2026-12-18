@@ -1,0 +1,55 @@
+{
+  "id": 232,
+  "slug": "schliersee",
+  "name": "Schliersee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 776.8,
+  "max_depth": 40.7,
+  "mean_depth": 24.12,
+  "area": 2191757.6,
+  "volume": 52855378.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.86213,
+    47.72211
+  ],
+  "bbox": [
+    11.85234,
+    47.71093,
+    11.8708,
+    47.73376
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/232/unknown.json",
+        "csv": "hypsometry/232/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 40.7,
+        "surface_area": 2191757.6,
+        "volume": 52855378.4,
+        "mean_depth": 24.12
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/232/outline.geojson"
+}

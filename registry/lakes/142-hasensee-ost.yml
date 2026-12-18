@@ -1,0 +1,19 @@
+id: 142
+slug: hasensee-ost
+name: Hasensee Ost
+aliases:
+- Hasensee
+country:
+- CH
+elevation_m: 435.0
+outline:
+  eu_hydro:
+  - IW26001564
+datasets:
+- id: afu-tg
+  type: hypsometry
+  default: true
+  provider: afu-tg
+  format: datalakes
+  source: raw/hypsometry/datalakes/142.json
+  citation: Amt für Umwelt, Kanton Thurgau

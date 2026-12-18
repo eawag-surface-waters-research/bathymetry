@@ -1,0 +1,54 @@
+id: 38
+slug: lake-sils
+name: Lake Sils
+aliases:
+- Lej da Segl
+country:
+- CH
+elevation_m: 1797.0
+outline:
+  eu_hydro:
+  - IW35016644
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/38.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_sils_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_sils_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 9.7037
+  - 46.4067
+  - 9.7542
+  - 46.4339
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silsersee/swissbathy3d_silsersee_2056_5728.esriasciigrid.zip
+    size: 14442961
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silsersee/swissbathy3d_silsersee_2056_5728.xyz.zip
+    size: 19904059

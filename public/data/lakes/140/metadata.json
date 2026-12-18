@@ -1,0 +1,56 @@
+{
+  "id": 140,
+  "slug": "stadtweiher-wil",
+  "name": "Stadtweiher Wil",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 579.0,
+  "max_depth": 2.18,
+  "mean_depth": 1.06,
+  "area": 13425.0,
+  "volume": 14190.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.04772,
+    47.46754
+  ],
+  "bbox": [
+    9.04668,
+    47.46685,
+    9.04886,
+    47.46815
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/140/awe-sg.json",
+        "csv": "hypsometry/140/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 2.18,
+        "surface_area": 13425.0,
+        "volume": 14190.3,
+        "mean_depth": 1.06
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/140/outline.geojson"
+}

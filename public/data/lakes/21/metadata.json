@@ -1,0 +1,56 @@
+{
+  "id": 21,
+  "slug": "lago-ritom",
+  "name": "Lago Ritom",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1850.0,
+  "max_depth": 69.0,
+  "mean_depth": 34.72,
+  "area": 1441885.0,
+  "volume": 50063530.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.68804,
+    46.53987
+  ],
+  "bbox": [
+    8.67415,
+    46.53428,
+    8.70802,
+    46.54559
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/21/eawag-vector25.json",
+        "csv": "hypsometry/21/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 69.0,
+        "surface_area": 1441885.0,
+        "volume": 50063530.0,
+        "mean_depth": 34.72
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/21/outline.geojson"
+}

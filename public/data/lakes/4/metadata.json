@@ -1,0 +1,117 @@
+{
+  "id": 4,
+  "slug": "upper-lake-zurich",
+  "name": "Upper Lake Zurich",
+  "aliases": [
+    "Obersee",
+    "Zürichsee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 406.0,
+  "max_depth": 48.0,
+  "mean_depth": 19.6,
+  "area": 21691175.0,
+  "volume": 425235832.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "epfl-kiefer",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.84125,
+    47.2085
+  ],
+  "bbox": [
+    8.7932,
+    47.1917,
+    8.9466,
+    47.2254
+  ],
+  "datasets": [
+    {
+      "id": "epfl-kiefer",
+      "type": "hypsometry",
+      "provider": {
+        "id": "epfl-kiefer",
+        "name": "Isabel Kiefer, EPFL",
+        "url": null
+      },
+      "citation": "Data sourced from Isabel Kiefer at EPFL.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/4/epfl-kiefer.json",
+        "csv": "hypsometry/4/epfl-kiefer.csv"
+      },
+      "stats": {
+        "max_depth": 48.0,
+        "surface_area": 21691175.0,
+        "volume": 425235832.0,
+        "mean_depth": 19.6
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_zurich_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_zurich_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.5368,
+        47.1917,
+        8.9466,
+        47.3663
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D (whole lake)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zuerichsee/swissbathy3d_zuerichsee_2056_5728.esriasciigrid.zip",
+          "size": 189916775
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zuerichsee/swissbathy3d_zuerichsee_2056_5728.xyz.zip",
+          "size": 312581568
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/4/outline.geojson"
+}

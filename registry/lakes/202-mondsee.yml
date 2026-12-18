@@ -1,0 +1,17 @@
+id: 202
+slug: mondsee
+name: Mondsee
+country:
+- AT
+elevation_m: 481.0
+outline:
+  eu_hydro:
+  - IW35015360
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/202.json
+  citation: null

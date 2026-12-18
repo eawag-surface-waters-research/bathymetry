@@ -1,0 +1,19 @@
+id: 163
+slug: lago-di-sassolo
+name: Lago di Sassolo
+aliases:
+- Laghetti
+country:
+- CH
+elevation_m: 2074.0
+outline:
+  eu_hydro:
+  - IW24000738
+datasets:
+- id: spaas-ti
+  type: hypsometry
+  default: true
+  provider: spaas-ti
+  format: datalakes
+  source: raw/hypsometry/datalakes/163.json
+  citation: Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino

@@ -1,0 +1,19 @@
+id: 219
+slug: zeller
+name: Zeller
+aliases:
+- Zeller See
+country:
+- AT
+elevation_m: 750.0
+outline:
+  eu_hydro:
+  - IW35015047
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/219.json
+  citation: Gewasseruberwachung GZUV Osterreich

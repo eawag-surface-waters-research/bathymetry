@@ -1,0 +1,14 @@
+.lake-map { position: absolute; inset: 0; }
+.map-tooltip {
+  position: absolute; pointer-events: none; transform: translate(12px, -50%);
+  background: rgba(255, 255, 255, 0.95); border: 1px solid var(--line); border-radius: 4px;
+  padding: 3px 8px; font-size: 0.85rem; white-space: nowrap; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+.map-tooltip.depth { font-weight: 600; color: var(--water); }
+.basemap-switch {
+  position: absolute; left: 10px; top: 10px; display: flex; background: #fff; border-radius: 22px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); overflow: hidden;
+}
+.basemap-switch button { border: none; background: #fff; padding: 5px 10px; font-size: 0.8rem; }
+.basemap-switch button + button { border-left: 1px solid var(--line); }
+.basemap-switch button.active { background: #000; color: #fff; }

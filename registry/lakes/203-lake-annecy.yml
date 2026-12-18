@@ -1,0 +1,19 @@
+id: 203
+slug: lake-annecy
+name: Lake Annecy
+aliases:
+- Lac d'Annecy
+country:
+- FR
+elevation_m: 446.97
+outline:
+  eu_hydro:
+  - IW11003652
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/203.json
+  citation: null

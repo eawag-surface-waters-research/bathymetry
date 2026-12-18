@@ -1,0 +1,58 @@
+{
+  "id": 208,
+  "slug": "wolfgangsee",
+  "name": "Wolfgangsee",
+  "aliases": [
+    "Wolfgangsee (Abersee)"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 538.0,
+  "max_depth": 62.0,
+  "mean_depth": 26.5,
+  "area": 5256550.0,
+  "volume": 139303666.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.40305,
+    47.74575
+  ],
+  "bbox": [
+    13.3679,
+    47.71652,
+    13.48571,
+    47.77424
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/208/gzuv-at.json",
+        "csv": "hypsometry/208/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 62.0,
+        "surface_area": 5256550.0,
+        "volume": 139303666.0,
+        "mean_depth": 26.5
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/208/outline.geojson"
+}

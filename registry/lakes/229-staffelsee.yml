@@ -1,0 +1,17 @@
+id: 229
+slug: staffelsee
+name: Staffelsee
+country:
+- DE
+elevation_m: 648.6
+outline:
+  eu_hydro:
+  - IW35015207
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/229.json
+  citation: null

@@ -1,0 +1,17 @@
+id: 184
+slug: lac-des-chavonnes
+name: Lac des Chavonnes
+country:
+- CH
+elevation_m: 1692.0
+outline:
+  eu_hydro:
+  - IW11003210
+datasets:
+- id: dge-vd
+  type: hypsometry
+  default: true
+  provider: dge-vd
+  format: datalakes
+  source: raw/hypsometry/datalakes/184.json
+  citation: Direction générale de l'environnement, Canton de Vaud

@@ -1,0 +1,58 @@
+{
+  "id": 54,
+  "slug": "inkwilersee",
+  "name": "Inkwilersee",
+  "aliases": [
+    "Inkwiler See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 461.0,
+  "max_depth": 5.0,
+  "mean_depth": 2.14,
+  "area": 101618.9,
+  "volume": 217677.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.66315,
+    47.19843
+  ],
+  "bbox": [
+    7.6605,
+    47.19645,
+    7.66578,
+    47.20039
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/54/canton-bern.json",
+        "csv": "hypsometry/54/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 5.0,
+        "surface_area": 101618.9,
+        "volume": 217677.7,
+        "mean_depth": 2.14
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/54/outline.geojson"
+}

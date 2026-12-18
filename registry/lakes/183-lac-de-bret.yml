@@ -1,0 +1,17 @@
+id: 183
+slug: lac-de-bret
+name: Lac de Bret
+country:
+- CH
+elevation_m: 673.0
+outline:
+  eu_hydro:
+  - IW11003925
+datasets:
+- id: dge-vd
+  type: hypsometry
+  default: true
+  provider: dge-vd
+  format: datalakes
+  source: raw/hypsometry/datalakes/183.json
+  citation: Direction générale de l'environnement, Canton de Vaud

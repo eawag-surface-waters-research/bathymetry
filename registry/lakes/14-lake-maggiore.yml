@@ -1,0 +1,56 @@
+id: 14
+slug: lake-maggiore
+name: Lake Maggiore
+aliases:
+- Lago Maggiore
+country:
+- CH
+- IT
+elevation_m: 193.0
+outline:
+  eu_hydro:
+  - IW24000766
+datasets:
+- id: dresti-fenocchi-2023
+  type: hypsometry
+  default: true
+  provider: dresti-fenocchi-2023
+  format: datalakes
+  source: raw/hypsometry/datalakes/14.json
+  citation: Dresti, Claudia, & Fenocchi, Andrea. (2023). Lake Maggiore bathymetry [Data set]. Zenodo.
+    https://doi.org/10.5281/zenodo.7585971
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_maggiore_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_maggiore_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.4823
+  - 45.7223
+  - 8.8661
+  - 46.1791
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lagomaggiore/swissbathy3d_lagomaggiore_2056_5728.esriasciigrid.zip
+    size: 38847732
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lagomaggiore/swissbathy3d_lagomaggiore_2056_5728.xyz.zip
+    size: 74267182

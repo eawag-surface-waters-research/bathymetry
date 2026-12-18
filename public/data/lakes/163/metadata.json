@@ -1,0 +1,58 @@
+{
+  "id": 163,
+  "slug": "lago-di-sassolo",
+  "name": "Lago di Sassolo",
+  "aliases": [
+    "Laghetti"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2074.0,
+  "max_depth": 33.0,
+  "mean_depth": 10.74,
+  "area": 52755.0,
+  "volume": 566484.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "spaas-ti"
+  ],
+  "centroid": [
+    8.59287,
+    46.47639
+  ],
+  "bbox": [
+    8.59092,
+    46.47508,
+    8.59556,
+    46.47767
+  ],
+  "datasets": [
+    {
+      "id": "spaas-ti",
+      "type": "hypsometry",
+      "provider": {
+        "id": "spaas-ti",
+        "name": "SPAAS, Canton of Ticino",
+        "url": null
+      },
+      "citation": "Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/163/spaas-ti.json",
+        "csv": "hypsometry/163/spaas-ti.csv"
+      },
+      "stats": {
+        "max_depth": 33.0,
+        "surface_area": 52755.0,
+        "volume": 566484.1,
+        "mean_depth": 10.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/163/outline.geojson"
+}

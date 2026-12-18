@@ -1,0 +1,56 @@
+{
+  "id": 183,
+  "slug": "lac-de-bret",
+  "name": "Lac de Bret",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 673.0,
+  "max_depth": 20.0,
+  "mean_depth": 8.69,
+  "area": 496900.0,
+  "volume": 4317280.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "dge-vd"
+  ],
+  "centroid": [
+    6.77286,
+    46.51341
+  ],
+  "bbox": [
+    6.7684,
+    46.5064,
+    6.77861,
+    46.5209
+  ],
+  "datasets": [
+    {
+      "id": "dge-vd",
+      "type": "hypsometry",
+      "provider": {
+        "id": "dge-vd",
+        "name": "DGE, Canton of Vaud",
+        "url": null
+      },
+      "citation": "Direction générale de l'environnement, Canton de Vaud",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/183/dge-vd.json",
+        "csv": "hypsometry/183/dge-vd.csv"
+      },
+      "stats": {
+        "max_depth": 20.0,
+        "surface_area": 496900.0,
+        "volume": 4317280.0,
+        "mean_depth": 8.69
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/183/outline.geojson"
+}

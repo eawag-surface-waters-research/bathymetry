@@ -1,0 +1,58 @@
+{
+  "id": 135,
+  "slug": "stazersee",
+  "name": "Stazersee",
+  "aliases": [
+    "Lej da Staz"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1809.0,
+  "max_depth": 4.0,
+  "mean_depth": 2.48,
+  "area": 41629.0,
+  "volume": 103138.6,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ribi-1975"
+  ],
+  "centroid": [
+    9.86877,
+    46.49634
+  ],
+  "bbox": [
+    9.86668,
+    46.49543,
+    9.87046,
+    46.49722
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/135/ribi-1975.json",
+        "csv": "hypsometry/135/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 4.0,
+        "surface_area": 41629.0,
+        "volume": 103138.6,
+        "mean_depth": 2.48
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/135/outline.geojson"
+}

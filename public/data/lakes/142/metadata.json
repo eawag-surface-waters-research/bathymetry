@@ -1,0 +1,58 @@
+{
+  "id": 142,
+  "slug": "hasensee-ost",
+  "name": "Hasensee Ost",
+  "aliases": [
+    "Hasensee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 435.0,
+  "max_depth": 5.8,
+  "mean_depth": 3.59,
+  "area": 69750.0,
+  "volume": 250382.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afu-tg"
+  ],
+  "centroid": [
+    8.83152,
+    47.60736
+  ],
+  "bbox": [
+    8.82931,
+    47.60598,
+    8.83473,
+    47.60829
+  ],
+  "datasets": [
+    {
+      "id": "afu-tg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afu-tg",
+        "name": "AfU, Canton of Thurgau",
+        "url": null
+      },
+      "citation": "Amt für Umwelt, Kanton Thurgau",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/142/afu-tg.json",
+        "csv": "hypsometry/142/afu-tg.csv"
+      },
+      "stats": {
+        "max_depth": 5.8,
+        "surface_area": 69750.0,
+        "volume": 250382.3,
+        "mean_depth": 3.59
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/142/outline.geojson"
+}

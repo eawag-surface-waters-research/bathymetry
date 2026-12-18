@@ -1,0 +1,114 @@
+{
+  "id": 31,
+  "slug": "lake-lucerne-urnersee",
+  "name": "Lake Lucerne Urnersee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 434.0,
+  "max_depth": 200.0,
+  "mean_depth": 143.57,
+  "area": 21996000.0,
+  "volume": 3158072300.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.60111,
+    46.9426
+  ],
+  "bbox": [
+    8.5793,
+    46.8894,
+    8.6242,
+    46.9957
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/31/ribi-1975.json",
+        "csv": "hypsometry/31/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 200.0,
+        "surface_area": 21996000.0,
+        "volume": 3158072300.0,
+        "mean_depth": 143.57
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_lucerne_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_lucerne_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.2833,
+        46.8894,
+        8.6242,
+        47.0818
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D (whole lake)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_vierwaldstaettersee/swissbathy3d_vierwaldstaettersee_2056_5728.esriasciigrid.zip",
+          "size": 388921672
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_vierwaldstaettersee/swissbathy3d_vierwaldstaettersee_2056_5728.xyz.zip",
+          "size": 639033721
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/31/outline.geojson"
+}

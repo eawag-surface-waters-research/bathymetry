@@ -1,0 +1,17 @@
+id: 18
+slug: soppensee
+name: Soppensee
+country:
+- CH
+elevation_m: 596.0
+outline:
+  eu_hydro:
+  - IW26001219
+datasets:
+- id: unige-aphys
+  type: hypsometry
+  default: true
+  provider: unige-aphys
+  format: datalakes
+  source: raw/hypsometry/datalakes/18.json
+  citation: Aquatic Physics Group, University of Geneva

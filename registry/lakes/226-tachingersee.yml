@@ -1,0 +1,17 @@
+id: 226
+slug: tachingersee
+name: Tachingersee
+country:
+- DE
+elevation_m: 442.1
+outline:
+  eu_hydro:
+  - IW35015468
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/226.json
+  citation: null

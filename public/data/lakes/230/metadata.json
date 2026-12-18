@@ -1,0 +1,55 @@
+{
+  "id": 230,
+  "slug": "simssee",
+  "name": "Simssee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 470.1,
+  "max_depth": 21.55,
+  "mean_depth": 12.7,
+  "area": 6417683.2,
+  "volume": 81510853.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    12.23621,
+    47.87289
+  ],
+  "bbox": [
+    12.21104,
+    47.8527,
+    12.26738,
+    47.89311
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/230/unknown.json",
+        "csv": "hypsometry/230/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 21.55,
+        "surface_area": 6417683.2,
+        "volume": 81510853.0,
+        "mean_depth": 12.7
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/230/outline.geojson"
+}

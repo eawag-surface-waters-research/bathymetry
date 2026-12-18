@@ -1,0 +1,58 @@
+{
+  "id": 213,
+  "slug": "millstaetter-see",
+  "name": "Millstätter See",
+  "aliases": [
+    "Millstaetter See"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 588.0,
+  "max_depth": 140.0,
+  "mean_depth": 90.74,
+  "area": 13272896.0,
+  "volume": 1204395303.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.59433,
+    46.78972
+  ],
+  "bbox": [
+    13.50988,
+    46.76367,
+    13.6463,
+    46.81578
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/213/gzuv-at.json",
+        "csv": "hypsometry/213/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 140.0,
+        "surface_area": 13272896.0,
+        "volume": 1204395303.0,
+        "mean_depth": 90.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/213/outline.geojson"
+}

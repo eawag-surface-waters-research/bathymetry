@@ -1,0 +1,57 @@
+{
+  "id": 237,
+  "slug": "gruentensee",
+  "name": "Grüntensee",
+  "aliases": [
+    "Gruentensee"
+  ],
+  "country": [
+    "DE"
+  ],
+  "elevation": 876.0,
+  "max_depth": 11.15,
+  "mean_depth": 3.26,
+  "area": 1201355.8,
+  "volume": 3912783.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.44843,
+    47.61779
+  ],
+  "bbox": [
+    10.43863,
+    47.60846,
+    10.45953,
+    47.62682
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/237/unknown.json",
+        "csv": "hypsometry/237/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 11.15,
+        "surface_area": 1201355.8,
+        "volume": 3912783.1,
+        "mean_depth": 3.26
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/237/outline.geojson"
+}

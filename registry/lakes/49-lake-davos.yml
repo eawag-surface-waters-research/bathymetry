@@ -1,0 +1,19 @@
+id: 49
+slug: lake-davos
+name: Lake Davos
+aliases:
+- Davoser See
+country:
+- CH
+elevation_m: 1558.0
+outline:
+  eu_hydro:
+  - IW26009794
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/49.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)

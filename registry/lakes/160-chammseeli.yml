@@ -1,0 +1,16 @@
+id: 160
+slug: chammseeli
+name: Chammseeli
+country:
+- CH
+elevation_m: 2082.0
+outline:
+  file: raw/outlines/datalakes/160.geojson
+datasets:
+- id: afue-gl
+  type: hypsometry
+  default: true
+  provider: afue-gl
+  format: datalakes
+  source: raw/hypsometry/datalakes/160.json
+  citation: Amt für Umwelt und Energie, Kanton Glarus

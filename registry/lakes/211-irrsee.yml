@@ -1,0 +1,19 @@
+id: 211
+slug: irrsee
+name: Irrsee
+aliases:
+- Irrsee (Zeller See)
+country:
+- AT
+elevation_m: 553.0
+outline:
+  eu_hydro:
+  - IW35015422
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/211.json
+  citation: Gewasseruberwachung GZUV Osterreich

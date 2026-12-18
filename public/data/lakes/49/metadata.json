@@ -1,0 +1,58 @@
+{
+  "id": 49,
+  "slug": "lake-davos",
+  "name": "Lake Davos",
+  "aliases": [
+    "Davoser See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1558.0,
+  "max_depth": 54.0,
+  "mean_depth": 27.74,
+  "area": 560145.0,
+  "volume": 15540614.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    9.85421,
+    46.81983
+  ],
+  "bbox": [
+    9.84555,
+    46.81484,
+    9.8602,
+    46.82498
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/49/eawag-vector25.json",
+        "csv": "hypsometry/49/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 54.0,
+        "surface_area": 560145.0,
+        "volume": 15540614.0,
+        "mean_depth": 27.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/49/outline.geojson"
+}

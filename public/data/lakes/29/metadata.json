@@ -1,0 +1,116 @@
+{
+  "id": 29,
+  "slug": "lake-sarnen",
+  "name": "Lake Sarnen",
+  "aliases": [
+    "Sarnersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 469.0,
+  "max_depth": 51.0,
+  "mean_depth": 33.65,
+  "area": 7146950.0,
+  "volume": 240524724.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.2163,
+    46.86767
+  ],
+  "bbox": [
+    8.18894,
+    46.84545,
+    8.24393,
+    46.88977
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/29/ribi-1975.json",
+        "csv": "hypsometry/29/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 51.0,
+        "surface_area": 7146950.0,
+        "volume": 240524724.0,
+        "mean_depth": 33.65
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_sarnen_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_sarnen_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.1894,
+        46.846,
+        8.2436,
+        46.8902
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_sarnersee/swissbathy3d_sarnersee_2056_5728.esriasciigrid.zip",
+          "size": 22970932
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_sarnersee/swissbathy3d_sarnersee_2056_5728.xyz.zip",
+          "size": 37823495
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/29/outline.geojson"
+}

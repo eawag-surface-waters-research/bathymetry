@@ -1,0 +1,20 @@
+id: 221
+slug: lago-di-como
+name: Lago di Como
+aliases:
+- Lake Como
+- Lario
+country:
+- IT
+elevation_m: 198.0
+outline:
+  eu_hydro:
+  - IW24002337
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/221.json
+  citation: null

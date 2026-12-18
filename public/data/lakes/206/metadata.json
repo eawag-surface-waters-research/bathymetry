@@ -1,0 +1,56 @@
+{
+  "id": 206,
+  "slug": "faaker-see",
+  "name": "Faaker See",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 554.0,
+  "max_depth": 29.0,
+  "mean_depth": 16.26,
+  "area": 2166978.0,
+  "volume": 35241285.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.92294,
+    46.57639
+  ],
+  "bbox": [
+    13.91202,
+    46.56644,
+    13.93476,
+    46.58607
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/206/gzuv-at.json",
+        "csv": "hypsometry/206/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 29.0,
+        "surface_area": 2166978.0,
+        "volume": 35241285.0,
+        "mean_depth": 16.26
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/206/outline.geojson"
+}

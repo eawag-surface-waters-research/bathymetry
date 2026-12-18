@@ -1,0 +1,17 @@
+id: 147
+slug: egelsee
+name: Egelsee
+country:
+- CH
+elevation_m: 494.0
+outline:
+  eu_hydro:
+  - IW26001235
+datasets:
+- id: awel-zh
+  type: hypsometry
+  default: true
+  provider: awel-zh
+  format: datalakes
+  source: raw/hypsometry/datalakes/147.json
+  citation: Amt für Abfall, Wasser, Energie und Luft, Kanton Zürich

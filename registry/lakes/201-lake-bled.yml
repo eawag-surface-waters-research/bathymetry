@@ -1,0 +1,17 @@
+id: 201
+slug: lake-bled
+name: Lake Bled
+country:
+- SI
+elevation_m: 475.0
+outline:
+  eu_hydro:
+  - IW35014571
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/201.json
+  citation: null

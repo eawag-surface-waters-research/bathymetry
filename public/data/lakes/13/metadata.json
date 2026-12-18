@@ -1,0 +1,56 @@
+{
+  "id": 13,
+  "slug": "lago-di-vogorno",
+  "name": "Lago di Vogorno",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 470.0,
+  "max_depth": 204.0,
+  "mean_depth": 62.18,
+  "area": 1671166.0,
+  "volume": 103920590.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.85763,
+    46.21765
+  ],
+  "bbox": [
+    8.8427,
+    46.196,
+    8.8642,
+    46.2394
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/13/eawag-vector25.json",
+        "csv": "hypsometry/13/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 204.0,
+        "surface_area": 1671166.0,
+        "volume": 103920590.0,
+        "mean_depth": 62.18
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/13/outline.geojson"
+}

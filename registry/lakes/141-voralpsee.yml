@@ -1,0 +1,16 @@
+id: 141
+slug: voralpsee
+name: Voralpsee
+country:
+- CH
+elevation_m: 1124.0
+outline:
+  file: raw/outlines/datalakes/141.geojson
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/141.json
+  citation: Amt für Wasser und Energie St. Gallen

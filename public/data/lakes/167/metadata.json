@@ -1,0 +1,56 @@
+{
+  "id": 167,
+  "slug": "schlossweiher",
+  "name": "Schlossweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 548.0,
+  "max_depth": 3.4,
+  "mean_depth": 1.28,
+  "area": 41700.0,
+  "volume": 53416.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.46239,
+    47.46205
+  ],
+  "bbox": [
+    9.4598,
+    47.4611,
+    9.4648,
+    47.463
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/167/awe-sg.json",
+        "csv": "hypsometry/167/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 3.4,
+        "surface_area": 41700.0,
+        "volume": 53416.3,
+        "mean_depth": 1.28
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/167/outline.geojson"
+}

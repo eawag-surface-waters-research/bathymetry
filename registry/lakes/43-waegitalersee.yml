@@ -1,0 +1,19 @@
+id: 43
+slug: waegitalersee
+name: Wägitalersee
+aliases:
+- Waegitaler See
+country:
+- CH
+elevation_m: 900.0
+outline:
+  eu_hydro:
+  - IW26001607
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/43.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)

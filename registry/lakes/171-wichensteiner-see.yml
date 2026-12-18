@@ -1,0 +1,17 @@
+id: 171
+slug: wichensteiner-see
+name: Wichensteiner See
+country:
+- CH
+elevation_m: 420.0
+outline:
+  eu_hydro:
+  - IW26005984
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/171.json
+  citation: Amt für Wasser und Energie, Kanton St. Gallen

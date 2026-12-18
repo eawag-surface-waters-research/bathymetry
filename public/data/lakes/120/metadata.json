@@ -1,0 +1,56 @@
+{
+  "id": 120,
+  "slug": "siselenweiher",
+  "name": "Siselenweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 439.0,
+  "max_depth": 4.0,
+  "mean_depth": 1.47,
+  "area": 5408.1,
+  "volume": 7926.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.2052,
+    47.02735
+  ],
+  "bbox": [
+    7.2042,
+    47.0268,
+    7.2057,
+    47.0278
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/120/canton-bern.json",
+        "csv": "hypsometry/120/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 4.0,
+        "surface_area": 5408.1,
+        "volume": 7926.2,
+        "mean_depth": 1.47
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/120/outline.geojson"
+}

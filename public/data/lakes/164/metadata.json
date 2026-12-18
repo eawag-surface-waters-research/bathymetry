@@ -1,0 +1,58 @@
+{
+  "id": 164,
+  "slug": "lago-superiore",
+  "name": "Lago Superiore",
+  "aliases": [
+    "Laghetti"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2128.0,
+  "max_depth": 29.0,
+  "mean_depth": 12.58,
+  "area": 78505.0,
+  "volume": 987632.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "spaas-ti"
+  ],
+  "centroid": [
+    8.58441,
+    46.4757
+  ],
+  "bbox": [
+    8.58241,
+    46.47398,
+    8.58831,
+    46.47725
+  ],
+  "datasets": [
+    {
+      "id": "spaas-ti",
+      "type": "hypsometry",
+      "provider": {
+        "id": "spaas-ti",
+        "name": "SPAAS, Canton of Ticino",
+        "url": null
+      },
+      "citation": "Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/164/spaas-ti.json",
+        "csv": "hypsometry/164/spaas-ti.csv"
+      },
+      "stats": {
+        "max_depth": 29.0,
+        "surface_area": 78505.0,
+        "volume": 987632.2,
+        "mean_depth": 12.58
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/164/outline.geojson"
+}

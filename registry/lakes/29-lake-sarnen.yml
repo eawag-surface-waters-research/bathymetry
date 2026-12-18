@@ -1,0 +1,54 @@
+id: 29
+slug: lake-sarnen
+name: Lake Sarnen
+aliases:
+- Sarnersee
+country:
+- CH
+elevation_m: 469.0
+outline:
+  eu_hydro:
+  - IW26000074
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/29.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_sarnen_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_sarnen_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.1894
+  - 46.846
+  - 8.2436
+  - 46.8902
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_sarnersee/swissbathy3d_sarnersee_2056_5728.esriasciigrid.zip
+    size: 22970932
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_sarnersee/swissbathy3d_sarnersee_2056_5728.xyz.zip
+    size: 37823495

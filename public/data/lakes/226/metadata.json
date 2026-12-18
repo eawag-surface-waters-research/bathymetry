@@ -1,0 +1,55 @@
+{
+  "id": 226,
+  "slug": "tachingersee",
+  "name": "Tachingersee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 442.1,
+  "max_depth": 27.1,
+  "mean_depth": 12.44,
+  "area": 8812051.5,
+  "volume": 109578135.9,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    12.74991,
+    47.95401
+  ],
+  "bbox": [
+    12.73354,
+    47.91984,
+    12.80772,
+    47.98814
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/226/unknown.json",
+        "csv": "hypsometry/226/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 27.1,
+        "surface_area": 8812051.5,
+        "volume": 109578135.9,
+        "mean_depth": 12.44
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/226/outline.geojson"
+}

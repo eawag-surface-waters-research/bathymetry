@@ -1,0 +1,18 @@
+id: 93
+slug: grimselsee
+name: Grimselsee
+country:
+- CH
+elevation_m: 1909.0
+outline:
+  eu_hydro:
+  - IW26001382
+datasets:
+- id: canton-bern
+  type: hypsometry
+  default: true
+  provider: canton-bern
+  format: datalakes
+  source: raw/hypsometry/datalakes/93.json
+  citation: Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements
+    by hand using echo sounding.

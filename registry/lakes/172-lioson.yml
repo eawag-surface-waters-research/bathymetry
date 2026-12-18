@@ -1,0 +1,19 @@
+id: 172
+slug: lioson
+name: Lioson
+aliases:
+- Lac Lioson
+country:
+- CH
+elevation_m: 1848.0
+outline:
+  eu_hydro:
+  - IW26001636
+datasets:
+- id: dge-vd
+  type: hypsometry
+  default: true
+  provider: dge-vd
+  format: datalakes
+  source: raw/hypsometry/datalakes/172.json
+  citation: Direction générale de l'environnement, Canton de Vaud

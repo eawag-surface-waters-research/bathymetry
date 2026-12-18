@@ -1,0 +1,17 @@
+id: 236
+slug: hopfensee
+name: Hopfensee
+country:
+- DE
+elevation_m: 783.8
+outline:
+  eu_hydro:
+  - IW35015142
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/236.json
+  citation: null

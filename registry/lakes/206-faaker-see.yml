@@ -1,0 +1,17 @@
+id: 206
+slug: faaker-see
+name: Faaker See
+country:
+- AT
+elevation_m: 554.0
+outline:
+  eu_hydro:
+  - IW35014622
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/206.json
+  citation: Gewasseruberwachung GZUV Osterreich

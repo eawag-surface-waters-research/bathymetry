@@ -1,0 +1,20 @@
+id: 208
+slug: wolfgangsee
+name: Wolfgangsee
+aliases:
+- Wolfgangsee (Abersee)
+country:
+- AT
+elevation_m: 538.0
+outline:
+  eu_hydro:
+  - IW35015288
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/208.json
+  citation: Gewasseruberwachung GZUV Osterreich
+review: 'outline area 13.14 km2 but hypsometry surface area 5.26 km2: check the hypsometry data'

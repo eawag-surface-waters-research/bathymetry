@@ -1,0 +1,58 @@
+{
+  "id": 117,
+  "slug": "saegistalsee",
+  "name": "Sägistalsee",
+  "aliases": [
+    "Saegistalsee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1935.0,
+  "max_depth": 9.4,
+  "mean_depth": 6.46,
+  "area": 72537.8,
+  "volume": 468402.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.97619,
+    46.67988
+  ],
+  "bbox": [
+    7.97435,
+    46.67836,
+    7.97836,
+    46.68165
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/117/canton-bern.json",
+        "csv": "hypsometry/117/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 9.4,
+        "surface_area": 72537.8,
+        "volume": 468402.8,
+        "mean_depth": 6.46
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/117/outline.geojson"
+}

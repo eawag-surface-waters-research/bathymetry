@@ -1,0 +1,16 @@
+id: 139
+slug: graeppelensee
+name: Gräppelensee
+country:
+- CH
+elevation_m: 1307.0
+outline:
+  file: raw/outlines/datalakes/139.geojson
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/139.json
+  citation: Amt für Wasser und Energie St. Gallen

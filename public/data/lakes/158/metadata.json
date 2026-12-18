@@ -1,0 +1,56 @@
+{
+  "id": 158,
+  "slug": "bettenauer-weiher",
+  "name": "Bettenauer Weiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 586.0,
+  "max_depth": 1.9,
+  "mean_depth": 0.84,
+  "area": 79043.0,
+  "volume": 66594.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.10216,
+    47.42973
+  ],
+  "bbox": [
+    9.09886,
+    47.42828,
+    9.10678,
+    47.43112
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/158/awe-sg.json",
+        "csv": "hypsometry/158/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 1.9,
+        "surface_area": 79043.0,
+        "volume": 66594.1,
+        "mean_depth": 0.84
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/158/outline.geojson"
+}

@@ -1,0 +1,58 @@
+{
+  "id": 11,
+  "slug": "huettwilersee",
+  "name": "Hüttwilersee",
+  "aliases": [
+    "Huettwilersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 434.0,
+  "max_depth": 15.0,
+  "mean_depth": 7.74,
+  "area": 346170.0,
+  "volume": 2679999.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afu-tg"
+  ],
+  "centroid": [
+    8.84367,
+    47.61055
+  ],
+  "bbox": [
+    8.83291,
+    47.60687,
+    8.84754,
+    47.61395
+  ],
+  "datasets": [
+    {
+      "id": "afu-tg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afu-tg",
+        "name": "AfU, Canton of Thurgau",
+        "url": null
+      },
+      "citation": "Amt für Umwelt, Kanton Thurgau",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/11/afu-tg.json",
+        "csv": "hypsometry/11/afu-tg.csv"
+      },
+      "stats": {
+        "max_depth": 15.0,
+        "surface_area": 346170.0,
+        "volume": 2679999.1,
+        "mean_depth": 7.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/11/outline.geojson"
+}

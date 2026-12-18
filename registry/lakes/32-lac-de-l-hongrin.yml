@@ -1,0 +1,17 @@
+id: 32
+slug: lac-de-l-hongrin
+name: Lac de l'Hongrin
+country:
+- CH
+elevation_m: 1250.0
+outline:
+  eu_hydro:
+  - IW26001620
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/32.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)

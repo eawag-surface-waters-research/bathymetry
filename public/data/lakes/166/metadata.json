@@ -1,0 +1,56 @@
+{
+  "id": 166,
+  "slug": "oberer-engisee",
+  "name": "Oberer Engisee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2013.0,
+  "max_depth": 3.9,
+  "mean_depth": 1.74,
+  "area": 11917.0,
+  "volume": 20775.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afue-gl"
+  ],
+  "centroid": [
+    9.07755,
+    46.93105
+  ],
+  "bbox": [
+    9.0755,
+    46.9305,
+    9.0785,
+    46.9315
+  ],
+  "datasets": [
+    {
+      "id": "afue-gl",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afue-gl",
+        "name": "AFU, Canton of Glarus",
+        "url": null
+      },
+      "citation": "Amt für Umwelt und Energie, Kanton Glarus",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/166/afue-gl.json",
+        "csv": "hypsometry/166/afue-gl.csv"
+      },
+      "stats": {
+        "max_depth": 3.9,
+        "surface_area": 11917.0,
+        "volume": 20775.7,
+        "mean_depth": 1.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/166/outline.geojson"
+}

@@ -1,0 +1,16 @@
+id: 157
+slug: berglimattsee
+name: Berglimattsee
+country:
+- CH
+elevation_m: 2158.0
+outline:
+  file: raw/outlines/datalakes/157.geojson
+datasets:
+- id: afue-gl
+  type: hypsometry
+  default: true
+  provider: afue-gl
+  format: datalakes
+  source: raw/hypsometry/datalakes/157.json
+  citation: Amt für Umwelt und Energie, Kanton Glarus

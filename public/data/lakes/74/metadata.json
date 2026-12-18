@@ -1,0 +1,56 @@
+{
+  "id": 74,
+  "slug": "baggersee-kiesen",
+  "name": "Baggersee Kiesen",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 539.0,
+  "max_depth": 4.6,
+  "mean_depth": 2.09,
+  "area": 6144.1,
+  "volume": 12830.6,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.5773,
+    46.79885
+  ],
+  "bbox": [
+    7.5763,
+    46.7984,
+    7.5789,
+    46.7992
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/74/canton-bern.json",
+        "csv": "hypsometry/74/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 4.6,
+        "surface_area": 6144.1,
+        "volume": 12830.6,
+        "mean_depth": 2.09
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/74/outline.geojson"
+}

@@ -1,0 +1,116 @@
+{
+  "id": 16,
+  "slug": "lake-thun",
+  "name": "Lake Thun",
+  "aliases": [
+    "Thuner See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 558.0,
+  "max_depth": 215.0,
+  "mean_depth": 134.21,
+  "area": 48067979.0,
+  "volume": 6451038340.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "swisstopo",
+    "wirth-2013"
+  ],
+  "centroid": [
+    7.69903,
+    46.69958
+  ],
+  "bbox": [
+    7.62806,
+    46.65443,
+    7.83076,
+    46.74621
+  ],
+  "datasets": [
+    {
+      "id": "wirth-2013",
+      "type": "hypsometry",
+      "provider": {
+        "id": "wirth-2013",
+        "name": "Wirth et al. (2013)",
+        "url": null
+      },
+      "citation": "Based on data measured by Wirth et al., 2013 Holocene flood frequency across the Central Alps...",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/16/wirth-2013.json",
+        "csv": "hypsometry/16/wirth-2013.csv"
+      },
+      "stats": {
+        "max_depth": 215.0,
+        "surface_area": 48067979.0,
+        "volume": 6451038340.0,
+        "mean_depth": 134.21
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_thun_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_thun_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        7.6277,
+        46.6552,
+        7.8304,
+        46.7468
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_thunersee/swissbathy3d_thunersee_2056_5728.esriasciigrid.zip",
+          "size": 162868027
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_thunersee/swissbathy3d_thunersee_2056_5728.xyz.zip",
+          "size": 279706911
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/16/outline.geojson"
+}

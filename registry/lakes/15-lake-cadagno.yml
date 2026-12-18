@@ -1,0 +1,19 @@
+id: 15
+slug: lake-cadagno
+name: Lake Cadagno
+aliases:
+- Lago Cadagno
+country:
+- CH
+elevation_m: 1921.0
+outline:
+  eu_hydro:
+  - IW24000598
+datasets:
+- id: eawag-swissbathy3d
+  type: hypsometry
+  default: true
+  provider: eawag-swissbathy3d
+  format: datalakes
+  source: raw/hypsometry/datalakes/15.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)

@@ -1,0 +1,19 @@
+id: 246
+slug: lake-aiguebelette
+name: Lake Aiguebelette
+aliases:
+- Lac d'Aiguebelette
+country:
+- FR
+elevation_m: 373.0
+outline:
+  eu_hydro:
+  - IW11005154
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/246.json
+  citation: null

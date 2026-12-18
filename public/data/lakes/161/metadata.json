@@ -1,0 +1,56 @@
+{
+  "id": 161,
+  "slug": "lago-barone",
+  "name": "Lago Barone",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2390.0,
+  "max_depth": 56.0,
+  "mean_depth": 14.34,
+  "area": 69185.0,
+  "volume": 992392.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "spaas-ti"
+  ],
+  "centroid": [
+    8.75152,
+    46.40204
+  ],
+  "bbox": [
+    8.74966,
+    46.40034,
+    8.75427,
+    46.40367
+  ],
+  "datasets": [
+    {
+      "id": "spaas-ti",
+      "type": "hypsometry",
+      "provider": {
+        "id": "spaas-ti",
+        "name": "SPAAS, Canton of Ticino",
+        "url": null
+      },
+      "citation": "Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/161/spaas-ti.json",
+        "csv": "hypsometry/161/spaas-ti.csv"
+      },
+      "stats": {
+        "max_depth": 56.0,
+        "surface_area": 69185.0,
+        "volume": 992392.8,
+        "mean_depth": 14.34
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/161/outline.geojson"
+}

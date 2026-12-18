@@ -1,0 +1,17 @@
+id: 216
+slug: traunsee
+name: Traunsee
+country:
+- AT
+elevation_m: 423.0
+outline:
+  eu_hydro:
+  - IW35015427
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/216.json
+  citation: null

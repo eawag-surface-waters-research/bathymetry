@@ -1,0 +1,57 @@
+{
+  "id": 231,
+  "slug": "seehammersee",
+  "name": "Seehammersee",
+  "aliases": [
+    "Seehamer See"
+  ],
+  "country": [
+    "DE"
+  ],
+  "elevation": 653.0,
+  "max_depth": 16.6,
+  "mean_depth": 5.31,
+  "area": 1149791.6,
+  "volume": 6099855.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.85536,
+    47.84953
+  ],
+  "bbox": [
+    11.84058,
+    47.84396,
+    11.86523,
+    47.85503
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/231/unknown.json",
+        "csv": "hypsometry/231/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 16.6,
+        "surface_area": 1149791.6,
+        "volume": 6099855.5,
+        "mean_depth": 5.31
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/231/outline.geojson"
+}

@@ -1,0 +1,38 @@
+id: 24
+slug: lower-lake-lugano
+name: Lower Lake Lugano
+aliases:
+- Lago di Lugano
+country:
+- CH
+- IT
+elevation_m: 271.0
+outline:
+  file: raw/outlines/datalakes/24.geojson
+datasets:
+- id: barbieri-polli-1992
+  type: hypsometry
+  default: true
+  provider: barbieri-polli-1992
+  format: datalakes
+  source: raw/hypsometry/datalakes/24.json
+  citation: Barbieri and Polli, Description of Lake Lugano (1992)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_lugano_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_lugano_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.8599
+  - 45.9037
+  - 9.1253
+  - 46.0357

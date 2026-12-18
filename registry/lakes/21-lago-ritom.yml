@@ -1,0 +1,17 @@
+id: 21
+slug: lago-ritom
+name: Lago Ritom
+country:
+- CH
+elevation_m: 1850.0
+outline:
+  eu_hydro:
+  - IW24000731
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/21.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)

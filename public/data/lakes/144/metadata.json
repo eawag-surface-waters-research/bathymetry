@@ -1,0 +1,56 @@
+{
+  "id": 144,
+  "slug": "nussbaumersee",
+  "name": "Nussbaumersee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 435.0,
+  "max_depth": 7.9,
+  "mean_depth": 4.24,
+  "area": 252460.0,
+  "volume": 1071162.9,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afu-tg"
+  ],
+  "centroid": [
+    8.81559,
+    47.61589
+  ],
+  "bbox": [
+    8.8109,
+    47.61329,
+    8.82384,
+    47.61822
+  ],
+  "datasets": [
+    {
+      "id": "afu-tg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afu-tg",
+        "name": "AfU, Canton of Thurgau",
+        "url": null
+      },
+      "citation": "Amt für Umwelt, Kanton Thurgau",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/144/afu-tg.json",
+        "csv": "hypsometry/144/afu-tg.csv"
+      },
+      "stats": {
+        "max_depth": 7.9,
+        "surface_area": 252460.0,
+        "volume": 1071162.9,
+        "mean_depth": 4.24
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/144/outline.geojson"
+}

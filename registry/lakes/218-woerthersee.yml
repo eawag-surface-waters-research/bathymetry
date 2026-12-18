@@ -1,0 +1,19 @@
+id: 218
+slug: woerthersee
+name: Wörthersee
+aliases:
+- Woerther See
+country:
+- AT
+elevation_m: 439.0
+outline:
+  eu_hydro:
+  - IW35000481
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/218.json
+  citation: Gewasseruberwachung GZUV Osterreich

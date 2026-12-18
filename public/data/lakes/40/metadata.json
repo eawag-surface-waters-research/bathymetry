@@ -1,0 +1,116 @@
+{
+  "id": 40,
+  "slug": "lake-silvaplana",
+  "name": "Lake Silvaplana",
+  "aliases": [
+    "Lej da Silvaplauna"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1791.0,
+  "max_depth": 77.5,
+  "mean_depth": 46.8,
+  "area": 2714650.0,
+  "volume": 127054981.2,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    9.79688,
+    46.45439
+  ],
+  "bbox": [
+    9.77481,
+    46.43652,
+    9.81352,
+    46.47282
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/40/ribi-1975.json",
+        "csv": "hypsometry/40/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 77.5,
+        "surface_area": 2714650.0,
+        "volume": 127054981.2,
+        "mean_depth": 46.8
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_silvaplana_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_silvaplana_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        9.7757,
+        46.4369,
+        9.8057,
+        46.4587
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silvaplanersee/swissbathy3d_silvaplanersee_2056_5728.esriasciigrid.zip",
+          "size": 12071212
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silvaplanersee/swissbathy3d_silvaplanersee_2056_5728.xyz.zip",
+          "size": 16517580
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/40/outline.geojson"
+}

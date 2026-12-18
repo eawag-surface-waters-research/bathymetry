@@ -1,0 +1,57 @@
+{
+  "id": 228,
+  "slug": "starnbergersee",
+  "name": "Starnbergersee",
+  "aliases": [
+    "Starnberger See"
+  ],
+  "country": [
+    "DE"
+  ],
+  "elevation": 584.2,
+  "max_depth": 127.7,
+  "mean_depth": 53.09,
+  "area": 56479697.4,
+  "volume": 2998449685.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.30841,
+    47.90932
+  ],
+  "bbox": [
+    11.27002,
+    47.82057,
+    11.35905,
+    47.9981
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/228/unknown.json",
+        "csv": "hypsometry/228/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 127.7,
+        "surface_area": 56479697.4,
+        "volume": 2998449685.1,
+        "mean_depth": 53.09
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/228/outline.geojson"
+}

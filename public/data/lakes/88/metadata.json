@@ -1,0 +1,56 @@
+{
+  "id": 88,
+  "slug": "gadenlauisee",
+  "name": "Gadenlauisee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2155.0,
+  "max_depth": 7.5,
+  "mean_depth": 4.13,
+  "area": 8211.0,
+  "volume": 33913.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    8.35725,
+    46.72085
+  ],
+  "bbox": [
+    8.3563,
+    46.7205,
+    8.3582,
+    46.7212
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/88/canton-bern.json",
+        "csv": "hypsometry/88/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 7.5,
+        "surface_area": 8211.0,
+        "volume": 33913.4,
+        "mean_depth": 4.13
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/88/outline.geojson"
+}

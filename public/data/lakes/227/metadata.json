@@ -1,0 +1,55 @@
+{
+  "id": 227,
+  "slug": "tegernsee",
+  "name": "Tegernsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 725.5,
+  "max_depth": 74.0,
+  "mean_depth": 36.79,
+  "area": 8865308.9,
+  "volume": 326147539.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.73825,
+    47.72025
+  ],
+  "bbox": [
+    11.71845,
+    47.69253,
+    11.77162,
+    47.74776
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/227/unknown.json",
+        "csv": "hypsometry/227/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 74.0,
+        "surface_area": 8865308.9,
+        "volume": 326147539.4,
+        "mean_depth": 36.79
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/227/outline.geojson"
+}

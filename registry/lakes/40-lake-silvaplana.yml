@@ -1,0 +1,54 @@
+id: 40
+slug: lake-silvaplana
+name: Lake Silvaplana
+aliases:
+- Lej da Silvaplauna
+country:
+- CH
+elevation_m: 1791.0
+outline:
+  eu_hydro:
+  - IW35016646
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/40.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_silvaplana_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_silvaplana_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 9.7757
+  - 46.4369
+  - 9.8057
+  - 46.4587
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silvaplanersee/swissbathy3d_silvaplanersee_2056_5728.esriasciigrid.zip
+    size: 12071212
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_silvaplanersee/swissbathy3d_silvaplanersee_2056_5728.xyz.zip
+    size: 16517580

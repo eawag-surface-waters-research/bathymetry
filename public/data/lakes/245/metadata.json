@@ -1,0 +1,48 @@
+{
+  "id": 245,
+  "slug": "arendsee",
+  "name": "Arendsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 23.0,
+  "max_depth": 49.0,
+  "mean_depth": 28.78,
+  "area": 5110000.0,
+  "volume": 147086000.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "igb-berlin"
+  ],
+  "datasets": [
+    {
+      "id": "igb-berlin",
+      "type": "hypsometry",
+      "provider": {
+        "id": "igb-berlin",
+        "name": "IGB Berlin",
+        "url": null
+      },
+      "citation": "IGB Berlin",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/245/igb-berlin.json",
+        "csv": "hypsometry/245/igb-berlin.csv"
+      },
+      "stats": {
+        "max_depth": 49.0,
+        "surface_area": 5110000.0,
+        "volume": 147086000.0,
+        "mean_depth": 28.78
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "igb-berlin: volume converted from per-layer segments"
+  ],
+  "outline": null
+}

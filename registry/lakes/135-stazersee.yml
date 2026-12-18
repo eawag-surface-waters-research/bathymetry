@@ -1,0 +1,19 @@
+id: 135
+slug: stazersee
+name: Stazersee
+aliases:
+- Lej da Staz
+country:
+- CH
+elevation_m: 1809.0
+outline:
+  eu_hydro:
+  - IW35000808
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/135.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)

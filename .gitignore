@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+raw/eu_hydro/
+raw/dem/
+node_modules/
+build/
+.env

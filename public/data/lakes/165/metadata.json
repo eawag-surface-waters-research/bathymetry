@@ -1,0 +1,56 @@
+{
+  "id": 165,
+  "slug": "milchspueelersee",
+  "name": "Milchspüelersee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2196.0,
+  "max_depth": 19.5,
+  "mean_depth": 9.94,
+  "area": 20051.0,
+  "volume": 199317.6,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afue-gl"
+  ],
+  "centroid": [
+    9.07845,
+    46.92335
+  ],
+  "bbox": [
+    9.077,
+    46.9225,
+    9.0799,
+    46.9241
+  ],
+  "datasets": [
+    {
+      "id": "afue-gl",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afue-gl",
+        "name": "AFU, Canton of Glarus",
+        "url": null
+      },
+      "citation": "Amt für Umwelt und Energie, Kanton Glarus",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/165/afue-gl.json",
+        "csv": "hypsometry/165/afue-gl.csv"
+      },
+      "stats": {
+        "max_depth": 19.5,
+        "surface_area": 20051.0,
+        "volume": 199317.6,
+        "mean_depth": 9.94
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/165/outline.geojson"
+}

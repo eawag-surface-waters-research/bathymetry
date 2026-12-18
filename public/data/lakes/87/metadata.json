@@ -1,0 +1,56 @@
+{
+  "id": 87,
+  "slug": "fraeschelsweiher",
+  "name": "Fräschelsweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 437.0,
+  "max_depth": 1.1,
+  "mean_depth": 0.5,
+  "area": 9131.2,
+  "volume": 4596.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.19515,
+    47.00185
+  ],
+  "bbox": [
+    7.1941,
+    47.0012,
+    7.196,
+    47.0024
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/87/canton-bern.json",
+        "csv": "hypsometry/87/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 1.1,
+        "surface_area": 9131.2,
+        "volume": 4596.2,
+        "mean_depth": 0.5
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/87/outline.geojson"
+}

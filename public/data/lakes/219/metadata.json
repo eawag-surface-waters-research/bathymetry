@@ -1,0 +1,58 @@
+{
+  "id": 219,
+  "slug": "zeller",
+  "name": "Zeller",
+  "aliases": [
+    "Zeller See"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 750.0,
+  "max_depth": 69.0,
+  "mean_depth": 40.61,
+  "area": 4445290.0,
+  "volume": 180527617.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    12.80781,
+    47.32259
+  ],
+  "bbox": [
+    12.79415,
+    47.30523,
+    12.81687,
+    47.33963
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/219/gzuv-at.json",
+        "csv": "hypsometry/219/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 69.0,
+        "surface_area": 4445290.0,
+        "volume": 180527617.0,
+        "mean_depth": 40.61
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/219/outline.geojson"
+}

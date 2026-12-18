@@ -1,0 +1,17 @@
+id: 144
+slug: nussbaumersee
+name: Nussbaumersee
+country:
+- CH
+elevation_m: 435.0
+outline:
+  eu_hydro:
+  - IW26001356
+datasets:
+- id: afu-tg
+  type: hypsometry
+  default: true
+  provider: afu-tg
+  format: datalakes
+  source: raw/hypsometry/datalakes/144.json
+  citation: Amt für Umwelt, Kanton Thurgau

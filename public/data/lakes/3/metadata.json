@@ -1,0 +1,87 @@
+{
+  "id": 3,
+  "slug": "greifensee",
+  "name": "Greifensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 435.0,
+  "max_depth": 32.0,
+  "mean_depth": 17.79,
+  "area": 8492000.0,
+  "volume": 151088833.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": false,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.67932,
+    47.34746
+  ],
+  "bbox": [
+    8.65221,
+    47.32119,
+    8.70764,
+    47.37364
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/3/ribi-1975.json",
+        "csv": "hypsometry/3/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 32.0,
+        "surface_area": 8492000.0,
+        "volume": 151088833.0,
+        "mean_depth": 17.79
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_greifensee_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_greifensee_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.6526,
+        47.3212,
+        8.7078,
+        47.3736
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/3/outline.geojson"
+}

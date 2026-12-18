@@ -1,0 +1,56 @@
+{
+  "id": 118,
+  "slug": "seebodensee",
+  "name": "Seebodensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2042.0,
+  "max_depth": 3.0,
+  "mean_depth": 1.3,
+  "area": 7278.0,
+  "volume": 9462.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    8.4196,
+    46.72345
+  ],
+  "bbox": [
+    8.4185,
+    46.7231,
+    8.4207,
+    46.7238
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/118/canton-bern.json",
+        "csv": "hypsometry/118/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 3.0,
+        "surface_area": 7278.0,
+        "volume": 9462.3,
+        "mean_depth": 1.3
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/118/outline.geojson"
+}

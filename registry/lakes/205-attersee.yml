@@ -1,0 +1,19 @@
+id: 205
+slug: attersee
+name: Attersee
+aliases:
+- Attersee (Kammersee)
+country:
+- AT
+elevation_m: 469.0
+outline:
+  eu_hydro:
+  - IW35000923
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/205.json
+  citation: Gewasseruberwachung GZUV Osterreich

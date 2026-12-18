@@ -1,0 +1,54 @@
+id: 2
+slug: lake-biel
+name: Lake Biel
+aliases:
+- Bieler See
+country:
+- CH
+elevation_m: 429.0
+outline:
+  eu_hydro:
+  - IW26000069
+datasets:
+- id: eawag-swissbathy3d
+  type: hypsometry
+  default: true
+  provider: eawag-swissbathy3d
+  format: datalakes
+  source: raw/hypsometry/datalakes/2.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_biel_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_biel_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 7.0735
+  - 47.0379
+  - 7.2353
+  - 47.1338
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bielersee/swissbathy3d_bielersee_2056_5728.esriasciigrid.zip
+    size: 161371757
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bielersee/swissbathy3d_bielersee_2056_5728.xyz.zip
+    size: 240191380

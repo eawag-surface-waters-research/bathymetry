@@ -1,0 +1,58 @@
+{
+  "id": 168,
+  "slug": "unterer-engisee",
+  "name": "Unterer Engisee",
+  "aliases": [
+    "Aengiseen"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1990.0,
+  "max_depth": 5.9,
+  "mean_depth": 3.14,
+  "area": 12661.0,
+  "volume": 39776.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afue-gl"
+  ],
+  "centroid": [
+    9.07387,
+    46.93077
+  ],
+  "bbox": [
+    9.07297,
+    46.93027,
+    9.07473,
+    46.93123
+  ],
+  "datasets": [
+    {
+      "id": "afue-gl",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afue-gl",
+        "name": "AFU, Canton of Glarus",
+        "url": null
+      },
+      "citation": "Amt für Umwelt und Energie, Kanton Glarus",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/168/afue-gl.json",
+        "csv": "hypsometry/168/afue-gl.csv"
+      },
+      "stats": {
+        "max_depth": 5.9,
+        "surface_area": 12661.0,
+        "volume": 39776.5,
+        "mean_depth": 3.14
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/168/outline.geojson"
+}

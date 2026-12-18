@@ -1,0 +1,56 @@
+{
+  "id": 212,
+  "slug": "mattsee",
+  "name": "Mattsee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 503.0,
+  "max_depth": 42.0,
+  "mean_depth": 17.64,
+  "area": 3481168.0,
+  "volume": 61411417.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.11692,
+    47.98194
+  ],
+  "bbox": [
+    13.10488,
+    47.96882,
+    13.15071,
+    47.99496
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/212/gzuv-at.json",
+        "csv": "hypsometry/212/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 42.0,
+        "surface_area": 3481168.0,
+        "volume": 61411417.0,
+        "mean_depth": 17.64
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/212/outline.geojson"
+}

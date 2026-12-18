@@ -1,0 +1,58 @@
+{
+  "id": 214,
+  "slug": "obertrumer",
+  "name": "Obertrumer",
+  "aliases": [
+    "Obertrumer See"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 503.0,
+  "max_depth": 36.0,
+  "mean_depth": 17.21,
+  "area": 4868749.0,
+  "volume": 83786343.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.08505,
+    47.96224
+  ],
+  "bbox": [
+    13.06964,
+    47.94188,
+    13.1049,
+    47.98191
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/214/gzuv-at.json",
+        "csv": "hypsometry/214/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 36.0,
+        "surface_area": 4868749.0,
+        "volume": 83786343.0,
+        "mean_depth": 17.21
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/214/outline.geojson"
+}

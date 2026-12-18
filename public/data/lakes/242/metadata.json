@@ -1,0 +1,55 @@
+{
+  "id": 242,
+  "slug": "ammersee",
+  "name": "Ammersee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 532.9,
+  "max_depth": 75.3,
+  "mean_depth": 39.07,
+  "area": 37377025.4,
+  "volume": 1460340876.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.11959,
+    48.00662
+  ],
+  "bbox": [
+    11.09567,
+    47.9355,
+    11.17075,
+    48.07779
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/242/unknown.json",
+        "csv": "hypsometry/242/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 75.3,
+        "surface_area": 37377025.4,
+        "volume": 1460340876.1,
+        "mean_depth": 39.07
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/242/outline.geojson"
+}

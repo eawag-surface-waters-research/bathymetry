@@ -1,0 +1,36 @@
+id: 51
+slug: lago-di-poschiavo
+name: Lago di Poschiavo
+country:
+- CH
+elevation_m: 962.0
+outline:
+  eu_hydro:
+  - IW24002226
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/51.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_poschiavo_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_poschiavo_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 10.0789
+  - 46.2736
+  - 10.1017
+  - 46.2949

@@ -1,0 +1,116 @@
+{
+  "id": 7,
+  "slug": "lake-baldegg",
+  "name": "Lake Baldegg",
+  "aliases": [
+    "Baldegger See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 463.0,
+  "max_depth": 66.0,
+  "mean_depth": 33.39,
+  "area": 5221000.0,
+  "volume": 174304042.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.26091,
+    47.19756
+  ],
+  "bbox": [
+    8.24333,
+    47.17774,
+    8.27673,
+    47.21736
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/7/ribi-1975.json",
+        "csv": "hypsometry/7/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 66.0,
+        "surface_area": 5221000.0,
+        "volume": 174304042.0,
+        "mean_depth": 33.39
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_baldegg_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_baldegg_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.2437,
+        47.1777,
+        8.2769,
+        47.2175
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_baldeggersee/swissbathy3d_baldeggersee_2056_5728.esriasciigrid.zip",
+          "size": 18268556
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_baldeggersee/swissbathy3d_baldeggersee_2056_5728.xyz.zip",
+          "size": 29418196
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/7/outline.geojson"
+}

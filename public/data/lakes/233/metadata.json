@@ -1,0 +1,55 @@
+{
+  "id": 233,
+  "slug": "niedersonthofenersee",
+  "name": "Niedersonthofenersee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 703.0,
+  "max_depth": 21.1,
+  "mean_depth": 10.14,
+  "area": 1302831.4,
+  "volume": 13210224.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.27108,
+    47.63631
+  ],
+  "bbox": [
+    10.25001,
+    47.62954,
+    10.28372,
+    47.64309
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/233/unknown.json",
+        "csv": "hypsometry/233/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 21.1,
+        "surface_area": 1302831.4,
+        "volume": 13210224.5,
+        "mean_depth": 10.14
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/233/outline.geojson"
+}

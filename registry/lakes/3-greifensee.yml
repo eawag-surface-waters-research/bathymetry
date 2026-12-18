@@ -1,0 +1,36 @@
+id: 3
+slug: greifensee
+name: Greifensee
+country:
+- CH
+elevation_m: 435.0
+outline:
+  eu_hydro:
+  - IW26001597
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/3.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_greifensee_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_greifensee_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.6526
+  - 47.3212
+  - 8.7078
+  - 47.3736

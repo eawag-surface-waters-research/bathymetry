@@ -1,0 +1,55 @@
+{
+  "id": 204,
+  "slug": "lac-du-bourget",
+  "name": "Lac du Bourget",
+  "aliases": [],
+  "country": [
+    "FR"
+  ],
+  "elevation": 231.5,
+  "max_depth": 145.0,
+  "mean_depth": 96.19,
+  "area": 54850727.0,
+  "volume": 5276125108.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    5.8668,
+    45.72761
+  ],
+  "bbox": [
+    5.81756,
+    45.64953,
+    5.89592,
+    45.80609
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/204/unknown.json",
+        "csv": "hypsometry/204/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 145.0,
+        "surface_area": 54850727.0,
+        "volume": 5276125108.0,
+        "mean_depth": 96.19
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/204/outline.geojson"
+}

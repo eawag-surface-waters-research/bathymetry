@@ -1,0 +1,58 @@
+{
+  "id": 145,
+  "slug": "huettnersee",
+  "name": "Hüttnersee",
+  "aliases": [
+    "Huettnersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 658.0,
+  "max_depth": 13.3,
+  "mean_depth": 6.3,
+  "area": 165198.0,
+  "volume": 1040771.9,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awel-zh"
+  ],
+  "centroid": [
+    8.67472,
+    47.18356
+  ],
+  "bbox": [
+    8.6695,
+    47.18207,
+    8.67925,
+    47.18478
+  ],
+  "datasets": [
+    {
+      "id": "awel-zh",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awel-zh",
+        "name": "AWEL, Canton of Zurich",
+        "url": null
+      },
+      "citation": "Amt für Abfall, Wasser, Energie und Luft, Kanton Zürich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/145/awel-zh.json",
+        "csv": "hypsometry/145/awel-zh.csv"
+      },
+      "stats": {
+        "max_depth": 13.3,
+        "surface_area": 165198.0,
+        "volume": 1040771.9,
+        "mean_depth": 6.3
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/145/outline.geojson"
+}

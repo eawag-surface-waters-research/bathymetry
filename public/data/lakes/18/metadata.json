@@ -1,0 +1,56 @@
+{
+  "id": 18,
+  "slug": "soppensee",
+  "name": "Soppensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 596.0,
+  "max_depth": 26.0,
+  "mean_depth": 11.49,
+  "area": 251421.0,
+  "volume": 2887664.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unige-aphys"
+  ],
+  "centroid": [
+    8.08058,
+    47.08989
+  ],
+  "bbox": [
+    8.07582,
+    47.08654,
+    8.08379,
+    47.09254
+  ],
+  "datasets": [
+    {
+      "id": "unige-aphys",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unige-aphys",
+        "name": "Aquatic Physics Group, University of Geneva",
+        "url": null
+      },
+      "citation": "Aquatic Physics Group, University of Geneva",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/18/unige-aphys.json",
+        "csv": "hypsometry/18/unige-aphys.csv"
+      },
+      "stats": {
+        "max_depth": 26.0,
+        "surface_area": 251421.0,
+        "volume": 2887664.1,
+        "mean_depth": 11.49
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/18/outline.geojson"
+}

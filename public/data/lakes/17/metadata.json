@@ -1,0 +1,116 @@
+{
+  "id": 17,
+  "slug": "lac-de-joux",
+  "name": "Lac de Joux",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1004.0,
+  "max_depth": 32.0,
+  "mean_depth": 15.36,
+  "area": 9500000.0,
+  "volume": 145911222.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "dge-vd",
+    "swisstopo"
+  ],
+  "centroid": [
+    6.28767,
+    46.63917
+  ],
+  "bbox": [
+    6.24113,
+    46.61135,
+    6.33081,
+    46.66787
+  ],
+  "datasets": [
+    {
+      "id": "dge-vd",
+      "type": "hypsometry",
+      "provider": {
+        "id": "dge-vd",
+        "name": "DGE, Canton of Vaud",
+        "url": null
+      },
+      "citation": "Direction générale de l'environnement, Canton de Vaud",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/17/dge-vd.json",
+        "csv": "hypsometry/17/dge-vd.csv"
+      },
+      "stats": {
+        "max_depth": 32.0,
+        "surface_area": 9500000.0,
+        "volume": 145911222.0,
+        "mean_depth": 15.36
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_joux_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_joux_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        6.2413,
+        46.6111,
+        6.3297,
+        46.6669
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacdejoux/swissbathy3d_lacdejoux_2056_5728.esriasciigrid.zip",
+          "size": 36664552
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacdejoux/swissbathy3d_lacdejoux_2056_5728.xyz.zip",
+          "size": 50581596
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "dge-vd: volume integrated from area (not provided)"
+  ],
+  "outline": "lakes/17/outline.geojson"
+}

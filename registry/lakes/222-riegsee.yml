@@ -1,0 +1,17 @@
+id: 222
+slug: riegsee
+name: Riegsee
+country:
+- DE
+elevation_m: 655.6
+outline:
+  eu_hydro:
+  - IW35015213
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/222.json
+  citation: null

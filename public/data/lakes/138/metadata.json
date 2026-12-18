@@ -1,0 +1,57 @@
+{
+  "id": 138,
+  "slug": "eselschwanzweiher",
+  "name": "Eselschwanzweiher",
+  "aliases": [],
+  "country": [
+    "AT",
+    "CH"
+  ],
+  "elevation": 396.0,
+  "max_depth": 7.49,
+  "mean_depth": 3.95,
+  "area": 69614.0,
+  "volume": 274644.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.61001,
+    47.46885
+  ],
+  "bbox": [
+    9.608,
+    47.4675,
+    9.6124,
+    47.4704
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/138/awe-sg.json",
+        "csv": "hypsometry/138/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 7.49,
+        "surface_area": 69614.0,
+        "volume": 274644.7,
+        "mean_depth": 3.95
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/138/outline.geojson"
+}

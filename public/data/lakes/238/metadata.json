@@ -1,0 +1,57 @@
+{
+  "id": 238,
+  "slug": "grosser-alpsee",
+  "name": "Großer Alpsee",
+  "aliases": [
+    "Alpsee"
+  ],
+  "country": [
+    "DE"
+  ],
+  "elevation": 724.6,
+  "max_depth": 22.8,
+  "mean_depth": 13.33,
+  "area": 2414985.3,
+  "volume": 32190065.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.17662,
+    47.5725
+  ],
+  "bbox": [
+    10.15243,
+    47.56672,
+    10.19391,
+    47.57838
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/238/unknown.json",
+        "csv": "hypsometry/238/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 22.8,
+        "surface_area": 2414985.3,
+        "volume": 32190065.8,
+        "mean_depth": 13.33
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/238/outline.geojson"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 170,
+  "slug": "wenigerweiher",
+  "name": "Wenigerweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 838.0,
+  "max_depth": 8.35,
+  "mean_depth": 3.6,
+  "area": 39683.0,
+  "volume": 142727.1,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.41337,
+    47.41821
+  ],
+  "bbox": [
+    9.41172,
+    47.41697,
+    9.41566,
+    47.41962
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/170/awe-sg.json",
+        "csv": "hypsometry/170/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 8.35,
+        "surface_area": 39683.0,
+        "volume": 142727.1,
+        "mean_depth": 3.6
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/170/outline.geojson"
+}

@@ -1,0 +1,17 @@
+id: 223
+slug: woerthsee
+name: Woerthsee
+country:
+- DE
+elevation_m: 560.4
+outline:
+  eu_hydro:
+  - IW35015498
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/223.json
+  citation: null

@@ -1,0 +1,17 @@
+id: 207
+slug: fuschlsee
+name: Fuschlsee
+country:
+- AT
+elevation_m: 664.0
+outline:
+  eu_hydro:
+  - IW35015325
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/207.json
+  citation: Gewasseruberwachung GZUV Osterreich

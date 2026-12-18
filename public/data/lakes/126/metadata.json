@@ -1,0 +1,56 @@
+{
+  "id": 126,
+  "slug": "tschingelsee",
+  "name": "Tschingelsee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1150.0,
+  "max_depth": 1.7,
+  "mean_depth": 0.68,
+  "area": 70984.1,
+  "volume": 48156.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.7435,
+    46.5525
+  ],
+  "bbox": [
+    7.74149,
+    46.5507,
+    7.74513,
+    46.55433
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/126/canton-bern.json",
+        "csv": "hypsometry/126/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 1.7,
+        "surface_area": 70984.1,
+        "volume": 48156.3,
+        "mean_depth": 0.68
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/126/outline.geojson"
+}

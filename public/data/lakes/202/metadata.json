@@ -1,0 +1,55 @@
+{
+  "id": 202,
+  "slug": "mondsee",
+  "name": "Mondsee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 481.0,
+  "max_depth": 66.0,
+  "mean_depth": 37.38,
+  "area": 14231100.0,
+  "volume": 532025500.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    13.37992,
+    47.82538
+  ],
+  "bbox": [
+    13.34087,
+    47.79846,
+    13.45018,
+    47.85257
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/202/unknown.json",
+        "csv": "hypsometry/202/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 66.0,
+        "surface_area": 14231100.0,
+        "volume": 532025500.0,
+        "mean_depth": 37.38
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/202/outline.geojson"
+}

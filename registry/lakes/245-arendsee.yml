@@ -1,0 +1,15 @@
+id: 245
+slug: arendsee
+name: Arendsee
+country:
+- DE
+elevation_m: 23.0
+datasets:
+- id: igb-berlin
+  type: hypsometry
+  default: true
+  provider: igb-berlin
+  format: datalakes
+  source: raw/hypsometry/datalakes/245.json
+  citation: IGB Berlin
+review: 'no outline: add outline.file or outline.eu_hydro'

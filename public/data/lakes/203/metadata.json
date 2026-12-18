@@ -1,0 +1,57 @@
+{
+  "id": 203,
+  "slug": "lake-annecy",
+  "name": "Lake Annecy",
+  "aliases": [
+    "Lac d'Annecy"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 446.97,
+  "max_depth": 65.0,
+  "mean_depth": 43.26,
+  "area": 26410000.0,
+  "volume": 1142486250.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    6.17161,
+    45.84915
+  ],
+  "bbox": [
+    6.131,
+    45.79286,
+    6.23212,
+    45.90549
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/203/unknown.json",
+        "csv": "hypsometry/203/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 65.0,
+        "surface_area": 26410000.0,
+        "volume": 1142486250.0,
+        "mean_depth": 43.26
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/203/outline.geojson"
+}

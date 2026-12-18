@@ -1,0 +1,58 @@
+{
+  "id": 155,
+  "slug": "towagsee",
+  "name": "Towagsee",
+  "aliases": [
+    "Husemersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 409.0,
+  "max_depth": 2.41,
+  "mean_depth": 1.41,
+  "area": 31210.0,
+  "volume": 44150.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awel-zh"
+  ],
+  "centroid": [
+    8.71078,
+    47.6215
+  ],
+  "bbox": [
+    8.70938,
+    47.62033,
+    8.71261,
+    47.62244
+  ],
+  "datasets": [
+    {
+      "id": "awel-zh",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awel-zh",
+        "name": "AWEL, Canton of Zurich",
+        "url": null
+      },
+      "citation": "Amt für Abfall, Wasser, Energie und Luft, Kanton Zürich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/155/awel-zh.json",
+        "csv": "hypsometry/155/awel-zh.csv"
+      },
+      "stats": {
+        "max_depth": 2.41,
+        "surface_area": 31210.0,
+        "volume": 44150.2,
+        "mean_depth": 1.41
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/155/outline.geojson"
+}

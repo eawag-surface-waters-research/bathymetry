@@ -1,0 +1,55 @@
+{
+  "id": 240,
+  "slug": "chiemsee",
+  "name": "Chiemsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 518.2,
+  "max_depth": 73.2,
+  "mean_depth": 27.7,
+  "area": 79346857.3,
+  "volume": 2197755726.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    12.47463,
+    47.88153
+  ],
+  "bbox": [
+    12.34778,
+    47.82994,
+    12.53417,
+    47.93297
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/240/unknown.json",
+        "csv": "hypsometry/240/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 73.2,
+        "surface_area": 79346857.3,
+        "volume": 2197755726.2,
+        "mean_depth": 27.7
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/240/outline.geojson"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 67,
+  "slug": "amsoldingersee",
+  "name": "Amsoldingersee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 641.0,
+  "max_depth": 13.9,
+  "mean_depth": 6.8,
+  "area": 380696.3,
+  "volume": 2590585.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.57645,
+    46.72474
+  ],
+  "bbox": [
+    7.57093,
+    46.72043,
+    7.58221,
+    46.72901
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/67/canton-bern.json",
+        "csv": "hypsometry/67/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 13.9,
+        "surface_area": 380696.3,
+        "volume": 2590585.3,
+        "mean_depth": 6.8
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/67/outline.geojson"
+}

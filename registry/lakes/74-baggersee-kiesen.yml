@@ -1,0 +1,17 @@
+id: 74
+slug: baggersee-kiesen
+name: Baggersee Kiesen
+country:
+- CH
+elevation_m: 539.0
+outline:
+  file: raw/outlines/datalakes/74.geojson
+datasets:
+- id: canton-bern
+  type: hypsometry
+  default: true
+  provider: canton-bern
+  format: datalakes
+  source: raw/hypsometry/datalakes/74.json
+  citation: Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements
+    by hand using echo sounding.

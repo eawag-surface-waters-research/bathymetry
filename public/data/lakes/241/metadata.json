@@ -1,0 +1,55 @@
+{
+  "id": 241,
+  "slug": "bannwaldsee",
+  "name": "Bannwaldsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 785.9,
+  "max_depth": 10.65,
+  "mean_depth": 6.03,
+  "area": 2278319.0,
+  "volume": 13746582.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.77731,
+    47.60053
+  ],
+  "bbox": [
+    10.76308,
+    47.59115,
+    10.78846,
+    47.60969
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/241/unknown.json",
+        "csv": "hypsometry/241/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 10.65,
+        "surface_area": 2278319.0,
+        "volume": 13746582.2,
+        "mean_depth": 6.03
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/241/outline.geojson"
+}

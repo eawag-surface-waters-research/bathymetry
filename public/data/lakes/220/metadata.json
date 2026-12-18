@@ -1,0 +1,57 @@
+{
+  "id": 220,
+  "slug": "lake-iseo",
+  "name": "Lake Iseo",
+  "aliases": [
+    "Lago D'Iseo"
+  ],
+  "country": [
+    "IT"
+  ],
+  "elevation": 185.0,
+  "max_depth": 264.0,
+  "mean_depth": 128.86,
+  "area": 63135486.0,
+  "volume": 8135639870.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    10.07035,
+    45.74037
+  ],
+  "bbox": [
+    9.94227,
+    45.65757,
+    10.11027,
+    45.82327
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/220/unknown.json",
+        "csv": "hypsometry/220/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 264.0,
+        "surface_area": 63135486.0,
+        "volume": 8135639870.0,
+        "mean_depth": 128.86
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/220/outline.geojson"
+}

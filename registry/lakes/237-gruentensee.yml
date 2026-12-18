@@ -1,0 +1,19 @@
+id: 237
+slug: gruentensee
+name: Grüntensee
+aliases:
+- Gruentensee
+country:
+- DE
+elevation_m: 876.0
+outline:
+  eu_hydro:
+  - IW35015157
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/237.json
+  citation: null

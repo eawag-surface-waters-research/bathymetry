@@ -1,0 +1,56 @@
+{
+  "id": 171,
+  "slug": "wichensteiner-see",
+  "name": "Wichensteiner See",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 420.0,
+  "max_depth": 5.5,
+  "mean_depth": 3.26,
+  "area": 52747.0,
+  "volume": 171799.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.55732,
+    47.32619
+  ],
+  "bbox": [
+    9.5555,
+    47.32382,
+    9.55881,
+    47.32833
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/171/awe-sg.json",
+        "csv": "hypsometry/171/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 5.5,
+        "surface_area": 52747.0,
+        "volume": 171799.4,
+        "mean_depth": 3.26
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/171/outline.geojson"
+}

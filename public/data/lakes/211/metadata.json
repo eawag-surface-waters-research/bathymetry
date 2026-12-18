@@ -1,0 +1,58 @@
+{
+  "id": 211,
+  "slug": "irrsee",
+  "name": "Irrsee",
+  "aliases": [
+    "Irrsee (Zeller See)"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 553.0,
+  "max_depth": 31.0,
+  "mean_depth": 16.28,
+  "area": 3444900.0,
+  "volume": 56097250.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.3063,
+    47.91107
+  ],
+  "bbox": [
+    13.2974,
+    47.89019,
+    13.31541,
+    47.93209
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/211/gzuv-at.json",
+        "csv": "hypsometry/211/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 31.0,
+        "surface_area": 3444900.0,
+        "volume": 56097250.0,
+        "mean_depth": 16.28
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/211/outline.geojson"
+}

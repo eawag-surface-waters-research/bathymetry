@@ -1,0 +1,11 @@
+depth_m,area_m2,volume_m3,interpolated
+0,7444.1,0,false
+0.5,6239.1,3416.4,false
+1,5220.1,6277.4,false
+1.5,4292,8651.6,false
+2,3422,10576,false
+2.5,2291,11994.9,false
+3,1546,12948,false
+3.5,768,13515.3,false
+4,265,13762.7,false
+4.5,0,13806.8,false

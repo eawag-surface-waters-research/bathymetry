@@ -1,0 +1,19 @@
+id: 220
+slug: lake-iseo
+name: Lake Iseo
+aliases:
+- Lago D'Iseo
+country:
+- IT
+elevation_m: 185.0
+outline:
+  eu_hydro:
+  - IW24002139
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/220.json
+  citation: null

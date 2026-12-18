@@ -1,0 +1,56 @@
+{
+  "id": 105,
+  "slug": "baggersee-luetscheren",
+  "name": "Baggersee Lütscheren",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 559.0,
+  "max_depth": 4.3,
+  "mean_depth": 2.27,
+  "area": 6097.1,
+  "volume": 13816.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.83685,
+    46.67005
+  ],
+  "bbox": [
+    7.8361,
+    46.6695,
+    7.8375,
+    46.6705
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/105/canton-bern.json",
+        "csv": "hypsometry/105/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 4.3,
+        "surface_area": 6097.1,
+        "volume": 13816.3,
+        "mean_depth": 2.27
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/105/outline.geojson"
+}

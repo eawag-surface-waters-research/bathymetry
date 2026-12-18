@@ -1,0 +1,19 @@
+id: 148
+slug: mettmenhaslisee
+name: Mettmenhaslisee
+aliases:
+- Mettmenhaslersee
+country:
+- CH
+elevation_m: 418.0
+outline:
+  eu_hydro:
+  - IW26001344
+datasets:
+- id: awel-zh
+  type: hypsometry
+  default: true
+  provider: awel-zh
+  format: datalakes
+  source: raw/hypsometry/datalakes/148.json
+  citation: Amt für Abfall, Wasser, Energie und Luft, Kanton Zürich

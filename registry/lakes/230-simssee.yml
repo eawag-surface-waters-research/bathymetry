@@ -1,0 +1,17 @@
+id: 230
+slug: simssee
+name: Simssee
+country:
+- DE
+elevation_m: 470.1
+outline:
+  eu_hydro:
+  - IW35015365
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/230.json
+  citation: null

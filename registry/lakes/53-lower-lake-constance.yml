@@ -1,0 +1,60 @@
+id: 53
+slug: lower-lake-constance
+name: Lower Lake Constance
+aliases:
+- Untersee
+- Bodensee
+country:
+- CH
+- DE
+elevation_m: 395.0
+outline:
+  file: raw/outlines/datalakes/53.geojson
+datasets:
+- id: igkb
+  type: hypsometry
+  default: true
+  provider: igkb
+  format: datalakes
+  source: raw/hypsometry/datalakes/53.json
+  citation: 'IGKB-Projekt: Tiefenschärfe – Hochauflösende Vermessung Bodensee'
+- id: igkb-link
+  type: link
+  provider: igkb
+  title: IGKB Tiefenschärfe bathymetry
+  url: https://www.igkb.org
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_constance_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_constance_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.8584
+  - 47.4785
+  - 9.7519
+  - 47.8172
+- id: swissbathy3d-download
+  type: download
+  provider: swisstopo
+  title: swissBATHY3D (whole lake)
+  url: https://www.swisstopo.admin.ch/en/height-model-swissbathy3d
+  licence: swisstopo OGD (free use with attribution)
+  description: Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights
+  files:
+  - label: ESRI ASCII grid
+    format: asc.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bodensee/swissbathy3d_bodensee_2056_5728.esriasciigrid.zip
+    size: 248088541
+  - label: XYZ points
+    format: xyz.zip
+    url: https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bodensee/swissbathy3d_bodensee_2056_5728.xyz.zip
+    size: 379347138

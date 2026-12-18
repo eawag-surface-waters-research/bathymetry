@@ -1,0 +1,38 @@
+id: 28
+slug: lake-pfaeffikon
+name: Lake Pfäffikon
+aliases:
+- Pfaeffikersee
+country:
+- CH
+elevation_m: 537.0
+outline:
+  eu_hydro:
+  - IW26000067
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/28.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_pfaffikon_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_pfaffikon_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 8.7685
+  - 47.3406
+  - 8.7933
+  - 47.3641

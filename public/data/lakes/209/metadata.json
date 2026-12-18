@@ -1,0 +1,56 @@
+{
+  "id": 209,
+  "slug": "grabensee",
+  "name": "Grabensee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 503.0,
+  "max_depth": 13.0,
+  "mean_depth": 9.51,
+  "area": 1269162.0,
+  "volume": 12071708.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.09327,
+    47.99063
+  ],
+  "bbox": [
+    13.08235,
+    47.98337,
+    13.10455,
+    47.99789
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/209/gzuv-at.json",
+        "csv": "hypsometry/209/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 13.0,
+        "surface_area": 1269162.0,
+        "volume": 12071708.0,
+        "mean_depth": 9.51
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/209/outline.geojson"
+}

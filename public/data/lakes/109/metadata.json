@@ -1,0 +1,56 @@
+{
+  "id": 109,
+  "slug": "chli-moossee",
+  "name": "Chli Moossee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 521.0,
+  "max_depth": 3.0,
+  "mean_depth": 1.37,
+  "area": 17081.2,
+  "volume": 23427.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.469,
+    47.02635
+  ],
+  "bbox": [
+    7.4679,
+    47.0256,
+    7.4702,
+    47.0272
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/109/canton-bern.json",
+        "csv": "hypsometry/109/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 3.0,
+        "surface_area": 17081.2,
+        "volume": 23427.4,
+        "mean_depth": 1.37
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/109/outline.geojson"
+}

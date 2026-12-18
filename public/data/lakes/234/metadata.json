@@ -1,0 +1,55 @@
+{
+  "id": 234,
+  "slug": "koenigssee",
+  "name": "Koenigssee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 603.3,
+  "max_depth": 190.6,
+  "mean_depth": 98.2,
+  "area": 5217159.7,
+  "volume": 512326026.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    12.97685,
+    47.55524
+  ],
+  "bbox": [
+    12.96188,
+    47.5203,
+    12.99652,
+    47.58994
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/234/unknown.json",
+        "csv": "hypsometry/234/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 190.6,
+        "surface_area": 5217159.7,
+        "volume": 512326026.3,
+        "mean_depth": 98.2
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/234/outline.geojson"
+}

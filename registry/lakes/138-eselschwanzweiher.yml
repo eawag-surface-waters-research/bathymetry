@@ -1,0 +1,17 @@
+id: 138
+slug: eselschwanzweiher
+name: Eselschwanzweiher
+country:
+- AT
+- CH
+elevation_m: 396.0
+outline:
+  file: raw/outlines/datalakes/138.geojson
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/138.json
+  citation: Amt für Wasser und Energie St. Gallen

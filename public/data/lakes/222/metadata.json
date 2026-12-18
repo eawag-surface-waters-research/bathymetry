@@ -1,0 +1,55 @@
+{
+  "id": 222,
+  "slug": "riegsee",
+  "name": "Riegsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 655.6,
+  "max_depth": 15.4,
+  "mean_depth": 6.5,
+  "area": 1871729.6,
+  "volume": 12168079.6,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.22243,
+    47.70196
+  ],
+  "bbox": [
+    11.21812,
+    47.68863,
+    11.2346,
+    47.71549
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/222/unknown.json",
+        "csv": "hypsometry/222/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 15.4,
+        "surface_area": 1871729.6,
+        "volume": 12168079.6,
+        "mean_depth": 6.5
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/222/outline.geojson"
+}

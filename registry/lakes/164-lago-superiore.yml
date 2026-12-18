@@ -1,0 +1,19 @@
+id: 164
+slug: lago-superiore
+name: Lago Superiore
+aliases:
+- Laghetti
+country:
+- CH
+elevation_m: 2128.0
+outline:
+  eu_hydro:
+  - IW24000737
+datasets:
+- id: spaas-ti
+  type: hypsometry
+  default: true
+  provider: spaas-ti
+  format: datalakes
+  source: raw/hypsometry/datalakes/164.json
+  citation: Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino

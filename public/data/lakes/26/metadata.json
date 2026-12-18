@@ -1,0 +1,116 @@
+{
+  "id": 26,
+  "slug": "lake-murten",
+  "name": "Lake Murten",
+  "aliases": [
+    "Lac de Morat"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 429.0,
+  "max_depth": 45.0,
+  "mean_depth": 23.18,
+  "area": 23000000.0,
+  "volume": 533153603.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "epfl-kiefer",
+    "swisstopo"
+  ],
+  "centroid": [
+    7.08265,
+    46.93113
+  ],
+  "bbox": [
+    7.0333,
+    46.90442,
+    7.13376,
+    46.95776
+  ],
+  "datasets": [
+    {
+      "id": "epfl-kiefer",
+      "type": "hypsometry",
+      "provider": {
+        "id": "epfl-kiefer",
+        "name": "Isabel Kiefer, EPFL",
+        "url": null
+      },
+      "citation": "Data sourced from Isabel Kiefer at EPFL.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/26/epfl-kiefer.json",
+        "csv": "hypsometry/26/epfl-kiefer.csv"
+      },
+      "stats": {
+        "max_depth": 45.0,
+        "surface_area": 23000000.0,
+        "volume": 533153603.0,
+        "mean_depth": 23.18
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_murten_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_murten_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        7.033,
+        46.905,
+        7.1327,
+        46.9575
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_murtensee/swissbathy3d_murtensee_2056_5728.esriasciigrid.zip",
+          "size": 115762784
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_murtensee/swissbathy3d_murtensee_2056_5728.xyz.zip",
+          "size": 160535351
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/26/outline.geojson"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 160,
+  "slug": "chammseeli",
+  "name": "Chammseeli",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2082.0,
+  "max_depth": 3.9,
+  "mean_depth": 1.25,
+  "area": 2167.0,
+  "volume": 2699.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afue-gl"
+  ],
+  "centroid": [
+    9.0846,
+    46.93145
+  ],
+  "bbox": [
+    9.0831,
+    46.9312,
+    9.0849,
+    46.9316
+  ],
+  "datasets": [
+    {
+      "id": "afue-gl",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afue-gl",
+        "name": "AFU, Canton of Glarus",
+        "url": null
+      },
+      "citation": "Amt für Umwelt und Energie, Kanton Glarus",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/160/afue-gl.json",
+        "csv": "hypsometry/160/afue-gl.csv"
+      },
+      "stats": {
+        "max_depth": 3.9,
+        "surface_area": 2167.0,
+        "volume": 2699.3,
+        "mean_depth": 1.25
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/160/outline.geojson"
+}

@@ -1,0 +1,19 @@
+id: 238
+slug: grosser-alpsee
+name: Großer Alpsee
+aliases:
+- Alpsee
+country:
+- DE
+elevation_m: 724.6
+outline:
+  eu_hydro:
+  - IW35015140
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/238.json
+  citation: null

@@ -1,0 +1,56 @@
+{
+  "id": 162,
+  "slug": "lago-di-tome",
+  "name": "Lago di Tome",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1692.0,
+  "max_depth": 38.0,
+  "mean_depth": 15.61,
+  "area": 57494.0,
+  "volume": 897264.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "spaas-ti"
+  ],
+  "centroid": [
+    8.69006,
+    46.36292
+  ],
+  "bbox": [
+    8.68805,
+    46.36148,
+    8.69164,
+    46.36504
+  ],
+  "datasets": [
+    {
+      "id": "spaas-ti",
+      "type": "hypsometry",
+      "provider": {
+        "id": "spaas-ti",
+        "name": "SPAAS, Canton of Ticino",
+        "url": null
+      },
+      "citation": "Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/162/spaas-ti.json",
+        "csv": "hypsometry/162/spaas-ti.csv"
+      },
+      "stats": {
+        "max_depth": 38.0,
+        "surface_area": 57494.0,
+        "volume": 897264.4,
+        "mean_depth": 15.61
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/162/outline.geojson"
+}

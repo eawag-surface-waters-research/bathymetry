@@ -1,0 +1,55 @@
+{
+  "id": 216,
+  "slug": "traunsee",
+  "name": "Traunsee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 423.0,
+  "max_depth": 185.0,
+  "mean_depth": 92.66,
+  "area": 24767900.0,
+  "volume": 2294969250.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    13.79628,
+    47.86337
+  ],
+  "bbox": [
+    13.76584,
+    47.80859,
+    13.82454,
+    47.91804
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/216/unknown.json",
+        "csv": "hypsometry/216/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 185.0,
+        "surface_area": 24767900.0,
+        "volume": 2294969250.0,
+        "mean_depth": 92.66
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/216/outline.geojson"
+}

@@ -1,0 +1,131 @@
+{
+  "id": 10,
+  "slug": "upper-lake-constance",
+  "name": "Upper Lake Constance",
+  "aliases": [
+    "Bodensee (Obersee) - Freiwasser international",
+    "Bodensee"
+  ],
+  "country": [
+    "AT",
+    "CH",
+    "DE"
+  ],
+  "elevation": 395.0,
+  "max_depth": 251.1,
+  "mean_depth": 100.38,
+  "area": 475495240.0,
+  "volume": 47728085074.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "igkb",
+    "swisstopo"
+  ],
+  "centroid": [
+    9.3466,
+    47.64766
+  ],
+  "bbox": [
+    8.88311,
+    47.47797,
+    9.75419,
+    47.81734
+  ],
+  "datasets": [
+    {
+      "id": "igkb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "igkb",
+        "name": "IGKB Tiefenschärfe",
+        "url": "https://www.igkb.org"
+      },
+      "citation": "IGKB-Projekt: Tiefenschärfe – Hochauflösende Vermessung Bodensee",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/10/igkb.json",
+        "csv": "hypsometry/10/igkb.csv"
+      },
+      "stats": {
+        "max_depth": 251.1,
+        "surface_area": 475495240.0,
+        "volume": 47728085074.0,
+        "mean_depth": 100.38
+      },
+      "default": true
+    },
+    {
+      "id": "igkb-link",
+      "type": "link",
+      "title": "IGKB Tiefenschärfe bathymetry",
+      "provider": {
+        "id": "igkb",
+        "name": "IGKB Tiefenschärfe",
+        "url": "https://www.igkb.org"
+      },
+      "licence": "unspecified",
+      "url": "https://www.igkb.org"
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_constance_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_constance_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.8584,
+        47.4785,
+        9.7519,
+        47.8172
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D (whole lake)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bodensee/swissbathy3d_bodensee_2056_5728.esriasciigrid.zip",
+          "size": 248088541
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bodensee/swissbathy3d_bodensee_2056_5728.xyz.zip",
+          "size": 379347138
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/10/outline.geojson"
+}

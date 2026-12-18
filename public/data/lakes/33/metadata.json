@@ -1,0 +1,58 @@
+{
+  "id": 33,
+  "slug": "tuerlersee",
+  "name": "Türlersee",
+  "aliases": [
+    "Tuerlersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 643.0,
+  "max_depth": 22.0,
+  "mean_depth": 13.02,
+  "area": 497485.0,
+  "volume": 6476797.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ribi-1975"
+  ],
+  "centroid": [
+    8.50129,
+    47.26912
+  ],
+  "bbox": [
+    8.49646,
+    47.26433,
+    8.51079,
+    47.27399
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/33/ribi-1975.json",
+        "csv": "hypsometry/33/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 22.0,
+        "surface_area": 497485.0,
+        "volume": 6476797.0,
+        "mean_depth": 13.02
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/33/outline.geojson"
+}

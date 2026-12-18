@@ -1,0 +1,56 @@
+{
+  "id": 143,
+  "slug": "hasensee-west",
+  "name": "Hasensee West",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 435.0,
+  "max_depth": 7.3,
+  "mean_depth": 4.51,
+  "area": 40791.0,
+  "volume": 183777.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afu-tg"
+  ],
+  "centroid": [
+    8.82752,
+    47.60815
+  ],
+  "bbox": [
+    8.8252,
+    47.607,
+    8.829,
+    47.6095
+  ],
+  "datasets": [
+    {
+      "id": "afu-tg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afu-tg",
+        "name": "AfU, Canton of Thurgau",
+        "url": null
+      },
+      "citation": "Amt für Umwelt, Kanton Thurgau",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/143/afu-tg.json",
+        "csv": "hypsometry/143/afu-tg.csv"
+      },
+      "stats": {
+        "max_depth": 7.3,
+        "surface_area": 40791.0,
+        "volume": 183777.0,
+        "mean_depth": 4.51
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/143/outline.geojson"
+}

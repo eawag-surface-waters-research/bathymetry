@@ -1,0 +1,116 @@
+{
+  "id": 2,
+  "slug": "lake-biel",
+  "name": "Lake Biel",
+  "aliases": [
+    "Bieler See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 429.0,
+  "max_depth": 74.0,
+  "mean_depth": 28.41,
+  "area": 39339329.0,
+  "volume": 1117542373.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "eawag-swissbathy3d",
+    "swisstopo"
+  ],
+  "centroid": [
+    7.17106,
+    47.08574
+  ],
+  "bbox": [
+    7.07248,
+    47.0376,
+    7.23625,
+    47.13384
+  ],
+  "datasets": [
+    {
+      "id": "eawag-swissbathy3d",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-swissbathy3d",
+        "name": "Eawag (from swisstopo swissBATHY3D)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/2/eawag-swissbathy3d.json",
+        "csv": "hypsometry/2/eawag-swissbathy3d.csv"
+      },
+      "stats": {
+        "max_depth": 74.0,
+        "surface_area": 39339329.0,
+        "volume": 1117542373.0,
+        "mean_depth": 28.41
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_biel_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_biel_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        7.0735,
+        47.0379,
+        7.2353,
+        47.1338
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bielersee/swissbathy3d_bielersee_2056_5728.esriasciigrid.zip",
+          "size": 161371757
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_bielersee/swissbathy3d_bielersee_2056_5728.xyz.zip",
+          "size": 240191380
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/2/outline.geojson"
+}

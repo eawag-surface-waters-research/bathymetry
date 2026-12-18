@@ -1,0 +1,119 @@
+{
+  "id": 1,
+  "slug": "lake-geneva",
+  "name": "Lake Geneva",
+  "aliases": [
+    "Le Leman",
+    "Lac Léman",
+    "Genfersee"
+  ],
+  "country": [
+    "CH",
+    "FR"
+  ],
+  "elevation": 372.0,
+  "max_depth": 310.0,
+  "mean_depth": 152.95,
+  "area": 582210000.0,
+  "volume": 89051592498.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "eawag-vector25",
+    "swisstopo"
+  ],
+  "centroid": [
+    6.39328,
+    46.36135
+  ],
+  "bbox": [
+    6.14818,
+    46.20433,
+    6.93093,
+    46.51838
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/1/eawag-vector25.json",
+        "csv": "hypsometry/1/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 310.0,
+        "surface_area": 582210000.0,
+        "volume": 89051592498.0,
+        "mean_depth": 152.95
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_geneva_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_geneva_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        6.1427,
+        46.2046,
+        6.9298,
+        46.5181
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacleman/swissbathy3d_lacleman_2056_5728.esriasciigrid.zip",
+          "size": 408778215
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lacleman/swissbathy3d_lacleman_2056_5728.xyz.zip",
+          "size": 704981020
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/1/outline.geojson"
+}

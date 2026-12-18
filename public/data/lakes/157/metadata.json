@@ -1,0 +1,56 @@
+{
+  "id": 157,
+  "slug": "berglimattsee",
+  "name": "Berglimattsee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2158.0,
+  "max_depth": 1.8,
+  "mean_depth": 0.87,
+  "area": 3639.0,
+  "volume": 3156.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "afue-gl"
+  ],
+  "centroid": [
+    9.12002,
+    46.96055
+  ],
+  "bbox": [
+    9.119,
+    46.9603,
+    9.1209,
+    46.9608
+  ],
+  "datasets": [
+    {
+      "id": "afue-gl",
+      "type": "hypsometry",
+      "provider": {
+        "id": "afue-gl",
+        "name": "AFU, Canton of Glarus",
+        "url": null
+      },
+      "citation": "Amt für Umwelt und Energie, Kanton Glarus",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/157/afue-gl.json",
+        "csv": "hypsometry/157/afue-gl.csv"
+      },
+      "stats": {
+        "max_depth": 1.8,
+        "surface_area": 3639.0,
+        "volume": 3156.7,
+        "mean_depth": 0.87
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/157/outline.geojson"
+}

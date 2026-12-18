@@ -1,0 +1,16 @@
+id: 167
+slug: schlossweiher
+name: Schlossweiher
+country:
+- CH
+elevation_m: 548.0
+outline:
+  file: raw/outlines/datalakes/167.geojson
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/167.json
+  citation: Amt für Wasser und Energie, Kanton St. Gallen

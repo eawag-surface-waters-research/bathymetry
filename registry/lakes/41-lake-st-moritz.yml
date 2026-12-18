@@ -1,0 +1,38 @@
+id: 41
+slug: lake-st-moritz
+name: Lake St. Moritz
+aliases:
+- Lej da S. Murezzan
+country:
+- CH
+elevation_m: 1768.0
+outline:
+  eu_hydro:
+  - IW35016647
+datasets:
+- id: ribi-1975
+  type: hypsometry
+  default: true
+  provider: ribi-1975
+  format: datalakes
+  source: raw/hypsometry/datalakes/41.json
+  citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_stmoritz_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_stmoritz_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 9.8365
+  - 46.4893
+  - 9.8559
+  - 46.4972

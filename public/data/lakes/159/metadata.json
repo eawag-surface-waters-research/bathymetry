@@ -1,0 +1,56 @@
+{
+  "id": 159,
+  "slug": "bildweiher",
+  "name": "Bildweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 641.0,
+  "max_depth": 1.6,
+  "mean_depth": 0.73,
+  "area": 15631.0,
+  "volume": 11479.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.30967,
+    47.40585
+  ],
+  "bbox": [
+    9.3073,
+    47.4053,
+    9.3106,
+    47.4064
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie, Kanton St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/159/awe-sg.json",
+        "csv": "hypsometry/159/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 1.6,
+        "surface_area": 15631.0,
+        "volume": 11479.2,
+        "mean_depth": 0.73
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/159/outline.geojson"
+}

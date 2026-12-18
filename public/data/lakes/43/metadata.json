@@ -1,0 +1,58 @@
+{
+  "id": 43,
+  "slug": "waegitalersee",
+  "name": "Wägitalersee",
+  "aliases": [
+    "Waegitaler See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 900.0,
+  "max_depth": 65.0,
+  "mean_depth": 33.88,
+  "area": 4097975.0,
+  "volume": 138857498.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.92276,
+    47.08694
+  ],
+  "bbox": [
+    8.9006,
+    47.06699,
+    8.93008,
+    47.10702
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/43/eawag-vector25.json",
+        "csv": "hypsometry/43/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 65.0,
+        "surface_area": 4097975.0,
+        "volume": 138857498.0,
+        "mean_depth": 33.88
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/43/outline.geojson"
+}

@@ -1,0 +1,80 @@
+afu-tg:
+  name: AfU, Canton of Thurgau
+  url: null
+  licence: unspecified
+afue-gl:
+  name: AFU, Canton of Glarus
+  url: null
+  licence: unspecified
+awe-sg:
+  name: AWE, Canton of St. Gallen
+  url: null
+  licence: unspecified
+awel-zh:
+  name: AWEL, Canton of Zurich
+  url: null
+  licence: unspecified
+barbieri-polli-1992:
+  name: Barbieri & Polli (1992)
+  url: null
+  licence: unspecified
+canton-bern:
+  name: Canton of Bern
+  url: null
+  licence: unspecified
+dge-vd:
+  name: DGE, Canton of Vaud
+  url: null
+  licence: unspecified
+dresti-fenocchi-2023:
+  name: Dresti & Fenocchi (2023)
+  url: https://doi.org/10.5281/zenodo.7585971
+  licence: unspecified
+eawag-swissbathy3d:
+  name: Eawag (from swisstopo swissBATHY3D)
+  url: null
+  licence: unspecified
+eawag-vector25:
+  name: Eawag (from swisstopo Vector25)
+  url: null
+  licence: unspecified
+epfl-kiefer:
+  name: Isabel Kiefer, EPFL
+  url: null
+  licence: unspecified
+gzuv-at:
+  name: GZÜV Austria
+  url: null
+  licence: unspecified
+igb-berlin:
+  name: IGB Berlin
+  url: null
+  licence: unspecified
+igkb:
+  name: IGKB Tiefenschärfe
+  url: https://www.igkb.org
+  licence: unspecified
+ribi-1975:
+  name: Ribi, Bührer & Ambühl (1975 ff.)
+  url: null
+  licence: unspecified
+spaas-ti:
+  name: SPAAS, Canton of Ticino
+  url: null
+  licence: unspecified
+swisstopo:
+  name: swisstopo
+  url: https://www.swisstopo.admin.ch
+  licence: swisstopo OGD (free use with attribution)
+unige-aphys:
+  name: Aquatic Physics Group, University of Geneva
+  url: null
+  licence: unspecified
+unknown:
+  name: Unknown (from Datalakes)
+  url: null
+  licence: unspecified
+wirth-2013:
+  name: Wirth et al. (2013)
+  url: null
+  licence: unspecified

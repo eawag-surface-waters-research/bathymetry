@@ -1,0 +1,56 @@
+{
+  "id": 128,
+  "slug": "lac-vert",
+  "name": "Lac Vert",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 838.0,
+  "max_depth": 14.3,
+  "mean_depth": 6.74,
+  "area": 6497.9,
+  "volume": 43769.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.3216,
+    47.24925
+  ],
+  "bbox": [
+    7.321,
+    47.2488,
+    7.3223,
+    47.2496
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/128/canton-bern.json",
+        "csv": "hypsometry/128/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 14.3,
+        "surface_area": 6497.9,
+        "volume": 43769.7,
+        "mean_depth": 6.74
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/128/outline.geojson"
+}

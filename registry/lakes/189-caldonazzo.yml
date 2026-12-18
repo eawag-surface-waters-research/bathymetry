@@ -1,0 +1,19 @@
+id: 189
+slug: caldonazzo
+name: Caldonazzo
+aliases:
+- Lago Di Candonazzo
+country:
+- IT
+elevation_m: 449.0
+outline:
+  eu_hydro:
+  - IW24002310
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/189.json
+  citation: null

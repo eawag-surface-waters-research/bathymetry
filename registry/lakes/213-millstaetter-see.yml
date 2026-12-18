@@ -1,0 +1,19 @@
+id: 213
+slug: millstaetter-see
+name: Millstätter See
+aliases:
+- Millstaetter See
+country:
+- AT
+elevation_m: 588.0
+outline:
+  eu_hydro:
+  - IW35014730
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/213.json
+  citation: Gewasseruberwachung GZUV Osterreich

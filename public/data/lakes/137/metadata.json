@@ -1,0 +1,56 @@
+{
+  "id": 137,
+  "slug": "atzenholzweiher",
+  "name": "Atzenholzweiher",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 529.0,
+  "max_depth": 3.46,
+  "mean_depth": 1.85,
+  "area": 17083.0,
+  "volume": 31544.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awe-sg"
+  ],
+  "centroid": [
+    9.33918,
+    47.49965
+  ],
+  "bbox": [
+    9.3386,
+    47.4988,
+    9.3422,
+    47.5004
+  ],
+  "datasets": [
+    {
+      "id": "awe-sg",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awe-sg",
+        "name": "AWE, Canton of St. Gallen",
+        "url": null
+      },
+      "citation": "Amt für Wasser und Energie St. Gallen",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/137/awe-sg.json",
+        "csv": "hypsometry/137/awe-sg.csv"
+      },
+      "stats": {
+        "max_depth": 3.46,
+        "surface_area": 17083.0,
+        "volume": 31544.3,
+        "mean_depth": 1.85
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/137/outline.geojson"
+}

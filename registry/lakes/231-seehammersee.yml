@@ -1,0 +1,19 @@
+id: 231
+slug: seehammersee
+name: Seehammersee
+aliases:
+- Seehamer See
+country:
+- DE
+elevation_m: 653.0
+outline:
+  eu_hydro:
+  - IW35015335
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/231.json
+  citation: null

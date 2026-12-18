@@ -1,0 +1,16 @@
+id: 13
+slug: lago-di-vogorno
+name: Lago di Vogorno
+country:
+- CH
+elevation_m: 470.0
+outline:
+  file: raw/outlines/datalakes/13.geojson
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/13.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)

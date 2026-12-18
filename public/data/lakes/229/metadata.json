@@ -1,0 +1,55 @@
+{
+  "id": 229,
+  "slug": "staffelsee",
+  "name": "Staffelsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 648.6,
+  "max_depth": 39.45,
+  "mean_depth": 10.05,
+  "area": 7046617.5,
+  "volume": 70846793.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.17098,
+    47.69413
+  ],
+  "bbox": [
+    11.13192,
+    47.6774,
+    11.1876,
+    47.71068
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/229/unknown.json",
+        "csv": "hypsometry/229/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 39.45,
+        "surface_area": 7046617.5,
+        "volume": 70846793.8,
+        "mean_depth": 10.05
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/229/outline.geojson"
+}

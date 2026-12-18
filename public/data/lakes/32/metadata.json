@@ -1,0 +1,56 @@
+{
+  "id": 32,
+  "slug": "lac-de-l-hongrin",
+  "name": "Lac de l'Hongrin",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1250.0,
+  "max_depth": 105.0,
+  "mean_depth": 33.27,
+  "area": 1498916.0,
+  "volume": 49862916.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    7.04437,
+    46.42267
+  ],
+  "bbox": [
+    7.02379,
+    46.41293,
+    7.07812,
+    46.43236
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/32/eawag-vector25.json",
+        "csv": "hypsometry/32/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 105.0,
+        "surface_area": 1498916.0,
+        "volume": 49862916.0,
+        "mean_depth": 33.27
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/32/outline.geojson"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 133,
+  "slug": "wyssensee",
+  "name": "Wyssensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 634.0,
+  "max_depth": 0.9,
+  "mean_depth": 0.29,
+  "area": 6786.1,
+  "volume": 1999.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    8.08065,
+    46.74965
+  ],
+  "bbox": [
+    8.0797,
+    46.7493,
+    8.082,
+    46.75
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/133/canton-bern.json",
+        "csv": "hypsometry/133/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 0.9,
+        "surface_area": 6786.1,
+        "volume": 1999.3,
+        "mean_depth": 0.29
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/133/outline.geojson"
+}

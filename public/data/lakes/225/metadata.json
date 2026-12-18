@@ -1,0 +1,55 @@
+{
+  "id": 225,
+  "slug": "walchensee",
+  "name": "Walchensee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 800.8,
+  "max_depth": 191.8,
+  "mean_depth": 80.43,
+  "area": 16202747.9,
+  "volume": 1303203881.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.3463,
+    47.59309
+  ],
+  "bbox": [
+    11.30616,
+    47.56867,
+    11.39333,
+    47.61795
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/225/unknown.json",
+        "csv": "hypsometry/225/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 191.8,
+        "surface_area": 16202747.9,
+        "volume": 1303203881.0,
+        "mean_depth": 80.43
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/225/outline.geojson"
+}

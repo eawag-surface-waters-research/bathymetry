@@ -1,0 +1,17 @@
+id: 215
+slug: ossiacher-see
+name: Ossiacher See
+country:
+- AT
+elevation_m: 501.0
+outline:
+  eu_hydro:
+  - IW35014693
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/215.json
+  citation: Gewasseruberwachung GZUV Osterreich

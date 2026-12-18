@@ -1,0 +1,17 @@
+id: 234
+slug: koenigssee
+name: Koenigssee
+country:
+- DE
+elevation_m: 603.3
+outline:
+  eu_hydro:
+  - IW35015155
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/234.json
+  citation: null

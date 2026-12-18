@@ -1,0 +1,294 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lake registry entry",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "name",
+    "country",
+    "datasets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Stable numeric id (Datalakes lake id for migrated lakes)"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Other names, used by search"
+    },
+    "country": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      }
+    },
+    "elevation_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "max_depth_m": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Only needed when no hypsometry/DEM gives it"
+    },
+    "outline": {
+      "type": "object",
+      "oneOf": [
+        {
+          "required": [
+            "eu_hydro"
+          ]
+        },
+        {
+          "required": [
+            "file"
+          ]
+        }
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "eu_hydro": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^IW[0-9]+$"
+          }
+        },
+        "file": {
+          "type": "string",
+          "description": "GeoJSON (EPSG:4326) path relative to the repo root"
+        }
+      }
+    },
+    "review": {
+      "type": "string",
+      "description": "Open data-quality issue; reported by --validate"
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "provider"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "type": {
+            "enum": [
+              "hypsometry",
+              "dem",
+              "link",
+              "download"
+            ]
+          },
+          "default": {
+            "type": "boolean"
+          },
+          "provider": {
+            "type": "string"
+          },
+          "format": {
+            "enum": [
+              "datalakes",
+              "csv"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "description": "Input file relative to the repo root"
+          },
+          "columns": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "scale": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "title": {
+            "type": "string"
+          },
+          "citation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "licence": {
+            "type": "string"
+          },
+          "tiles": {
+            "type": "object",
+            "required": [
+              "hillshade",
+              "terrain"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "hillshade": {
+                "type": "string"
+              },
+              "terrain": {
+                "type": "string"
+              }
+            },
+            "description": "XYZ tile URL templates; terrain encodes depth_m = -10000 + (R*65536+G*256+B)*0.1"
+          },
+          "hillshade_zoom": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "terrain_zoom": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "bounds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[west, south, east, north]"
+          },
+          "description": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "url"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "format": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "size": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": "bytes"
+                }
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "link"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "url"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "hypsometry"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "source"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "dem"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "tiles",
+                "bounds"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "download"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "files"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

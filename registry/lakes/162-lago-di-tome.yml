@@ -1,0 +1,17 @@
+id: 162
+slug: lago-di-tome
+name: Lago di Tome
+country:
+- CH
+elevation_m: 1692.0
+outline:
+  eu_hydro:
+  - IW24000703
+datasets:
+- id: spaas-ti
+  type: hypsometry
+  default: true
+  provider: spaas-ti
+  format: datalakes
+  source: raw/hypsometry/datalakes/162.json
+  citation: Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino

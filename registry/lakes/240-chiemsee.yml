@@ -1,0 +1,17 @@
+id: 240
+slug: chiemsee
+name: Chiemsee
+country:
+- DE
+elevation_m: 518.2
+outline:
+  eu_hydro:
+  - IW35000913
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/240.json
+  citation: null

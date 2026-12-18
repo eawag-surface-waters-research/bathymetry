@@ -1,0 +1,18 @@
+id: 73
+slug: baggersee-hunziken
+name: Baggersee Hunziken
+country:
+- CH
+elevation_m: 519.0
+outline:
+  eu_hydro:
+  - IW26001490
+datasets:
+- id: canton-bern
+  type: hypsometry
+  default: true
+  provider: canton-bern
+  format: datalakes
+  source: raw/hypsometry/datalakes/73.json
+  citation: Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements
+    by hand using echo sounding.

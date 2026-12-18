@@ -1,0 +1,17 @@
+id: 233
+slug: niedersonthofenersee
+name: Niedersonthofenersee
+country:
+- DE
+elevation_m: 703.0
+outline:
+  eu_hydro:
+  - IW35015165
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/233.json
+  citation: null

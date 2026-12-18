@@ -1,0 +1,58 @@
+{
+  "id": 125,
+  "slug": "triebtenseewli",
+  "name": "Triebtenseewli",
+  "aliases": [
+    "Triebtensee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2365.0,
+  "max_depth": 24.0,
+  "mean_depth": 10.97,
+  "area": 96605.0,
+  "volume": 1059422.4,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    8.29846,
+    46.55281
+  ],
+  "bbox": [
+    8.29436,
+    46.5513,
+    8.30118,
+    46.55436
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/125/canton-bern.json",
+        "csv": "hypsometry/125/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 24.0,
+        "surface_area": 96605.0,
+        "volume": 1059422.4,
+        "mean_depth": 10.97
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/125/outline.geojson"
+}

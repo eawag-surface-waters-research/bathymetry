@@ -1,0 +1,17 @@
+id: 170
+slug: wenigerweiher
+name: Wenigerweiher
+country:
+- CH
+elevation_m: 838.0
+outline:
+  eu_hydro:
+  - IW26009854
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/170.json
+  citation: Amt für Wasser und Energie, Kanton St. Gallen

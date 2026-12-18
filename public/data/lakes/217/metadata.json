@@ -1,0 +1,56 @@
+{
+  "id": 217,
+  "slug": "wallersee",
+  "name": "Wallersee",
+  "aliases": [],
+  "country": [
+    "AT"
+  ],
+  "elevation": 505.0,
+  "max_depth": 23.0,
+  "mean_depth": 12.8,
+  "area": 5944830.0,
+  "volume": 76112569.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    13.16934,
+    47.91413
+  ],
+  "bbox": [
+    13.14195,
+    47.89869,
+    13.20946,
+    47.92958
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/217/gzuv-at.json",
+        "csv": "hypsometry/217/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 23.0,
+        "surface_area": 5944830.0,
+        "volume": 76112569.0,
+        "mean_depth": 12.8
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/217/outline.geojson"
+}

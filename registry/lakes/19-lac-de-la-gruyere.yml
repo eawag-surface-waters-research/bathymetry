@@ -1,0 +1,38 @@
+id: 19
+slug: lac-de-la-gruyere
+name: Lac de la Gruyère
+aliases:
+- Lac de la Gruyere
+country:
+- CH
+elevation_m: 677.0
+outline:
+  eu_hydro:
+  - IW26001627
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: datalakes
+  source: raw/hypsometry/datalakes/19.json
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+- id: swissbathy3d
+  type: dem
+  provider: swisstopo
+  title: swissBATHY3D (tiles by headwater.ch)
+  licence: swisstopo OGD (free use with attribution)
+  tiles:
+    hillshade: https://assets.headwater.ch/tiles_gruyere_hillshade/{z}/{x}/{y}.png
+    terrain: https://assets.headwater.ch/tiles_gruyere_terrain/{z}/{x}/{y}.png
+  hillshade_zoom:
+  - 7
+  - 13
+  terrain_zoom:
+  - 7
+  - 12
+  bounds:
+  - 7.0783
+  - 46.6126
+  - 7.1216
+  - 46.718

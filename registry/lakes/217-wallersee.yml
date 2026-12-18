@@ -1,0 +1,17 @@
+id: 217
+slug: wallersee
+name: Wallersee
+country:
+- AT
+elevation_m: 505.0
+outline:
+  eu_hydro:
+  - IW35015416
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/217.json
+  citation: Gewasseruberwachung GZUV Osterreich

@@ -1,0 +1,90 @@
+{
+  "id": 22,
+  "slug": "upper-lake-lugano",
+  "name": "Upper Lake Lugano",
+  "aliases": [
+    "Lago di Lugano"
+  ],
+  "country": [
+    "CH",
+    "IT"
+  ],
+  "elevation": 271.0,
+  "max_depth": 288.0,
+  "mean_depth": 169.62,
+  "area": 27500000.0,
+  "volume": 4664550000.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": false,
+  "providers": [
+    "barbieri-polli-1992",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.97806,
+    45.9947
+  ],
+  "bbox": [
+    8.9484,
+    45.9537,
+    9.1253,
+    46.0357
+  ],
+  "datasets": [
+    {
+      "id": "barbieri-polli-1992",
+      "type": "hypsometry",
+      "provider": {
+        "id": "barbieri-polli-1992",
+        "name": "Barbieri & Polli (1992)",
+        "url": null
+      },
+      "citation": "Barbieri and Polli, Description of Lake Lugano (1992)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/22/barbieri-polli-1992.json",
+        "csv": "hypsometry/22/barbieri-polli-1992.csv"
+      },
+      "stats": {
+        "max_depth": 288.0,
+        "surface_area": 27500000.0,
+        "volume": 4664550000.0,
+        "mean_depth": 169.62
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_lugano_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_lugano_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.8599,
+        45.9037,
+        9.1253,
+        46.0357
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/22/outline.geojson"
+}

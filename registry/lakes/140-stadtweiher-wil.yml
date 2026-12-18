@@ -1,0 +1,17 @@
+id: 140
+slug: stadtweiher-wil
+name: Stadtweiher Wil
+country:
+- CH
+elevation_m: 579.0
+outline:
+  eu_hydro:
+  - IW26001537
+datasets:
+- id: awe-sg
+  type: hypsometry
+  default: true
+  provider: awe-sg
+  format: datalakes
+  source: raw/hypsometry/datalakes/140.json
+  citation: Amt für Wasser und Energie St. Gallen

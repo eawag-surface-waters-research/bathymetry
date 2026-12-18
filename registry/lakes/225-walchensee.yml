@@ -1,0 +1,17 @@
+id: 225
+slug: walchensee
+name: Walchensee
+country:
+- DE
+elevation_m: 800.8
+outline:
+  eu_hydro:
+  - IW35015156
+datasets:
+- id: unknown
+  type: hypsometry
+  default: true
+  provider: unknown
+  format: datalakes
+  source: raw/hypsometry/datalakes/225.json
+  citation: null

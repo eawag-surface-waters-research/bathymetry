@@ -1,0 +1,58 @@
+{
+  "id": 70,
+  "slug": "bachsee-bachalpsee",
+  "name": "Bachsee (Bachalpsee)",
+  "aliases": [
+    "Bachsee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2265.0,
+  "max_depth": 15.8,
+  "mean_depth": 7.27,
+  "area": 80287.6,
+  "volume": 583342.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    8.02116,
+    46.66947
+  ],
+  "bbox": [
+    8.01821,
+    46.66812,
+    8.02427,
+    46.67097
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/70/canton-bern.json",
+        "csv": "hypsometry/70/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 15.8,
+        "surface_area": 80287.6,
+        "volume": 583342.2,
+        "mean_depth": 7.27
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/70/outline.geojson"
+}

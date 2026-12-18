@@ -1,0 +1,55 @@
+{
+  "id": 235,
+  "slug": "kochelsee",
+  "name": "Kochelsee",
+  "aliases": [],
+  "country": [
+    "DE"
+  ],
+  "elevation": 598.8,
+  "max_depth": 65.8,
+  "mean_depth": 33.12,
+  "area": 5487175.2,
+  "volume": 181754688.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.33954,
+    47.64838
+  ],
+  "bbox": [
+    11.31301,
+    47.6336,
+    11.36249,
+    47.66315
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/235/unknown.json",
+        "csv": "hypsometry/235/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 65.8,
+        "surface_area": 5487175.2,
+        "volume": 181754688.0,
+        "mean_depth": 33.12
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/235/outline.geojson"
+}

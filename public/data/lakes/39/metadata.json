@@ -1,0 +1,116 @@
+{
+  "id": 39,
+  "slug": "lake-zug",
+  "name": "Lake Zug",
+  "aliases": [
+    "Zuger See"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 417.0,
+  "max_depth": 198.0,
+  "mean_depth": 84.45,
+  "area": 38369224.0,
+  "volume": 3240414904.0,
+  "has_hypsometry": true,
+  "has_dem": true,
+  "has_3d_download": true,
+  "providers": [
+    "eawag-swissbathy3d",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.47992,
+    47.12196
+  ],
+  "bbox": [
+    8.45291,
+    47.06139,
+    8.5282,
+    47.18231
+  ],
+  "datasets": [
+    {
+      "id": "eawag-swissbathy3d",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-swissbathy3d",
+        "name": "Eawag (from swisstopo swissBATHY3D)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/39/eawag-swissbathy3d.json",
+        "csv": "hypsometry/39/eawag-swissbathy3d.csv"
+      },
+      "stats": {
+        "max_depth": 198.0,
+        "surface_area": 38369224.0,
+        "volume": 3240414904.0,
+        "mean_depth": 84.45
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d",
+      "type": "dem",
+      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "tiles": {
+        "hillshade": "https://assets.headwater.ch/tiles_zug_hillshade/{z}/{x}/{y}.png",
+        "terrain": "https://assets.headwater.ch/tiles_zug_terrain/{z}/{x}/{y}.png"
+      },
+      "bounds": [
+        8.4532,
+        47.0622,
+        8.5271,
+        47.1819
+      ],
+      "hillshade_zoom": [
+        7,
+        13
+      ],
+      "terrain_zoom": [
+        7,
+        12
+      ],
+      "terrain_encoding": "depth_m = -10000 + (R*65536 + G*256 + B) * 0.1"
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zugersee/swissbathy3d_zugersee_2056_5728.esriasciigrid.zip",
+          "size": 74676203
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_zugersee/swissbathy3d_zugersee_2056_5728.xyz.zip",
+          "size": 182352527
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/39/outline.geojson"
+}

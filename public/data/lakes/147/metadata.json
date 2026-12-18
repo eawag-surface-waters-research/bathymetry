@@ -1,0 +1,56 @@
+{
+  "id": 147,
+  "slug": "egelsee",
+  "name": "Egelsee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 494.0,
+  "max_depth": 6.03,
+  "mean_depth": 3.56,
+  "area": 42788.5,
+  "volume": 152458.2,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "awel-zh"
+  ],
+  "centroid": [
+    8.81774,
+    47.25755
+  ],
+  "bbox": [
+    8.81581,
+    47.25664,
+    8.81964,
+    47.25839
+  ],
+  "datasets": [
+    {
+      "id": "awel-zh",
+      "type": "hypsometry",
+      "provider": {
+        "id": "awel-zh",
+        "name": "AWEL, Canton of Zurich",
+        "url": null
+      },
+      "citation": "Amt für Abfall, Wasser, Energie und Luft, Kanton Zürich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/147/awel-zh.json",
+        "csv": "hypsometry/147/awel-zh.csv"
+      },
+      "stats": {
+        "max_depth": 6.03,
+        "surface_area": 42788.5,
+        "volume": 152458.2,
+        "mean_depth": 3.56
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/147/outline.geojson"
+}

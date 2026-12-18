@@ -1,0 +1,57 @@
+{
+  "id": 189,
+  "slug": "caldonazzo",
+  "name": "Caldonazzo",
+  "aliases": [
+    "Lago Di Candonazzo"
+  ],
+  "country": [
+    "IT"
+  ],
+  "elevation": 449.0,
+  "max_depth": 48.0,
+  "mean_depth": 24.07,
+  "area": 5218509.0,
+  "volume": 125617439.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "unknown"
+  ],
+  "centroid": [
+    11.24163,
+    46.01971
+  ],
+  "bbox": [
+    11.22921,
+    46.00181,
+    11.26563,
+    46.03817
+  ],
+  "datasets": [
+    {
+      "id": "unknown",
+      "type": "hypsometry",
+      "provider": {
+        "id": "unknown",
+        "name": "Unknown (from Datalakes)",
+        "url": null
+      },
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/189/unknown.json",
+        "csv": "hypsometry/189/unknown.csv"
+      },
+      "stats": {
+        "max_depth": 48.0,
+        "surface_area": 5218509.0,
+        "volume": 125617439.0,
+        "mean_depth": 24.07
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/189/outline.geojson"
+}

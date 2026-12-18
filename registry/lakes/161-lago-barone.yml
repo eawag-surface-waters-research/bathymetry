@@ -1,0 +1,17 @@
+id: 161
+slug: lago-barone
+name: Lago Barone
+country:
+- CH
+elevation_m: 2390.0
+outline:
+  eu_hydro:
+  - IW24003646
+datasets:
+- id: spaas-ti
+  type: hypsometry
+  default: true
+  provider: spaas-ti
+  format: datalakes
+  source: raw/hypsometry/datalakes/161.json
+  citation: Sezione della protezione dell’aria, dell’acqua e del suolo, Canton Ticino

@@ -1,0 +1,58 @@
+{
+  "id": 172,
+  "slug": "lioson",
+  "name": "Lioson",
+  "aliases": [
+    "Lac Lioson"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1848.0,
+  "max_depth": 28.0,
+  "mean_depth": 12.87,
+  "area": 65657.0,
+  "volume": 845059.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "dge-vd"
+  ],
+  "centroid": [
+    7.12886,
+    46.38606
+  ],
+  "bbox": [
+    7.12645,
+    46.38498,
+    7.13116,
+    46.38742
+  ],
+  "datasets": [
+    {
+      "id": "dge-vd",
+      "type": "hypsometry",
+      "provider": {
+        "id": "dge-vd",
+        "name": "DGE, Canton of Vaud",
+        "url": null
+      },
+      "citation": "Direction générale de l'environnement, Canton de Vaud",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/172/dge-vd.json",
+        "csv": "hypsometry/172/dge-vd.csv"
+      },
+      "stats": {
+        "max_depth": 28.0,
+        "surface_area": 65657.0,
+        "volume": 845059.0,
+        "mean_depth": 12.87
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/172/outline.geojson"
+}

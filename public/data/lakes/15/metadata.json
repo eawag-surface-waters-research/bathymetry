@@ -1,0 +1,58 @@
+{
+  "id": 15,
+  "slug": "lake-cadagno",
+  "name": "Lake Cadagno",
+  "aliases": [
+    "Lago Cadagno"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1921.0,
+  "max_depth": 21.0,
+  "mean_depth": 10.47,
+  "area": 231959.0,
+  "volume": 2427989.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-swissbathy3d"
+  ],
+  "centroid": [
+    8.71181,
+    46.55019
+  ],
+  "bbox": [
+    8.70647,
+    46.54813,
+    8.71689,
+    46.55221
+  ],
+  "datasets": [
+    {
+      "id": "eawag-swissbathy3d",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-swissbathy3d",
+        "name": "Eawag (from swisstopo swissBATHY3D)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo swissBathy3D)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/15/eawag-swissbathy3d.json",
+        "csv": "hypsometry/15/eawag-swissbathy3d.csv"
+      },
+      "stats": {
+        "max_depth": 21.0,
+        "surface_area": 231959.0,
+        "volume": 2427989.0,
+        "mean_depth": 10.47
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/15/outline.geojson"
+}

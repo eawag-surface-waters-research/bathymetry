@@ -1,0 +1,58 @@
+{
+  "id": 218,
+  "slug": "woerthersee",
+  "name": "Wörthersee",
+  "aliases": [
+    "Woerther See"
+  ],
+  "country": [
+    "AT"
+  ],
+  "elevation": 439.0,
+  "max_depth": 80.0,
+  "mean_depth": 42.36,
+  "area": 19266376.0,
+  "volume": 816183263.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "gzuv-at"
+  ],
+  "centroid": [
+    14.08836,
+    46.62161
+  ],
+  "bbox": [
+    14.04349,
+    46.60633,
+    14.25447,
+    46.63689
+  ],
+  "datasets": [
+    {
+      "id": "gzuv-at",
+      "type": "hypsometry",
+      "provider": {
+        "id": "gzuv-at",
+        "name": "GZÜV Austria",
+        "url": null
+      },
+      "citation": "Gewasseruberwachung GZUV Osterreich",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/218/gzuv-at.json",
+        "csv": "hypsometry/218/gzuv-at.csv"
+      },
+      "stats": {
+        "max_depth": 80.0,
+        "surface_area": 19266376.0,
+        "volume": 816183263.0,
+        "mean_depth": 42.36
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/218/outline.geojson"
+}

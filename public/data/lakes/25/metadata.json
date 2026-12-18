@@ -1,0 +1,86 @@
+{
+  "id": 25,
+  "slug": "lake-lungern",
+  "name": "Lake Lungern",
+  "aliases": [
+    "Lungerersee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 688.0,
+  "max_depth": 68.0,
+  "mean_depth": 32.96,
+  "area": 1991120.0,
+  "volume": 65621998.6,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": true,
+  "providers": [
+    "ribi-1975",
+    "swisstopo"
+  ],
+  "centroid": [
+    8.15936,
+    46.798
+  ],
+  "bbox": [
+    8.15081,
+    46.78319,
+    8.1757,
+    46.81341
+  ],
+  "datasets": [
+    {
+      "id": "ribi-1975",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ribi-1975",
+        "name": "Ribi, Bührer & Ambühl (1975 ff.)",
+        "url": null
+      },
+      "citation": "Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/25/ribi-1975.json",
+        "csv": "hypsometry/25/ribi-1975.csv"
+      },
+      "stats": {
+        "max_depth": 68.0,
+        "surface_area": 1991120.0,
+        "volume": 65621998.6,
+        "mean_depth": 32.96
+      },
+      "default": true
+    },
+    {
+      "id": "swissbathy3d-download",
+      "type": "download",
+      "title": "swissBATHY3D",
+      "provider": {
+        "id": "swisstopo",
+        "name": "swisstopo",
+        "url": "https://www.swisstopo.admin.ch"
+      },
+      "licence": "swisstopo OGD (free use with attribution)",
+      "url": "https://www.swisstopo.admin.ch/en/height-model-swissbathy3d",
+      "description": "Lake-bed elevation model, 1 m grid, LV95 (EPSG:2056) / LN02 heights",
+      "files": [
+        {
+          "label": "ESRI ASCII grid",
+          "format": "asc.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lungernsee/swissbathy3d_lungernsee_2056_5728.esriasciigrid.zip",
+          "size": 6874075
+        },
+        {
+          "label": "XYZ points",
+          "format": "xyz.zip",
+          "url": "https://data.geo.admin.ch/ch.swisstopo.swissbathy3d/swissbathy3d_lungernsee/swissbathy3d_lungernsee_2056_5728.xyz.zip",
+          "size": 10846289
+        }
+      ]
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/25/outline.geojson"
+}

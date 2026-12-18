@@ -1,0 +1,19 @@
+id: 214
+slug: obertrumer
+name: Obertrumer
+aliases:
+- Obertrumer See
+country:
+- AT
+elevation_m: 503.0
+outline:
+  eu_hydro:
+  - IW35015469
+datasets:
+- id: gzuv-at
+  type: hypsometry
+  default: true
+  provider: gzuv-at
+  format: datalakes
+  source: raw/hypsometry/datalakes/214.json
+  citation: Gewasseruberwachung GZUV Osterreich

@@ -1,0 +1,56 @@
+{
+  "id": 71,
+  "slug": "baggersee-boenigen",
+  "name": "Baggersee Bönigen",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 564.0,
+  "max_depth": 6.5,
+  "mean_depth": 3.35,
+  "area": 10694.7,
+  "volume": 35792.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "canton-bern"
+  ],
+  "centroid": [
+    7.88935,
+    46.69125
+  ],
+  "bbox": [
+    7.8884,
+    46.6908,
+    7.8902,
+    46.6917
+  ],
+  "datasets": [
+    {
+      "id": "canton-bern",
+      "type": "hypsometry",
+      "provider": {
+        "id": "canton-bern",
+        "name": "Canton of Bern",
+        "url": null
+      },
+      "citation": "Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements by hand using echo sounding.",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/71/canton-bern.json",
+        "csv": "hypsometry/71/canton-bern.csv"
+      },
+      "stats": {
+        "max_depth": 6.5,
+        "surface_area": 10694.7,
+        "volume": 35792.8,
+        "mean_depth": 3.35
+      },
+      "default": true
+    }
+  ],
+  "warnings": [],
+  "outline": "lakes/71/outline.geojson"
+}

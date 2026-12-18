@@ -1,0 +1,18 @@
+id: 83
+slug: cul-des-pres
+name: Cul des Près
+country:
+- CH
+elevation_m: 796.0
+outline:
+  eu_hydro:
+  - IW11003749
+datasets:
+- id: canton-bern
+  type: hypsometry
+  default: true
+  provider: canton-bern
+  format: datalakes
+  source: raw/hypsometry/datalakes/83.json
+  citation: Data sourced from the Canton of Berne. The morphology data is based on relatively few measurements
+    by hand using echo sounding.
