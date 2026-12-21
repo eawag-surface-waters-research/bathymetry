@@ -1,0 +1,25 @@
+id: 291
+slug: grand-lac-de-clairvaux
+name: Grand Lac de Clairvaux
+aliases:
+- Lac de Clairvaux
+country:
+- FR
+elevation_m: 525
+outline:
+  eu_hydro:
+  - IW11001263
+datasets:
+- id: ofb
+  type: hypsometry
+  default: true
+  provider: ofb
+  format: csv
+  source: raw/hypsometry/ofb/291.csv
+  citation: OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016
+  note: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known; the outline includes the reed belt, so area and volume are larger than the water agency's (0.56 km2, 5.0 million m3)
+- id: ofb-soundings
+  type: link
+  provider: ofb
+  title: Original depth soundings
+  url: https://www.data.gouv.fr/datasets/bathymetrie-plans-deau

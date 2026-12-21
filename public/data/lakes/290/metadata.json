@@ -1,0 +1,71 @@
+{
+  "id": 290,
+  "slug": "lac-de-remoray",
+  "name": "Lac de Remoray",
+  "aliases": [],
+  "country": [
+    "FR"
+  ],
+  "elevation": 851,
+  "max_depth": 30.0,
+  "mean_depth": 13.34,
+  "area": 980294.0,
+  "volume": 13073039.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ofb"
+  ],
+  "centroid": [
+    6.26441,
+    46.76976
+  ],
+  "bbox": [
+    6.25782,
+    46.76419,
+    6.27049,
+    46.77849
+  ],
+  "datasets": [
+    {
+      "id": "ofb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "citation": "OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016",
+      "licence": "Licence Ouverte 2.0",
+      "files": {
+        "json": "hypsometry/290/ofb.json",
+        "csv": "hypsometry/290/ofb.csv"
+      },
+      "stats": {
+        "max_depth": 30.0,
+        "surface_area": 980294.0,
+        "volume": 13073039.0,
+        "mean_depth": 13.34
+      },
+      "default": true
+    },
+    {
+      "id": "ofb-soundings",
+      "type": "link",
+      "title": "Original depth soundings",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "licence": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+    }
+  ],
+  "warnings": [
+    "ofb: volume integrated from area (not provided)",
+    "ofb: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known; the water agency gives a smaller lake (0.70 km2, 9.6 million m3)"
+  ],
+  "outline": "lakes/290/outline.geojson"
+}

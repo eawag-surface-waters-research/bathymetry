@@ -1,0 +1,25 @@
+id: 289
+slug: lac-de-saint-point
+name: Lac de Saint-Point
+aliases:
+- Lac de Malbuisson
+country:
+- FR
+elevation_m: 850
+outline:
+  eu_hydro:
+  - IW11003650
+datasets:
+- id: ofb
+  type: hypsometry
+  default: true
+  provider: ofb
+  format: csv
+  source: raw/hypsometry/ofb/289.csv
+  citation: OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016
+  note: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known
+- id: ofb-soundings
+  type: link
+  provider: ofb
+  title: Original depth soundings
+  url: https://www.data.gouv.fr/datasets/bathymetrie-plans-deau

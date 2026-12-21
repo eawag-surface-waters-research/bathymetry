@@ -1,0 +1,73 @@
+{
+  "id": 289,
+  "slug": "lac-de-saint-point",
+  "name": "Lac de Saint-Point",
+  "aliases": [
+    "Lac de Malbuisson"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 850,
+  "max_depth": 44.9,
+  "mean_depth": 22.28,
+  "area": 4080221.0,
+  "volume": 90901982.7,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ofb"
+  ],
+  "centroid": [
+    6.31061,
+    46.81326
+  ],
+  "bbox": [
+    6.28729,
+    46.79192,
+    6.33972,
+    46.83854
+  ],
+  "datasets": [
+    {
+      "id": "ofb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "citation": "OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016",
+      "licence": "Licence Ouverte 2.0",
+      "files": {
+        "json": "hypsometry/289/ofb.json",
+        "csv": "hypsometry/289/ofb.csv"
+      },
+      "stats": {
+        "max_depth": 44.9,
+        "surface_area": 4080221.0,
+        "volume": 90901982.7,
+        "mean_depth": 22.28
+      },
+      "default": true
+    },
+    {
+      "id": "ofb-soundings",
+      "type": "link",
+      "title": "Original depth soundings",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "licence": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+    }
+  ],
+  "warnings": [
+    "ofb: volume integrated from area (not provided)",
+    "ofb: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known"
+  ],
+  "outline": "lakes/289/outline.geojson"
+}

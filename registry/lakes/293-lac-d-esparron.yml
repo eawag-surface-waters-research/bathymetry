@@ -1,0 +1,24 @@
+id: 293
+slug: lac-d-esparron
+name: Lac d'Esparron
+aliases:
+- Lac de Gréoux
+country:
+- FR
+elevation_m: 359
+outline:
+  file: raw/outlines/293.geojson
+datasets:
+- id: ofb
+  type: hypsometry
+  default: true
+  provider: ofb
+  format: csv
+  source: raw/hypsometry/ofb/293.csv
+  citation: OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016
+  note: made from depth soundings of September 2010 and the EU-Hydro shoreline, the water level during the survey is not known; without the gorge upstream (about 1 km2), and the deepest sounding is about 5 m short of the published maximum depth
+- id: ofb-soundings
+  type: link
+  provider: ofb
+  title: Original depth soundings
+  url: https://www.data.gouv.fr/datasets/bathymetrie-plans-deau

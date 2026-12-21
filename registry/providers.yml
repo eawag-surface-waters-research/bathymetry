@@ -70,6 +70,10 @@ mope-si:
   name: MOPE, Republic of Slovenia
   url: null
   licence: unspecified
+ofb:
+  name: OFB, French Biodiversity Office
+  url: https://www.data.gouv.fr/datasets/bathymetrie-plans-deau
+  licence: Licence Ouverte 2.0
 ola-inrae:
   name: OLA, INRAE CARRTEL
   url: https://si-ola.inrae.fr

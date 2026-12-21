@@ -20,7 +20,8 @@ export default function About() {
       <h2>Data</h2>
       <ul>
         <li>Hypsometric curves were collected for the Datalakes project at Eawag from cantonal and national agencies,
-          research groups and publications. Each lake page lists the source of its curve.</li>
+          research groups and publications. Each lake page lists the source of its curve. Curves of some French lakes were made from
+          depth soundings published by OFB, the French Biodiversity Office (Licence Ouverte 2.0).</li>
         <li>Bathymetry maps are derived from swisstopo swissBATHY3D or, for some lakes, interpolated
           from Vector25 depth contours, which is less detailed (tiles hosted by headwater.ch). The swissBATHY3D
           bathymetry itself (ESRI ASCII grid and XYZ points, LV95 / LN02) is downloaded directly from swisstopo.</li>

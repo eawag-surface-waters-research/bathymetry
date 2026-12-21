@@ -1,0 +1,73 @@
+{
+  "id": 293,
+  "slug": "lac-d-esparron",
+  "name": "Lac d'Esparron",
+  "aliases": [
+    "Lac de Gréoux"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 359,
+  "max_depth": 49.8,
+  "mean_depth": 24.55,
+  "area": 2908497.0,
+  "volume": 71394761.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ofb"
+  ],
+  "centroid": [
+    5.94285,
+    43.73615
+  ],
+  "bbox": [
+    5.92634,
+    43.72226,
+    5.97304,
+    43.75492
+  ],
+  "datasets": [
+    {
+      "id": "ofb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "citation": "OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016",
+      "licence": "Licence Ouverte 2.0",
+      "files": {
+        "json": "hypsometry/293/ofb.json",
+        "csv": "hypsometry/293/ofb.csv"
+      },
+      "stats": {
+        "max_depth": 49.8,
+        "surface_area": 2908497.0,
+        "volume": 71394761.3,
+        "mean_depth": 24.55
+      },
+      "default": true
+    },
+    {
+      "id": "ofb-soundings",
+      "type": "link",
+      "title": "Original depth soundings",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "licence": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+    }
+  ],
+  "warnings": [
+    "ofb: volume integrated from area (not provided)",
+    "ofb: made from depth soundings of September 2010 and the EU-Hydro shoreline, the water level during the survey is not known; without the gorge upstream (about 1 km2), and the deepest sounding is about 5 m short of the published maximum depth"
+  ],
+  "outline": "lakes/293/outline.geojson"
+}

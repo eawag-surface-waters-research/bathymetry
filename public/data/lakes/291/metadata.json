@@ -1,0 +1,73 @@
+{
+  "id": 291,
+  "slug": "grand-lac-de-clairvaux",
+  "name": "Grand Lac de Clairvaux",
+  "aliases": [
+    "Lac de Clairvaux"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 525,
+  "max_depth": 21.7,
+  "mean_depth": 9.57,
+  "area": 626953.0,
+  "volume": 5999062.8,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ofb"
+  ],
+  "centroid": [
+    5.74908,
+    46.56492
+  ],
+  "bbox": [
+    5.74464,
+    46.56069,
+    5.75377,
+    46.57144
+  ],
+  "datasets": [
+    {
+      "id": "ofb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "citation": "OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016",
+      "licence": "Licence Ouverte 2.0",
+      "files": {
+        "json": "hypsometry/291/ofb.json",
+        "csv": "hypsometry/291/ofb.csv"
+      },
+      "stats": {
+        "max_depth": 21.7,
+        "surface_area": 626953.0,
+        "volume": 5999062.8,
+        "mean_depth": 9.57
+      },
+      "default": true
+    },
+    {
+      "id": "ofb-soundings",
+      "type": "link",
+      "title": "Original depth soundings",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "licence": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+    }
+  ],
+  "warnings": [
+    "ofb: volume integrated from area (not provided)",
+    "ofb: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known; the outline includes the reed belt, so area and volume are larger than the water agency's (0.56 km2, 5.0 million m3)"
+  ],
+  "outline": "lakes/291/outline.geojson"
+}

@@ -15,7 +15,7 @@ registry/providers.yml           data providers (name, url, licence)
 registry/schema.json             JSON Schema for lake files
 registry/matches_review.csv      how each migrated lake was matched to an EU-Hydro outline
 raw/                             pipeline inputs (hypsometry files, Datalakes outlines; see Raw data for what is not in git)
-pipeline/                        build.py, eu_hydro.py, hypsometry.py, outlines.py, vector25_hypsometry.py, import_datalakes.py (one-off), tests/
+pipeline/                        build.py, eu_hydro.py, hypsometry.py, outlines.py, vector25_hypsometry.py, ofb_hypsometry.py, import_datalakes.py (one-off), tests/
 pipeline/tiles/                  scripts that make the depth map tiles (run by hand, not part of build.py)
 public/data/                     pipeline output (generated: rebuild, don't edit by hand)
 src/                             React app
@@ -44,6 +44,7 @@ The hypsometry files and Datalakes outlines are in git. These inputs are not:
 | EU-Hydro v1.3 lake polygons | `pipeline.build` | By hand, needs a free Copernicus login: see below | `raw/eu_hydro/europe_surface_water.gpkg`, or set `BATHY_EU_HYDRO` |
 | swissBATHY3D grids | `pipeline/tiles/swissbathy_hillshade.py` | Automatic: downloaded from swisstopo if not there (up to several hundred MB per lake) | `raw/dem/tiles/` |
 | Vector25 depth contours | `pipeline/tiles/bathymetry_dem.py`, `pipeline.vector25_hypsometry` | By hand, no known public download: `Vector25_Contour_All_Lakes` in Eawag's internal geodata | `raw/dem/vector25/bathymetry_Lakes_CH.*` |
+| French lake depth soundings (OFB, 99 MB) | `pipeline.ofb_hypsometry` | By hand: [Bathymétrie plans d'eau](https://www.data.gouv.fr/datasets/bathymetrie-plans-deau) on data.gouv.fr, no login | `raw/dem/ofb/points_bathy_bruts_plans_d_eau_20161020.tab`, or `--file` |
 
 The website and `npm` commands need none of them. A script that lacks an input stops and says how to get it.
 
@@ -73,7 +74,7 @@ npm test
    next free id in this registry, as Datalakes may use it for another lake. Create `registry/lakes/{id}-{slug}.yml`:
 
    ```yaml
-   id: 289
+   id: 999                                  # the id Datalakes gave the lake
    slug: lago-di-varese
    name: Lago di Varese
    aliases: [Lake Varese]
@@ -116,6 +117,14 @@ from the surface, per-layer segments) and records a warning when it has to recom
 `raw/hypsometry/vector25/{id}.csv`; no DEM is made. The files are in git, so this only has to be run to change them.
 To add a lake, add its id and shapefile name to `LAKES` in the script. The curves end at the deepest contour
 rather than the deepest point, which the `note` of the dataset tells users (it is added to `warnings` in the API).
+
+### Curves from French depth soundings
+
+`python -m pipeline.ofb_hypsometry --file FILE` joins the soundings published by OFB and the lake's outline (depth 0)
+into a surface of triangles, measures the area at or below each metre and writes `raw/hypsometry/ofb/{id}.csv`; no DEM
+is made. The files are in git, so this only has to be run to change them, or after changing one of the outlines.
+To add a lake, create its registry file first, then add its id and `code_gene` to `LAKES` in the script. Compare the
+result with published values: Lac des Rousses (V2405043) was left out because its few soundings miss the deepest part.
 
 ## Deployment
 

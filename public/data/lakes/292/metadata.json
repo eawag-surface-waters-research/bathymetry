@@ -1,0 +1,73 @@
+{
+  "id": 292,
+  "slug": "lac-d-ilay",
+  "name": "Lac d'Ilay",
+  "aliases": [
+    "Lac de la Motte"
+  ],
+  "country": [
+    "FR"
+  ],
+  "elevation": 774,
+  "max_depth": 31.8,
+  "mean_depth": 11.12,
+  "area": 737143.0,
+  "volume": 8196217.3,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "ofb"
+  ],
+  "centroid": [
+    5.89691,
+    46.62486
+  ],
+  "bbox": [
+    5.88864,
+    46.61719,
+    5.90488,
+    46.63183
+  ],
+  "datasets": [
+    {
+      "id": "ofb",
+      "type": "hypsometry",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "citation": "OFB (formerly Onema), depth soundings of French lakes, version of 20 October 2016",
+      "licence": "Licence Ouverte 2.0",
+      "files": {
+        "json": "hypsometry/292/ofb.json",
+        "csv": "hypsometry/292/ofb.csv"
+      },
+      "stats": {
+        "max_depth": 31.8,
+        "surface_area": 737143.0,
+        "volume": 8196217.3,
+        "mean_depth": 11.12
+      },
+      "default": true
+    },
+    {
+      "id": "ofb-soundings",
+      "type": "link",
+      "title": "Original depth soundings",
+      "provider": {
+        "id": "ofb",
+        "name": "OFB, French Biodiversity Office",
+        "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+      },
+      "licence": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/bathymetrie-plans-deau"
+    }
+  ],
+  "warnings": [
+    "ofb: volume integrated from area (not provided)",
+    "ofb: made from depth soundings and the EU-Hydro shoreline, the water level during the survey is not known"
+  ],
+  "outline": "lakes/292/outline.geojson"
+}
