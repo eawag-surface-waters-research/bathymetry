@@ -1,0 +1,59 @@
+{
+  "id": 258,
+  "slug": "lac-de-mauvoisin",
+  "name": "Lac de Mauvoisin",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1961.0,
+  "max_depth": 161.0,
+  "mean_depth": 68.22,
+  "area": 2054284.0,
+  "volume": 140134608.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    7.35346,
+    45.97952
+  ],
+  "bbox": [
+    7.34575,
+    45.95573,
+    7.35905,
+    45.99962
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/258/eawag-vector25.json",
+        "csv": "hypsometry/258/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 161.0,
+        "surface_area": 2054284.0,
+        "volume": 140134608.0,
+        "mean_depth": 68.22
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper; the volume is a third below the published capacity of 211.5 million m3"
+  ],
+  "outline": "lakes/258/outline.geojson"
+}

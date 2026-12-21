@@ -12,6 +12,8 @@ elevation_m: 395.0
 outline:
   eu_hydro:
   - IW26000535
+  subtract:
+  - 53
 datasets:
 - id: igkb
   type: hypsometry

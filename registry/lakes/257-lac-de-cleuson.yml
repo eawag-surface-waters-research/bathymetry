@@ -1,0 +1,18 @@
+id: 257
+slug: lac-de-cleuson
+name: Lac de Cleuson
+country:
+- CH
+elevation_m: 2186.0
+outline:
+  eu_hydro:
+  - IW11003951
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: csv
+  source: raw/hypsometry/vector25/257.csv
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+  note: the curve ends at the deepest complete Vector25 contour, the lake can be deeper

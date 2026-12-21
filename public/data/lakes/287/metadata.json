@@ -1,0 +1,59 @@
+{
+  "id": 287,
+  "slug": "wohlensee",
+  "name": "Wohlensee",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 481.0,
+  "max_depth": 16.0,
+  "mean_depth": 8.47,
+  "area": 3266617.0,
+  "volume": 27660421.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    7.32559,
+    46.96408
+  ],
+  "bbox": [
+    7.28014,
+    46.95934,
+    7.39592,
+    46.9721
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/287/eawag-vector25.json",
+        "csv": "hypsometry/287/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 16.0,
+        "surface_area": 3266617.0,
+        "volume": 27660421.5,
+        "mean_depth": 8.47
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/287/outline.geojson"
+}

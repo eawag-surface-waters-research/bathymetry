@@ -1,0 +1,62 @@
+{
+  "id": 285,
+  "slug": "lai-da-ova-spin",
+  "name": "Lai da Ova Spin",
+  "aliases": [
+    "Stausee Spöl",
+    "Ova Spin"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1630.0,
+  "max_depth": 50.0,
+  "mean_depth": 20.25,
+  "area": 346115.0,
+  "volume": 7009881.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    10.15685,
+    46.67154
+  ],
+  "bbox": [
+    10.14419,
+    46.66194,
+    10.16584,
+    46.67864
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/285/eawag-vector25.json",
+        "csv": "hypsometry/285/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 50.0,
+        "surface_area": 346115.0,
+        "volume": 7009881.5,
+        "mean_depth": 20.25
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/285/outline.geojson"
+}

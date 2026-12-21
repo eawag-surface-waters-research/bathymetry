@@ -1,0 +1,18 @@
+id: 200
+slug: lago-bianco
+name: Lago Bianco
+country:
+- CH
+elevation_m: 2234.0
+outline:
+  eu_hydro:
+  - IW35017152
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: csv
+  source: raw/hypsometry/vector25/200.csv
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+  note: the curve ends at the deepest complete Vector25 contour, the lake can be deeper

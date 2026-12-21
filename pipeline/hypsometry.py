@@ -4,7 +4,7 @@ Clean format (served at /hypsometry/{id}.json):
     depth [m, positive down, ascending], area [m2],
     volume [m3, cumulative volume of water from the surface down to that depth: 0 at the surface,
             the lake volume at the deepest point], interpolated [bool]
-The legacy Datalakes format uses the opposite convention (volume below each depth).
+Most Datalakes source files use the opposite convention (volume below each depth); see fix_volume.
 """
 import csv
 import io
@@ -110,7 +110,7 @@ def normalise(raw):
     vol = [below[0] - v for v in below]  # cumulative from the surface
     out = {
         "depth": [round(x, 3) for x in depth],
-        "area": [round(x, 1) for x in area],
+        "area": area,  # exactly as provided, not rounded
         "volume": [round(x, 1) for x in vol],
         "interpolated": [bool(r[3]) for r in rows],
     }
@@ -200,24 +200,3 @@ def to_csv(curve):
 
 def _fmt(x):
     return str(int(x)) if float(x).is_integer() else repr(float(x))
-
-
-def to_legacy(lake, curve, citation=None):
-    """Render the old Datalakes morphology format for lakes that never had a Datalakes file."""
-    area = curve["area"]
-    radius = [round(math.sqrt(a / math.pi)) for a in area]
-    dadz = ["null"] + [
-        round((area[i] - area[i - 1]) / (curve["depth"][i] - curve["depth"][i - 1]) / area[i], 4)
-        if area[i] else "null"
-        for i in range(1, len(area))
-    ]
-    return {
-        "id": lake["id"],
-        "Depth": {"values": curve["depth"], "unit": "m"},
-        "Area": {"values": area, "unit": "m2"},
-        "Radius": {"values": radius, "unit": "m"},
-        "Volume": {"values": [round(curve["volume"][-1] - v, 1) for v in curve["volume"]], "unit": "m3"},
-        "(1/A)dA/dz": {"values": dadz, "unit": "m-1"},
-        "Interpolated": {"values": ["true" if i else "false" for i in curve["interpolated"]], "unit": ""},
-        "Source": citation or "",
-    }

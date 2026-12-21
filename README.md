@@ -15,7 +15,7 @@ registry/providers.yml           data providers (name, url, licence)
 registry/schema.json             JSON Schema for lake files
 registry/matches_review.csv      how each migrated lake was matched to an EU-Hydro outline
 raw/                             pipeline inputs (hypsometry files, Datalakes outlines; see Raw data for what is not in git)
-pipeline/                        build.py, eu_hydro.py, hypsometry.py, outlines.py, import_datalakes.py (one-off), tests/
+pipeline/                        build.py, eu_hydro.py, hypsometry.py, outlines.py, vector25_hypsometry.py, import_datalakes.py (one-off), tests/
 pipeline/tiles/                  scripts that make the depth map tiles (run by hand, not part of build.py)
 public/data/                     pipeline output (generated: rebuild, don't edit by hand)
 src/                             React app
@@ -25,14 +25,13 @@ src/                             React app
 
 All files are static, served under `https://<site>/data/`. They are meant for scripts and local applications
 (Python, R, curl, ...); there is no CORS header, so JavaScript on other websites cannot fetch them.
-Lakes are identified by their numeric id (the Datalakes lake id for migrated lakes).
+Lakes are identified by their numeric id, which is the Datalakes lake id.
 
 | URL | Content |
 |---|---|
 | `/data/hypsometry/index.json` | all lakes: id, slug, name, country, EU-Hydro ids, datasets |
 | `/data/hypsometry/{id}.json` / `.csv` | default hypsometric curve (depth, area, cumulative volume from the surface, interpolated) |
 | `/data/hypsometry/{id}/{dataset}.json` / `.csv` | a specific dataset |
-| `/data/legacy/morphology/{id}.json` | byte-identical to the old Datalakes morphology files |
 | `/data/catalogue.json`, `/data/outlines.geojson` | used by the website |
 | `/data/lakes/{id}/metadata.json`, `/data/lakes/{id}/outline.geojson` | per-lake details |
 
@@ -44,7 +43,7 @@ The hypsometry files and Datalakes outlines are in git. These inputs are not:
 |---|---|---|---|
 | EU-Hydro v1.3 lake polygons | `pipeline.build` | By hand, needs a free Copernicus login: see below | `raw/eu_hydro/europe_surface_water.gpkg`, or set `BATHY_EU_HYDRO` |
 | swissBATHY3D grids | `pipeline/tiles/swissbathy_hillshade.py` | Automatic: downloaded from swisstopo if not there (up to several hundred MB per lake) | `raw/dem/tiles/` |
-| Vector25 depth contours | `pipeline/tiles/bathymetry_dem.py` | By hand, no known public download: `Vector25_Contour_All_Lakes` in Eawag's internal geodata | `raw/dem/vector25/bathymetry_Lakes_CH.*` |
+| Vector25 depth contours | `pipeline/tiles/bathymetry_dem.py`, `pipeline.vector25_hypsometry` | By hand, no known public download: `Vector25_Contour_All_Lakes` in Eawag's internal geodata | `raw/dem/vector25/bathymetry_Lakes_CH.*` |
 
 The website and `npm` commands need none of them. A script that lacks an input stops and says how to get it.
 
@@ -69,16 +68,19 @@ npm test
 
 ## Adding a lake or dataset
 
-1. Pick the next free id and create `registry/lakes/{id}-{slug}.yml`:
+1. Use the lake's Datalakes id, so an id means the same lake in both: look it up at
+   `https://api.datalakes-eawag.ch/selectiontables/lakes`, or add the lake to Datalakes to get one. Do not take the
+   next free id in this registry, as Datalakes may use it for another lake. Create `registry/lakes/{id}-{slug}.yml`:
 
    ```yaml
-   id: 247
+   id: 289
    slug: lago-di-varese
    name: Lago di Varese
    aliases: [Lake Varese]
    country: [IT]
    elevation_m: 238
    outline: { eu_hydro: [IW24000000] }      # EU-Hydro OBJECT_ID(s), or { file: raw/outlines/x.geojson }
+                                            # add subtract: [53] to cut out lake 53 if the polygon also covers it
    datasets:
      - id: arpa-lombardia
        type: hypsometry
@@ -108,6 +110,13 @@ Volume in the clean format is cumulative from the surface (0 at the surface, the
 point). The pipeline accepts the three conventions found in provider data (volume below depth, cumulative
 from the surface, per-layer segments) and records a warning when it has to recompute a volume column.
 
+### Curves from Vector25 contours
+
+`python -m pipeline.vector25_hypsometry --shp FILE` measures the area inside each depth contour and writes
+`raw/hypsometry/vector25/{id}.csv`; no DEM is made. The files are in git, so this only has to be run to change them.
+To add a lake, add its id and shapefile name to `LAKES` in the script. The curves end at the deepest contour
+rather than the deepest point, which the `note` of the dataset tells users (it is added to `warnings` in the API).
+
 ## Deployment
 
 Everything is one Amplify app connected to this repo; a push to `master` builds and deploys the site and data.
@@ -118,8 +127,8 @@ Everything is one Amplify app connected to this repo; a push to `master` builds 
   source `</^[^.]+$|\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json|csv|geojson|webp)$)([^.]+$)/>`,
   target `/index.html`, type `200 (Rewrite)`. Keep `json`, `csv` and `geojson` in the list, or data files are
   answered with the app's HTML instead of the file (or a 404).
-- Datalakes: `/externaldata/morphology/:id` can redirect to `https://<site>/data/legacy/morphology/{id}.json`
-  for scripts; a browser page calling that route would be blocked by the missing CORS header, so either keep
-  serving the file from Datalakes or proxy it server-side if any web page uses it.
+- Datalakes: do not redirect `/externaldata/morphology/:id` to this site. Depth and area have the same values here,
+  but the JSON layout differs (`depth` instead of `Depth.values`) and volume is cumulative from the surface. Move
+  applications to `https://<site>/data/hypsometry/{id}.json` one by one, and keep serving the old files until then.
 - **headwater.ch tiles**: the `assets.headwater.ch` CORS rule must allow the website's domain (it currently allows `localhost:3000`).
 - `package.json` pins `@rushstack/eslint-patch` to 1.2.0 (the Alplakes lockfile version); newer versions break the CRA ESLint config.

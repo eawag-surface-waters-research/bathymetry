@@ -1,0 +1,59 @@
+{
+  "id": 275,
+  "slug": "lago-di-robiei",
+  "name": "Lago di Robiei",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1940.0,
+  "max_depth": 50.0,
+  "mean_depth": 28.09,
+  "area": 240922.0,
+  "volume": 6766583.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.51699,
+    46.44548
+  ],
+  "bbox": [
+    8.51235,
+    46.44239,
+    8.51961,
+    46.44826
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/275/eawag-vector25.json",
+        "csv": "hypsometry/275/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 50.0,
+        "surface_area": 240922.0,
+        "volume": 6766583.0,
+        "mean_depth": 28.09
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/275/outline.geojson"
+}

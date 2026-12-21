@@ -36,9 +36,10 @@ function CopyUrl({ url }) {
   );
 }
 
-function DownloadRow({ href, title, detail, external }) {
+// `filename` is the name the browser saves the file under; the URLs only contain the lake id
+function DownloadRow({ href, title, detail, external, filename }) {
   return (
-    <a className="download-row" href={href} {...(external ? { target: "_blank", rel: "noreferrer" } : { download: "" })}>
+    <a className="download-row" href={href} {...(external ? { target: "_blank", rel: "noreferrer" } : { download: filename })}>
       <span className="download-icon">{external ? <ExternalIcon size={15} /> : <DownloadIcon size={15} />}</span>
       <span className="download-text">
         <span className="download-title">{title}</span>
@@ -102,8 +103,10 @@ export default function LakePanel({ lake, meta, error, onBack }) {
           {hyps.map((d) => (
             <React.Fragment key={d.id}>
               <DownloadRow href={dataUrl(d.files.csv)} title="Hypsometric curve (CSV)"
+                filename={`${lake.slug}-hypsometry-${d.id}.csv`}
                 detail={hyps.length > 1 ? d.provider.name : "Depth, area and volume"} />
               <DownloadRow href={dataUrl(d.files.json)} title="Hypsometric curve (JSON)"
+                filename={`${lake.slug}-hypsometry-${d.id}.json`}
                 detail={hyps.length > 1 ? d.provider.name : "With source and licence metadata"} />
             </React.Fragment>
           ))}
@@ -114,7 +117,10 @@ export default function LakePanel({ lake, meta, error, onBack }) {
                 detail={[d.title, fmtSize(f.size), "from swisstopo"].filter(Boolean).join(" · ")} />
             ))
           )}
-          {meta.outline && <DownloadRow href={dataUrl(meta.outline)} title="Lake outline (GeoJSON)" detail="EPSG:4326" />}
+          {meta.outline && (
+            <DownloadRow href={dataUrl(meta.outline)} title="Lake outline (GeoJSON)" detail="EPSG:4326"
+              filename={`${lake.slug}-outline.geojson`} />
+          )}
           {downloads.map((d) => d.description && <p key={d.id} className="fine">{d.title}: {d.description}.</p>)}
         </section>
       )}

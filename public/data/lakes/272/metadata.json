@@ -1,0 +1,59 @@
+{
+  "id": 272,
+  "slug": "lago-del-naret",
+  "name": "Lago del Naret",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2310.0,
+  "max_depth": 70.0,
+  "mean_depth": 42.3,
+  "area": 724352.0,
+  "volume": 30642906.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.56859,
+    46.47761
+  ],
+  "bbox": [
+    8.5611,
+    46.472,
+    8.57547,
+    46.48268
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/272/eawag-vector25.json",
+        "csv": "hypsometry/272/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 70.0,
+        "surface_area": 724352.0,
+        "volume": 30642906.5,
+        "mean_depth": 42.3
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/272/outline.geojson"
+}

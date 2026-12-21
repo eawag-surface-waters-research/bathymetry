@@ -9,7 +9,7 @@
   "elevation": 1578.0,
   "max_depth": 56.0,
   "mean_depth": 33.07,
-  "area": 1147078.5,
+  "area": 1147078.489225004,
   "volume": 37929121.5,
   "has_hypsometry": true,
   "has_dem": true,
@@ -19,8 +19,8 @@
     "eawag-vector25"
   ],
   "centroid": [
-    7.7269,
-    46.49852
+    7.72666,
+    46.49835
   ],
   "bbox": [
     7.71534,
@@ -45,7 +45,7 @@
       },
       "stats": {
         "max_depth": 56.0,
-        "surface_area": 1147078.5,
+        "surface_area": 1147078.489225004,
         "volume": 37929121.5,
         "mean_depth": 33.07
       },

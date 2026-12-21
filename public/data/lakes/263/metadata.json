@@ -1,0 +1,62 @@
+{
+  "id": 263,
+  "slug": "lac-des-brenets",
+  "name": "Lac des Brenets",
+  "aliases": [
+    "Lac de Chaillexon"
+  ],
+  "country": [
+    "CH",
+    "FR"
+  ],
+  "elevation": 750.0,
+  "max_depth": 25.0,
+  "mean_depth": 9.0,
+  "area": 673559.0,
+  "volume": 6062183.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    6.70139,
+    47.07029
+  ],
+  "bbox": [
+    6.68487,
+    47.06372,
+    6.70975,
+    47.08481
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/263/eawag-vector25.json",
+        "csv": "hypsometry/263/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 25.0,
+        "surface_area": 673559.0,
+        "volume": 6062183.5,
+        "mean_depth": 9.0
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/263/outline.geojson"
+}

@@ -73,12 +73,9 @@ def test_from_dem_cone():
     assert c["area"][0] == pytest.approx(np.pi * 50 ** 2, rel=0.02)
 
 
-def test_csv_and_legacy_render():
+def test_csv_render():
     c = h.normalise({"depth": DEPTH, "area": AREA, "volume": None, "interpolated": None})
     lines = h.to_csv(c).splitlines()
     assert lines[0] == "depth_m,area_m2,volume_m3,interpolated"
     assert lines[1] == "0,100,0,false"
     assert lines[-1] == "4,0,230,false"
-    legacy = h.to_legacy({"id": 9}, c, "src")
-    assert legacy["Depth"]["values"] == c["depth"] and legacy["Source"] == "src"
-    assert legacy["Volume"]["values"] == [230, 140, 70, 20, 0]  # legacy keeps volume below depth

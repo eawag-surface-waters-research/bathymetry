@@ -1,0 +1,60 @@
+{
+  "id": 260,
+  "slug": "lac-de-moron",
+  "name": "Lac de Moron",
+  "aliases": [],
+  "country": [
+    "CH",
+    "FR"
+  ],
+  "elevation": 716.0,
+  "max_depth": 56.0,
+  "mean_depth": 28.8,
+  "area": 674231.0,
+  "volume": 19418598.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    6.73995,
+    47.09096
+  ],
+  "bbox": [
+    6.7257,
+    47.08852,
+    6.74784,
+    47.10155
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/260/eawag-vector25.json",
+        "csv": "hypsometry/260/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 56.0,
+        "surface_area": 674231.0,
+        "volume": 19418598.0,
+        "mean_depth": 28.8
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/260/outline.geojson"
+}

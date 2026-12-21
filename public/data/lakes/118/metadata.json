@@ -9,7 +9,7 @@
   "elevation": 2042.0,
   "max_depth": 3.0,
   "mean_depth": 1.3,
-  "area": 7278.0,
+  "area": 7277.986799845461,
   "volume": 9462.3,
   "has_hypsometry": true,
   "has_dem": false,
@@ -18,8 +18,8 @@
     "canton-bern"
   ],
   "centroid": [
-    8.4196,
-    46.72345
+    8.41983,
+    46.72351
   ],
   "bbox": [
     8.4185,
@@ -44,7 +44,7 @@
       },
       "stats": {
         "max_depth": 3.0,
-        "surface_area": 7278.0,
+        "surface_area": 7277.986799845461,
         "volume": 9462.3,
         "mean_depth": 1.3
       },

@@ -40,7 +40,6 @@ export default function About() {
           <tr><td><code>{apiUrl("hypsometry/{id}.json")}</code></td><td>Default hypsometric curve of a lake</td></tr>
           <tr><td><code>{apiUrl("hypsometry/{id}.csv")}</code></td><td>The same as CSV</td></tr>
           <tr><td><code>{apiUrl("hypsometry/{id}/{dataset}.json")}</code></td><td>A specific dataset, when a lake has several</td></tr>
-          <tr><td><code>{apiUrl("legacy/morphology/{id}.json")}</code></td><td>Unchanged Datalakes morphology format, for existing applications</td></tr>
           <tr><td><code>{apiUrl("catalogue.json")}</code></td><td>Summary statistics of every lake</td></tr>
           <tr><td><code>{apiUrl("lakes/{id}/metadata.json")}</code></td><td>Datasets, sources, licences and file links of a lake</td></tr>
         </tbody>
@@ -58,8 +57,9 @@ export default function About() {
 }`}</pre>
       <p>
         Volume is cumulative from the surface, so it is 0 at depth 0 and equals the lake volume at the deepest point.
-        The legacy format keeps the old convention (volume below each depth). A <code>warnings</code> list is
-        included where the provider's volume column was converted or recomputed.
+        Depth and area are the same as in the Datalakes morphology files, where volume was usually the volume below
+        each depth instead. A <code>warnings</code> list is included where the provider's volume column was converted
+        or recomputed, or where a dataset has a known limitation.
       </p>
 
       <h2>Adding a lake</h2>

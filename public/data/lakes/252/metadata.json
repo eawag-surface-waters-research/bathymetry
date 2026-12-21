@@ -1,0 +1,59 @@
+{
+  "id": 252,
+  "slug": "stausee-gibidum",
+  "name": "Stausee Gibidum",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1436.0,
+  "max_depth": 96.0,
+  "mean_depth": 43.85,
+  "area": 200055.0,
+  "volume": 8772299.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.00336,
+    46.37482
+  ],
+  "bbox": [
+    8.0006,
+    46.37036,
+    8.0051,
+    46.38286
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/252/eawag-vector25.json",
+        "csv": "hypsometry/252/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 96.0,
+        "surface_area": 200055.0,
+        "volume": 8772299.0,
+        "mean_depth": 43.85
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/252/outline.geojson"
+}

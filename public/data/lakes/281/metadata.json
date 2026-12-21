@@ -1,0 +1,61 @@
+{
+  "id": 281,
+  "slug": "limmernsee",
+  "name": "Limmernsee",
+  "aliases": [
+    "Limmerensee"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1857.0,
+  "max_depth": 117.0,
+  "mean_depth": 69.34,
+  "area": 1338653.0,
+  "volume": 92827513.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    9.01408,
+    46.83596
+  ],
+  "bbox": [
+    9.00705,
+    46.82259,
+    9.01846,
+    46.84721
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/281/eawag-vector25.json",
+        "csv": "hypsometry/281/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 117.0,
+        "surface_area": 1338653.0,
+        "volume": 92827513.5,
+        "mean_depth": 69.34
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/281/outline.geojson"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 269,
+  "slug": "lago-d-isola",
+  "name": "Lago d'Isola",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1604.0,
+  "max_depth": 34.0,
+  "mean_depth": 17.54,
+  "area": 356532.0,
+  "volume": 6254996.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    9.18809,
+    46.4493
+  ],
+  "bbox": [
+    9.18515,
+    46.44519,
+    9.19227,
+    46.45669
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/269/eawag-vector25.json",
+        "csv": "hypsometry/269/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 34.0,
+        "surface_area": 356532.0,
+        "volume": 6254996.0,
+        "mean_depth": 17.54
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/269/outline.geojson"
+}

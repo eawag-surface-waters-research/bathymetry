@@ -6,7 +6,6 @@
 The output is committed to git and served with the website by Amplify at /data/:
     catalogue.json, outlines.geojson
     hypsometry/index.json, hypsometry/{id}.json|csv, hypsometry/{id}/{dataset}.json|csv
-    legacy/morphology/{id}.json
     lakes/{id}/metadata.json, lakes/{id}/outline.geojson
 DEM tiles are referenced by URL (currently hosted by headwater.ch), not copied.
 """
@@ -57,6 +56,9 @@ def validate(lakes, providers):
         outline = lake.get("outline") or {}
         if "file" in outline and not (ROOT / outline["file"]).exists():
             errors.append(f"{tag}: missing outline file {outline['file']}")
+        for other in outline.get("subtract", []):
+            if other == lake.get("id") or not any(l.get("id") == other and l.get("outline") for l in lakes):
+                errors.append(f"{tag}: outline subtract: {other} is not another lake with an outline")
         if not outline:
             warnings.append(f"{tag} ({lake.get('name')}): no outline, not shown on the map")
         if lake.get("review"):
@@ -106,6 +108,7 @@ def dataset_meta(ds, providers, base):
 
 def build(lakes, providers, out):
     eu_cache = outlines.eu_cache_for(lakes) if EU_HYDRO.exists() else {}
+    lakes_by_id = {lake["id"]: lake for lake in lakes}
     catalogue, overview, index = [], [], []
     for lake in lakes:
         lid = lake["id"]
@@ -118,6 +121,8 @@ def build(lakes, providers, out):
             meta = dataset_meta(ds, providers, base)
             if ds["type"] == "hypsometry":
                 curve = read_curve(ds)
+                if ds.get("note"):
+                    curve["warnings"].append(ds["note"])
                 clean = hypsometry.to_clean_json(lake, ds, curve, providers.get(ds["provider"]) or {})
                 if curve["warnings"]:
                     clean["warnings"] = curve["warnings"]
@@ -132,12 +137,6 @@ def build(lakes, providers, out):
                     stats = curve["stats"]
                     write_json(clean, out / "hypsometry" / f"{lid}.json")
                     (out / "hypsometry" / f"{lid}.csv").write_text(hypsometry.to_csv(curve))
-                    legacy = out / "legacy" / "morphology" / f"{lid}.json"
-                    legacy.parent.mkdir(parents=True, exist_ok=True)
-                    if ds.get("format", "datalakes") == "datalakes":
-                        shutil.copyfile(ROOT / ds["source"], legacy)
-                    else:
-                        write_json(hypsometry.to_legacy(lake, curve, meta.get("citation")), legacy)
             elif ds["type"] == "dem":
                 meta.update({
                     "tiles": ds["tiles"],
@@ -165,8 +164,8 @@ def build(lakes, providers, out):
             "providers": sorted({d["provider"] for d in lake["datasets"]}),
         }
         if lake.get("outline"):
-            geom = outlines.load_outline(lake, eu_cache)
-            pt = geom.representative_point()
+            geom = outlines.load_outline(lake, eu_cache, lakes_by_id)
+            pt = outlines.label_point(geom)
             entry["centroid"] = [round(pt.x, 5), round(pt.y, 5)]
             entry["bbox"] = [round(v, 5) for v in geom.bounds]
             if entry["area"] is None:

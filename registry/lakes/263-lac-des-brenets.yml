@@ -1,0 +1,21 @@
+id: 263
+slug: lac-des-brenets
+name: Lac des Brenets
+aliases:
+- Lac de Chaillexon
+country:
+- CH
+- FR
+elevation_m: 750.0
+outline:
+  eu_hydro:
+  - IW11003647
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: csv
+  source: raw/hypsometry/vector25/263.csv
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+  note: the curve ends at the deepest complete Vector25 contour, the lake can be deeper

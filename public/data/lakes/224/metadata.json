@@ -9,7 +9,7 @@
   "elevation": 787.3,
   "max_depth": 24.8,
   "mean_depth": 12.2,
-  "area": 1355663.4,
+  "area": 1355663.437,
   "volume": 16543372.1,
   "has_hypsometry": true,
   "has_dem": false,
@@ -18,8 +18,8 @@
     "lfu-by"
   ],
   "centroid": [
-    10.6371,
-    47.57206
+    10.63513,
+    47.57068
   ],
   "bbox": [
     10.62443,
@@ -44,7 +44,7 @@
       },
       "stats": {
         "max_depth": 24.8,
-        "surface_area": 1355663.4,
+        "surface_area": 1355663.437,
         "volume": 16543372.1,
         "mean_depth": 12.2
       },

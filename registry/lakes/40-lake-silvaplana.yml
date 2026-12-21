@@ -9,6 +9,8 @@ elevation_m: 1791.0
 outline:
   eu_hydro:
   - IW35016646
+  subtract:
+  - 136
 datasets:
 - id: ribi-1975
   type: hypsometry

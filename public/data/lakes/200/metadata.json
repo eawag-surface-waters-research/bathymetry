@@ -1,0 +1,59 @@
+{
+  "id": 200,
+  "slug": "lago-bianco",
+  "name": "Lago Bianco",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 2234.0,
+  "max_depth": 44.0,
+  "mean_depth": 14.76,
+  "area": 1431788.0,
+  "volume": 21133788.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    10.01941,
+    46.40468
+  ],
+  "bbox": [
+    10.00818,
+    46.39233,
+    10.03365,
+    46.41513
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/200/eawag-vector25.json",
+        "csv": "hypsometry/200/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 44.0,
+        "surface_area": 1431788.0,
+        "volume": 21133788.5,
+        "mean_depth": 14.76
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/200/outline.geojson"
+}

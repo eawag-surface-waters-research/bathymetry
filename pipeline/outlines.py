@@ -9,7 +9,7 @@ import shapely
 from pyproj import Transformer
 from shapely import force_2d, set_precision
 from shapely.geometry import mapping, shape
-from shapely.ops import unary_union
+from shapely.ops import polylabel, unary_union
 
 from .common import EU_HYDRO, EU_HYDRO_LAYER, ROOT
 
@@ -62,8 +62,31 @@ def eu_hydro_ids_exist(ids):
     return [i for i in ids if i not in known]
 
 
-def load_outline(lake, eu_cache=None):
-    """Full-resolution outline of a lake (shapely geometry, EPSG:4326)."""
+def load_outline(lake, eu_cache=None, lakes_by_id=None):
+    """Full-resolution outline of a lake (shapely geometry, EPSG:4326).
+
+    lakes_by_id is needed for lakes whose outline has `subtract`.
+    """
+    geom = _read_outline(lake, eu_cache)
+    others = lake["outline"].get("subtract")
+    if others:
+        geom = subtract(geom, [_read_outline(lakes_by_id[i], eu_cache) for i in others])
+    return geom
+
+
+def subtract(geom_wgs84, others_wgs84, min_share=0.01):
+    """Cut other lakes out of an outline that also covers them.
+
+    The shorelines come from different sources, so slivers are left along the shore of the lakes cut
+    out: parts smaller than min_share of the largest part are dropped.
+    """
+    rest = to_laea(geom_wgs84).difference(unary_union([to_laea(g) for g in others_wgs84]))
+    parts = [p for p in shapely.get_parts(rest) if p.geom_type == "Polygon"]
+    largest = max(p.area for p in parts)
+    return to_wgs84(unary_union([p for p in parts if p.area >= min_share * largest]))
+
+
+def _read_outline(lake, eu_cache=None):
     spec = lake["outline"]
     if "eu_hydro" in spec:
         ids = spec["eu_hydro"]
@@ -99,6 +122,24 @@ def simplify(geom_wgs84, tolerance_m=20):
 
 def area_m2(geom_wgs84):
     return to_laea(geom_wgs84).area
+
+
+def label_point(geom_wgs84, grid=60):
+    """Point for the lake's map marker: in open water, but near the middle of the lake.
+
+    The centroid of a curved lake can be on land, and the point furthest from the shore can be at one
+    end of a long lake, so score a grid of points on both. Uses the largest part of a multi-part lake.
+    """
+    lake = max(shapely.get_parts(to_laea(geom_wgs84)), key=lambda p: p.area)
+    centre = lake.centroid
+    x0, y0, x1, y1 = lake.bounds
+    step = max(x1 - x0, y1 - y0) / grid
+    xs, ys = np.meshgrid(np.arange(x0 + step / 2, x1, step), np.arange(y0 + step / 2, y1, step))
+    points = np.append(shapely.points(xs.ravel(), ys.ravel()), centre)
+    points = np.append(points[shapely.contains(lake, points)], polylabel(lake, step / 2))
+    to_shore = shapely.distance(lake.boundary, points)
+    to_centre = shapely.distance(centre, points)
+    return to_wgs84(points[np.argmax(to_shore / to_shore.max() - to_centre / np.sqrt(lake.area))])
 
 
 def feature(geom, props):

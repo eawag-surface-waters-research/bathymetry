@@ -1,0 +1,18 @@
+id: 253
+slug: gigerwaldsee
+name: Gigerwaldsee
+country:
+- CH
+elevation_m: 1335.0
+outline:
+  eu_hydro:
+  - IW26010771
+datasets:
+- id: eawag-vector25
+  type: hypsometry
+  default: true
+  provider: eawag-vector25
+  format: csv
+  source: raw/hypsometry/vector25/253.csv
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
+  note: the curve ends at the deepest complete Vector25 contour, the lake can be deeper

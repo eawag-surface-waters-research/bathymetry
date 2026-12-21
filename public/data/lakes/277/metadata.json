@@ -1,0 +1,59 @@
+{
+  "id": 277,
+  "slug": "lai-da-curnera",
+  "name": "Lai da Curnera",
+  "aliases": [],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1956.0,
+  "max_depth": 116.0,
+  "mean_depth": 51.59,
+  "area": 801670.0,
+  "volume": 41354453.5,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.71268,
+    46.62653
+  ],
+  "bbox": [
+    8.7077,
+    46.61623,
+    8.71744,
+    46.6359
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/277/eawag-vector25.json",
+        "csv": "hypsometry/277/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 116.0,
+        "surface_area": 801670.0,
+        "volume": 41354453.5,
+        "mean_depth": 51.59
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/277/outline.geojson"
+}

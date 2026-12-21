@@ -1,0 +1,61 @@
+{
+  "id": 276,
+  "slug": "lago-di-sambuco",
+  "name": "Lago di Sambuco",
+  "aliases": [
+    "Lago del Sambuco"
+  ],
+  "country": [
+    "CH"
+  ],
+  "elevation": 1461.0,
+  "max_depth": 81.0,
+  "mean_depth": 39.16,
+  "area": 1098405.0,
+  "volume": 43018481.0,
+  "has_hypsometry": true,
+  "has_dem": false,
+  "has_3d_download": false,
+  "providers": [
+    "eawag-vector25"
+  ],
+  "centroid": [
+    8.64895,
+    46.46446
+  ],
+  "bbox": [
+    8.63335,
+    46.45527,
+    8.6617,
+    46.47621
+  ],
+  "datasets": [
+    {
+      "id": "eawag-vector25",
+      "type": "hypsometry",
+      "provider": {
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
+      },
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
+      "files": {
+        "json": "hypsometry/276/eawag-vector25.json",
+        "csv": "hypsometry/276/eawag-vector25.csv"
+      },
+      "stats": {
+        "max_depth": 81.0,
+        "surface_area": 1098405.0,
+        "volume": 43018481.0,
+        "mean_depth": 39.16
+      },
+      "default": true
+    }
+  ],
+  "warnings": [
+    "eawag-vector25: volume integrated from area (not provided)",
+    "eawag-vector25: the curve ends at the deepest complete Vector25 contour, the lake can be deeper"
+  ],
+  "outline": "lakes/276/outline.geojson"
+}
