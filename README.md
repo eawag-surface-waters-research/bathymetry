@@ -103,6 +103,9 @@ npm test
    and zoom ranges, as in `registry/lakes/1-lake-geneva.yml`. The maps are hosted by headwater.ch; [pipeline/tiles](pipeline/tiles/README.md) has the scripts that make them.
    Use the `swisstopo` provider for swissBATHY3D maps and `eawag-vector25` for maps interpolated from Vector25 contours.
 
+   If you make a curve or map in a new way, describe it on the About page (`src/pages/about/About.jsx`) and link its
+   provider to the description in `METHOD_SECTIONS` in `src/pages/explorer/lake/LakePanel.jsx`.
+
 2. `python -m pipeline.build`, which validates the registry and rebuilds `public/data/`. Commit the YAML,
    any raw files and the rebuilt `public/data/`, and open a pull request. Merging to `master` redeploys the
    site, and the lake appears on the website and in the API a few minutes later.

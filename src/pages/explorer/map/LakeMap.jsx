@@ -1,21 +1,25 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { LngLat } from "maplibre-gl";
 import Map, { Layer, NavigationControl, ScaleControl, Source } from "react-map-gl/maplibre";
 import "maplibre-gl/dist/maplibre-gl.css";
 import config from "../../../config";
 import { BASEMAPS } from "../../../map/basemap";
+import { CONTOUR_LAYER, CONTOUR_SOURCE, contourDepth, contourFilter, showsContours } from "../../../map/contours";
+import { clampCenter, lakesArea, minZoomFor } from "../../../map/limits";
 import { createDepthReader } from "../../../utils/terrain";
 import { fmtDepth } from "../../../utils/format";
 import "./LakeMap.css";
 
 const ACCENT = "#2a6fb0";
+const CONTOUR = "#123f6b";
 const NONE = -1;
 const FADE_MS = 600;
-const isMobile = () => window.matchMedia("(max-width: 760px)").matches; // same breakpoint as Explorer.css
 
 export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, hoverId, onHover, onSelect }) {
   const mapRef = useRef(null);
   const [loaded, setLoaded] = useState(false);
   const [basemap, setBasemap] = useState("map");
+  const [showContours, setShowContours] = useState(true);
   const [tooltip, setTooltip] = useState(null);
   const [hillshadeOpacity, setHillshadeOpacity] = useState(0);
   const depthAt = useMemo(() => createDepthReader(), []);
@@ -33,11 +37,34 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
   );
 
   const selectedId = selected ? selected.id : NONE;
+  const hasContours = showsContours(selected);
+  const lakeContours = useMemo(() => {
+    const outline = hasContours && outlines && outlines.features.find((f) => f.properties.id === selected.id);
+    return outline ? contourFilter(selected.elevation, outline.geometry) : null;
+  }, [hasContours, outlines, selected]);
   const hovered = hoverId == null ? NONE : hoverId;
   const visible = useMemo(() => ["literal", visibleIds], [visibleIds]);
   const isVisible = ["in", ["get", "id"], visible];
   const isSelected = ["==", ["get", "id"], selectedId];
   const isHovered = ["==", ["get", "id"], hovered];
+
+  // Stop panning and zooming out too far from the lakes
+  const area = useMemo(() => lakesArea(lakes), [lakes]);
+  useEffect(() => {
+    if (!loaded || !area) return undefined;
+    const map = mapRef.current.getMap();
+    const limitZoom = () => {
+      const { clientWidth, clientHeight } = map.getContainer();
+      map.setMinZoom(minZoomFor(area, clientWidth, clientHeight));
+    };
+    map.setTransformConstrain((center, zoom) => ({
+      center: new LngLat(...clampCenter(area, center)),
+      zoom: Math.min(Math.max(zoom, map.getMinZoom()), map.getMaxZoom()),
+    }));
+    limitZoom();
+    map.on("resize", limitZoom);
+    return () => map.off("resize", limitZoom);
+  }, [loaded, area]);
 
   // Zoom to the selected lake
   useEffect(() => {
@@ -111,7 +138,7 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
     <div className="lake-map">
       <Map
         ref={mapRef}
-        initialViewState={isMobile() ? config.initialViewMobile : config.initialView}
+        initialViewState={config.initialView}
         mapStyle={mapStyle}
         interactiveLayerIds={["lake-fill", "lake-points"]}
         onLoad={() => setLoaded(true)}
@@ -173,6 +200,32 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
           </Source>
         )}
 
+        {showContours && lakeContours && (
+          <Source id="contours" {...CONTOUR_SOURCE}>
+            <Layer
+              id="contour-lines"
+              type="line"
+              source-layer={CONTOUR_LAYER}
+              filter={lakeContours}
+              paint={{ "line-color": CONTOUR, "line-width": 1, "line-opacity": 0.7 }}
+            />
+            <Layer
+              id="contour-labels"
+              type="symbol"
+              source-layer={CONTOUR_LAYER}
+              filter={lakeContours}
+              layout={{
+                "symbol-placement": "line",
+                "symbol-spacing": 300,
+                "text-field": ["concat", ["to-string", contourDepth(selected.elevation)], " m"],
+                "text-font": ["Noto Sans Regular"],
+                "text-size": 11,
+              }}
+              paint={{ "text-color": CONTOUR, "text-halo-color": "rgba(255, 255, 255, 0.85)", "text-halo-width": 1.5 }}
+            />
+          </Source>
+        )}
+
         <Source id="points" type="geojson" data={points}>
           <Layer
             id="lake-points"
@@ -195,12 +248,26 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
         </div>
       )}
 
-      <div className="basemap-switch" role="group" aria-label="Basemap">
-        {Object.entries(BASEMAPS).map(([key, b]) => (
-          <button key={key} className={key === basemap ? "active" : ""} onClick={() => setBasemap(key)}>
-            {b.title}
-          </button>
-        ))}
+      <div className="map-switches">
+        <div className="map-switch" role="group" aria-label="Basemap">
+          {Object.entries(BASEMAPS).map(([key, b]) => (
+            <button key={key} className={key === basemap ? "active" : ""} onClick={() => setBasemap(key)}>
+              {b.title}
+            </button>
+          ))}
+        </div>
+        {hasContours && (
+          <div className="map-switch">
+            <button
+              className={showContours ? "active" : ""}
+              aria-pressed={showContours}
+              title="Depth contours from swisstopo, where available"
+              onClick={() => setShowContours(!showContours)}
+            >
+              Contours
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

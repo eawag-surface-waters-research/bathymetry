@@ -13,6 +13,29 @@ setWorkerUrl(maplibreWorkerUrl);
 const DETAIL_MIN_ZOOM = 10;
 const GLYPHS = "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf";
 
+const OPENFREEMAP = {
+  type: "vector",
+  url: "https://tiles.openfreemap.org/planet",
+  attribution:
+    '<a href="https://openfreemap.org">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+};
+
+// Fades out as you zoom out, so the borders stay in the background of the overview
+const countryBorders = (color, opacity = 1) => ({
+  id: "country-borders",
+  type: "line",
+  source: "openfreemap",
+  "source-layer": "boundary",
+  filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1]],
+  layout: { "line-join": "round" },
+  paint: {
+    "line-color": color,
+    "line-opacity": ["interpolate", ["linear"], ["zoom"], 4, 0.25 * opacity, 6, 0.45 * opacity, 10, opacity],
+    "line-width": ["interpolate", ["linear"], ["zoom"], 4, 0.5, 6, 0.8, 12, 1.8],
+    "line-dasharray": [3, 2],
+  },
+});
+
 const placeLabelLayout = (language, textSize) => ({
   "text-field": ["coalesce", ["get", `name:${language.toLowerCase()}`], ["get", "name"]],
   "text-font": ["Noto Sans Regular"],
@@ -37,12 +60,7 @@ const vectorStyle = (dark = false, language = "en") => ({
       maxzoom: 16,
       attribution: '<a href="https://mapterhorn.com/attribution">&copy; Mapterhorn</a>',
     },
-    openfreemap: {
-      type: "vector",
-      url: "https://tiles.openfreemap.org/planet",
-      attribution:
-        '<a href="https://openfreemap.org">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    },
+    openfreemap: OPENFREEMAP,
   },
   layers: [
     { id: "background", type: "background", paint: { "background-color": dark ? "#1c1f24" : "#f2f2ee" } },
@@ -94,19 +112,7 @@ const vectorStyle = (dark = false, language = "en") => ({
         "line-width": ["interpolate", ["linear"], ["zoom"], 10, 0.5, 16, 2],
       },
     },
-    {
-      id: "country-borders",
-      type: "line",
-      source: "openfreemap",
-      "source-layer": "boundary",
-      filter: ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1]],
-      layout: { "line-join": "round" },
-      paint: {
-        "line-color": dark ? "#6a7078" : "#8f9499",
-        "line-width": ["interpolate", ["linear"], ["zoom"], 6, 0.75, 12, 1.25],
-        "line-dasharray": [3, 2],
-      },
-    },
+    countryBorders(dark ? "#8a919a" : "#5f656b"),
     {
       id: "village-labels",
       type: "symbol",
@@ -132,10 +138,14 @@ const vectorStyle = (dark = false, language = "en") => ({
 const rasterStyle = (tiles, attribution, maxzoom) => ({
   version: 8,
   glyphs: GLYPHS,
-  sources: { raster: { type: "raster", tiles: [tiles], tileSize: 256, maxzoom, attribution } },
+  sources: {
+    raster: { type: "raster", tiles: [tiles], tileSize: 256, maxzoom, attribution },
+    openfreemap: OPENFREEMAP,
+  },
   layers: [
     { id: "background", type: "background", paint: { "background-color": "#f2f2ee" } },
     { id: "raster", type: "raster", source: "raster" },
+    countryBorders("#ffffff", 0.7),
   ],
 });
 

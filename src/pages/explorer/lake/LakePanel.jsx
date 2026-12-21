@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { apiUrl, dataUrl } from "../../../api/data";
 import Flag from "../../../components/Flag";
 import { CheckIcon, CloseIcon, CopyIcon, DownloadIcon, ExternalIcon, InfoIcon } from "../../../components/Icons";
@@ -8,6 +9,14 @@ import Hypsometry from "./Hypsometry";
 
 const fmtSize = (bytes) =>
   bytes == null ? "" : bytes >= 1e9 ? `${(bytes / 1e9).toFixed(1)} GB` : `${Math.max(1, Math.round(bytes / 1e6))} MB`;
+
+// Sections of the About page that explain how data from these providers were made
+const METHOD_SECTIONS = {
+  "eawag-vector25": "vector25",
+  "eawag-swissbathy3d": "swissbathy3d",
+  swisstopo: "swissbathy3d",
+  ofb: "soundings",
+};
 
 function Stat({ label, value }) {
   return (
@@ -136,6 +145,9 @@ export default function LakePanel({ lake, meta, error, onBack }) {
                 </div>
                 {d.citation && d.citation !== d.provider.name && <div className="citation">{d.citation}</div>}
                 {d.licence && d.licence !== "unspecified" && <div className="fine">Licence: {d.licence}</div>}
+                {METHOD_SECTIONS[d.provider.id] && (
+                  <div className="fine"><Link to={`/about#${METHOD_SECTIONS[d.provider.id]}`}>How it was made</Link></div>
+                )}
               </li>
             ))}
           </ul>

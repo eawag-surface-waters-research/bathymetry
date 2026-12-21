@@ -5,17 +5,18 @@
   padding: 3px 8px; font-size: 0.85rem; white-space: nowrap; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
 }
 .map-tooltip.depth { font-weight: 600; color: var(--water); }
-.basemap-switch {
-  position: absolute; left: 10px; top: 10px; display: flex; background: #fff; border-radius: 22px;
+.map-switches { position: absolute; left: 10px; top: 10px; display: flex; gap: 8px; }
+.map-switch {
+  display: flex; background: #fff; border-radius: 22px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); overflow: hidden;
 }
-.basemap-switch button { border: none; background: #fff; padding: 5px 10px; font-size: 0.8rem; }
-.basemap-switch button + button { border-left: 1px solid var(--line); }
-.basemap-switch button.active { background: #000; color: #fff; }
+.map-switch button { border: none; background: #fff; padding: 5px 10px; font-size: 0.8rem; }
+.map-switch button + button { border-left: 1px solid var(--line); }
+.map-switch button.active { background: #000; color: #fff; }
 
 /* mobile: back button sits top left (see Explorer.css), so the switch moves to the right; pinch replaces the zoom buttons */
 @media (max-width: 760px) {
-  .basemap-switch { top: 17px; left: auto; right: 12px; }
-  .basemap-switch button { padding: 10px 18px; font-size: 0.9rem; }
+  .map-switches { top: 17px; left: auto; right: 12px; }
+  .map-switch button { padding: 10px 18px; font-size: 0.9rem; }
   .lake-map .maplibregl-ctrl-top-right { display: none; }
 }
