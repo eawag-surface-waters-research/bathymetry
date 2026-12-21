@@ -17,11 +17,11 @@ datasets:
   format: datalakes
   source: raw/hypsometry/datalakes/41.json
   citation: Hypsographische Daten von Seen (Ribi, Bührer & Ambühl 1975 ff. Stand 2005)
-- id: swissbathy3d
+- id: vector25
   type: dem
-  provider: swisstopo
-  title: swissBATHY3D (tiles by headwater.ch)
-  licence: swisstopo OGD (free use with attribution)
+  provider: eawag-vector25
+  title: Interpolated from Vector25 depth contours (tiles by headwater.ch)
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
   tiles:
     hillshade: https://assets.headwater.ch/tiles_stmoritz_hillshade/{z}/{x}/{y}.png
     terrain: https://assets.headwater.ch/tiles_stmoritz_terrain/{z}/{x}/{y}.png

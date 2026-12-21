@@ -14,8 +14,9 @@ registry/lakes/{id}-{slug}.yml   one file per lake: the source of truth
 registry/providers.yml           data providers (name, url, licence)
 registry/schema.json             JSON Schema for lake files
 registry/matches_review.csv      how each migrated lake was matched to an EU-Hydro outline
-raw/                             pipeline inputs (hypsometry files, Datalakes outlines; EU-Hydro gpkg is not in git)
-pipeline/                        build.py, hypsometry.py, outlines.py, import_datalakes.py (one-off), tests/
+raw/                             pipeline inputs (hypsometry files, Datalakes outlines; see Raw data for what is not in git)
+pipeline/                        build.py, eu_hydro.py, hypsometry.py, outlines.py, import_datalakes.py (one-off), tests/
+pipeline/tiles/                  scripts that make the depth map tiles (run by hand, not part of build.py)
 public/data/                     pipeline output (generated: rebuild, don't edit by hand)
 src/                             React app
 ```
@@ -35,10 +36,26 @@ Lakes are identified by their numeric id (the Datalakes lake id for migrated lak
 | `/data/catalogue.json`, `/data/outlines.geojson` | used by the website |
 | `/data/lakes/{id}/metadata.json`, `/data/lakes/{id}/outline.geojson` | per-lake details |
 
+## Raw data
+
+The hypsometry files and Datalakes outlines are in git. These inputs are not:
+
+| Data | Needed for | How to get it | Location |
+|---|---|---|---|
+| EU-Hydro v1.3 lake polygons | `pipeline.build` | By hand, needs a free Copernicus login: see below | `raw/eu_hydro/europe_surface_water.gpkg`, or set `BATHY_EU_HYDRO` |
+| swissBATHY3D grids | `pipeline/tiles/swissbathy_hillshade.py` | Automatic: downloaded from swisstopo if not there (up to several hundred MB per lake) | `raw/dem/tiles/` |
+| Vector25 depth contours | `pipeline/tiles/bathymetry_dem.py` | By hand, no known public download: `Vector25_Contour_All_Lakes` in Eawag's internal geodata | `raw/dem/vector25/bathymetry_Lakes_CH.*` |
+
+The website and `npm` commands need none of them. A script that lacks an input stops and says how to get it.
+
+For EU-Hydro, download the Danube, Po, Rhine, Rhone and Seine basins of the
+[EU-Hydro River Network Database](https://land.copernicus.eu/en/products/eu-hydro/eu-hydro-river-network-database),
+unzip them into one folder and merge them with `.venv/bin/python -m pipeline.eu_hydro FOLDER`.
+
 ## Development
 
 ```bash
-# pipeline (needs the EU-Hydro GeoPackage at raw/eu_hydro/europe_surface_water.gpkg, or set BATHY_EU_HYDRO)
+# pipeline (building needs the EU-Hydro GeoPackage, see Raw data)
 uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -r pipeline/requirements.txt
 .venv/bin/python -m pipeline.build --validate   # check the registry
 .venv/bin/python -m pipeline.build              # rebuild public/data/
@@ -80,7 +97,8 @@ npm test
    ```
 
    A bathymetry map is a `type: dem` dataset with `tiles` (hillshade and terrain-RGB XYZ templates), `bounds`
-   and zoom ranges, as in `registry/lakes/1-lake-geneva.yml`. The swissBATHY3D maps are hosted by headwater.ch.
+   and zoom ranges, as in `registry/lakes/1-lake-geneva.yml`. The maps are hosted by headwater.ch; [pipeline/tiles](pipeline/tiles/README.md) has the scripts that make them.
+   Use the `swisstopo` provider for swissBATHY3D maps and `eawag-vector25` for maps interpolated from Vector25 contours.
 
 2. `python -m pipeline.build`, which validates the registry and rebuilds `public/data/`. Commit the YAML,
    any raw files and the rebuilt `public/data/`, and open a pull request. Merging to `master` redeploys the

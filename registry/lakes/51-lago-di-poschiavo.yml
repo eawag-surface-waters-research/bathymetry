@@ -15,11 +15,11 @@ datasets:
   format: datalakes
   source: raw/hypsometry/datalakes/51.json
   citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
-- id: swissbathy3d
+- id: vector25
   type: dem
-  provider: swisstopo
-  title: swissBATHY3D (tiles by headwater.ch)
-  licence: swisstopo OGD (free use with attribution)
+  provider: eawag-vector25
+  title: Interpolated from Vector25 depth contours (tiles by headwater.ch)
+  citation: Eawag, Department of Surface Waters (based on Swisstopo Vector25)
   tiles:
     hillshade: https://assets.headwater.ch/tiles_poschiavo_hillshade/{z}/{x}/{y}.png
     terrain: https://assets.headwater.ch/tiles_poschiavo_terrain/{z}/{x}/{y}.png

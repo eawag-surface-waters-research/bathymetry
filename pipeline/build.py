@@ -18,7 +18,7 @@ import sys
 
 import jsonschema
 
-from . import hypsometry, outlines
+from . import eu_hydro, hypsometry, outlines
 from .common import EU_HYDRO, LAKES_DIR, OUT, REGISTRY, ROOT, lake_file, load_providers, load_registry, write_json
 
 
@@ -220,6 +220,9 @@ def main():
         sys.exit(1)
     if args.validate:
         return
+    # Before reset_output, so a missing input never costs the existing output
+    if not EU_HYDRO.exists() and any("eu_hydro" in (l.get("outline") or {}) for l in lakes):
+        sys.exit(eu_hydro.HOW_TO_GET)
 
     from pathlib import Path
     out = Path(args.out)

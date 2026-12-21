@@ -15,8 +15,7 @@
   "has_dem": true,
   "has_3d_download": false,
   "providers": [
-    "eawag-vector25",
-    "swisstopo"
+    "eawag-vector25"
   ],
   "centroid": [
     6.32267,
@@ -52,15 +51,16 @@
       "default": true
     },
     {
-      "id": "swissbathy3d",
+      "id": "vector25",
       "type": "dem",
-      "title": "swissBATHY3D (tiles by headwater.ch)",
+      "title": "Interpolated from Vector25 depth contours (tiles by headwater.ch)",
       "provider": {
-        "id": "swisstopo",
-        "name": "swisstopo",
-        "url": "https://www.swisstopo.admin.ch"
+        "id": "eawag-vector25",
+        "name": "Eawag (from swisstopo Vector25)",
+        "url": null
       },
-      "licence": "swisstopo OGD (free use with attribution)",
+      "citation": "Eawag, Department of Surface Waters (based on Swisstopo Vector25)",
+      "licence": "unspecified",
       "tiles": {
         "hillshade": "https://assets.headwater.ch/tiles_brenet_hillshade/{z}/{x}/{y}.png",
         "terrain": "https://assets.headwater.ch/tiles_brenet_terrain/{z}/{x}/{y}.png"
