@@ -17,7 +17,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "ola-inrae"
   ],
   "centroid": [
     5.8006,
@@ -31,17 +31,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "ola-inrae",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
-        "url": null
+        "id": "ola-inrae",
+        "name": "OLA, INRAE CARRTEL",
+        "url": "https://si-ola.inrae.fr"
       },
+      "citation": "Observatory on LAkes (OLA), INRAE CARRTEL, Thonon-les-Bains",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/246/unknown.json",
-        "csv": "hypsometry/246/unknown.csv"
+        "json": "hypsometry/246/ola-inrae.json",
+        "csv": "hypsometry/246/ola-inrae.csv"
       },
       "stats": {
         "max_depth": 70.0,

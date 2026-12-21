@@ -145,7 +145,7 @@ export default function LakeList({ lakes, allLakes, countries, filters, setFilte
   const rowValue = ROW_VALUE[filters.sort] || ROW_VALUE.max_depth;
 
   return (
-    <div className="lake-list">
+    <div className={`lake-list${pills.length > 0 ? " with-pills" : ""}`}>
       <div className="list-top">
         <div className="search-box">
           <SearchIcon />

@@ -8,10 +8,10 @@ outline:
   eu_hydro:
   - IW35014571
 datasets:
-- id: unknown
+- id: mope-si
   type: hypsometry
   default: true
-  provider: unknown
+  provider: mope-si
   format: datalakes
   source: raw/hypsometry/datalakes/201.json
-  citation: null
+  citation: Republika Slovenija, Ministrstvo za okolje, podnebje in energijo

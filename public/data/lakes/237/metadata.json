@@ -17,7 +17,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "lfu-by"
   ],
   "centroid": [
     10.44843,
@@ -31,17 +31,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "lfu-by",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
-        "url": null
+        "id": "lfu-by",
+        "name": "LfU, Bavaria",
+        "url": "https://www.lfu.bayern.de"
       },
+      "citation": "Bayerisches Landesamt für Umwelt (LfU)",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/237/unknown.json",
-        "csv": "hypsometry/237/unknown.csv"
+        "json": "hypsometry/237/lfu-by.json",
+        "csv": "hypsometry/237/lfu-by.csv"
       },
       "stats": {
         "max_depth": 11.15,

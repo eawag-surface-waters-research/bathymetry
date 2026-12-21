@@ -9,6 +9,8 @@ const config = {
   dataUrlAbsolute: new URL(dataUrl + "/", window.location.origin).href.replace(/\/$/, ""),
   repoUrl: "https://github.com/eawag-surface-waters-research/bathymetry",
   initialView: { longitude: 10.4, latitude: 46.7, zoom: 5.7 },
+  // Used instead of initialView on phones, where that zoom would cut off the lakes to the west and east
+  initialViewMobile: { bounds: [[5.6, 45.2], [14.8, 48.2]], fitBoundsOptions: { padding: 16 } },
 };
 
 export default config;

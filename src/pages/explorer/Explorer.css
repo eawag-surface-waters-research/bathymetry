@@ -11,7 +11,7 @@
 .brand .name { font-weight: 650; font-size: 1.08rem; letter-spacing: -0.01em; }
 .brand .about-link { font-size: 0.85rem; color: var(--muted); text-decoration: none; }
 .brand .about-link:hover { color: var(--highlight-dark); }
-.sheet-toggle { display: none; border: none; background: none; font-size: 1.1rem; }
+.mobile-fade-out, .map-button, .map-back-button, .mobile-only { display: none; }
 
 /* shared controls */
 .icon-button { border: none; background: none; padding: 4px; display: inline-flex; align-items: center; color: var(--muted); border-radius: 50%; }
@@ -184,16 +184,68 @@
 .api-url { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
 .api-url code { flex: 1; background: var(--background-color); padding: 6px 8px; border-radius: 8px; overflow-x: auto; white-space: nowrap; }
 
-/* mobile: map on top, panel as a bottom sheet */
+/* mobile: same structure as the alplakes-react home page. Fixed header, search card over a full-width
+   list, and a floating button that opens the map full screen (.map-open) */
 @media (max-width: 760px) {
-  .explorer { flex-direction: column-reverse; }
-  .panel { width: 100%; height: 50%; box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.12); border-radius: 16px 16px 0 0; transition: height 0.2s; }
-  .explorer.expanded .panel { height: 88%; }
-  .sheet-toggle { display: block; }
-  .toolbar { position: static; }
-  .sheet-backdrop { position: absolute; background: rgba(0, 0, 0, 0.25); }
+  .explorer { --header-height: 62px; --search-height: 106px; position: relative; }
+  .desktop-only { display: none; }
+  .mobile-only { display: inline; }
+
+  .panel { width: 100%; box-shadow: none; }
+  .brand { flex: none; height: var(--header-height); padding: 0 20px; background: var(--box-color); }
+  .brand .about-link { padding: 12px 0 12px 12px; font-size: 0.95rem; }
+
+  /* search card: the list scrolls underneath it */
+  .lake-list { position: relative; }
+  .list-top {
+    position: absolute; top: 0; left: 0; right: 0; z-index: 3; padding: 4px 10px 0;
+    background: rgba(255, 255, 255, 0.94); border-radius: 0 0 20px 20px; box-shadow: var(--bottom-shadow);
+  }
+  .search-box { background: var(--background-color); box-shadow: none; }
+  .toolbar { position: static; gap: 6px; margin: 10px 0; padding: 0 6px 0 0; }
+  .toolbar .results { order: 1; margin: 0 0 0 auto; }
+  .sf-button, .sort-pill { background: var(--background-color); border-radius: 22px; padding: 7px 12px; color: var(--text); }
+  .sf-button svg, .sort-pill svg { color: var(--highlight-color); }
+  .pills { padding-bottom: 10px; }
+
+  /* full-width rows */
+  .rows { margin: 0; padding: var(--search-height) 0 96px; border-radius: 0; box-shadow: none; }
+  .lake-list.with-pills .rows { padding-top: calc(var(--search-height) + 38px); }
+  .lake-row, .skeleton-rows .lake-row {
+    min-height: 66px; padding: 10px 16px 10px 20px; margin-bottom: 6px; border-radius: 0; box-shadow: var(--bottom-shadow);
+  }
+  .lake-row-title { flex-direction: column; align-items: stretch; gap: 3px; font-size: 1.125rem; font-weight: 500; }
+  .lake-row-country { font-size: 0.75rem; }
+  .lake-row-value { font-size: 0.95rem; }
+  .lake-row .lake-row-chevron { width: 14px; opacity: 1; margin-left: 0; transform: none; }
+  .empty { padding: 20px; }
+
+  .lake-panel { padding-bottom: 100px; }
+
+  .mobile-fade-out {
+    display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 120px; z-index: 1; pointer-events: none;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 100%);
+  }
+  .map-button {
+    display: inline-flex; align-items: center; gap: 10px; position: absolute; bottom: 32px; left: 50%; z-index: 2;
+    transform: translateX(-50%); border: none; border-radius: 22px; padding: 11px 22px;
+    background: var(--highlight-color); color: #fff; box-shadow: var(--box-shadow);
+  }
+
+  /* map: hidden with visibility, not display, so it keeps its size and can zoom to a lake before it is opened */
+  .map-area { position: absolute; top: var(--header-height); left: 0; right: 0; bottom: 0; z-index: 3; visibility: hidden; }
+  .explorer:not(.map-open) .map-area * { visibility: hidden; } /* MapLibre sets its attribution to visible */
+  .explorer.map-open .map-area { visibility: visible; }
+  .explorer.map-open .lake-list, .explorer.map-open .lake-panel, .explorer.map-open .map-button { visibility: hidden; }
+  .map-back-button {
+    display: inline-flex; align-items: center; justify-content: center; position: absolute; top: 12px; left: 12px;
+    width: 52px; height: 52px; border: none; border-radius: 50%; background: var(--box-color); box-shadow: var(--box-shadow);
+  }
+
+  /* sort & filter: bottom sheet */
+  .sheet-backdrop { background: rgba(0, 0, 0, 0.4); }
   .sheet {
-    top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 88%;
-    border-radius: 18px 18px 0 0; box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.18); animation: sheet-up 0.2s ease-out;
+    position: fixed; top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 75vh;
+    border-radius: 16px 16px 0 0; box-shadow: none; animation: sheet-up 0.2s ease-out;
   }
 }

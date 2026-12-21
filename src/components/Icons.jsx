@@ -11,6 +11,7 @@ export const SearchIcon = (p) => <Svg {...p}><circle cx="11" cy="11" r="7" /><pa
 export const CloseIcon = (p) => <Svg {...p}><path d="M6 6l12 12M18 6L6 18" /></Svg>;
 export const FilterIcon = (p) => <Svg {...p}><path d="M4 6h16M7 12h10M10 18h4" /></Svg>;
 export const BackIcon = (p) => <Svg {...p}><path d="M15 18l-6-6 6-6" /></Svg>;
+export const MapIcon = (p) => <Svg {...p}><path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5zM9 4v13.5M15 6.5V20" /></Svg>;
 export const ChevronIcon = (p) => <Svg {...p}><path d="M9 6l6 6-6 6" /></Svg>;
 export const SortIcon = ({ asc, ...p }) => (
   <Svg {...p}>{asc ? <path d="M12 19V5M6 11l6-6 6 6" /> : <path d="M12 5v14M6 13l6 6 6-6" />}</Svg>

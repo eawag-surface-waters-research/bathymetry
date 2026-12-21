@@ -17,7 +17,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "unibs"
   ],
   "centroid": [
     10.07035,
@@ -31,17 +31,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "unibs",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
-        "url": null
+        "id": "unibs",
+        "name": "University of Brescia",
+        "url": "https://www.unibs.it"
       },
+      "citation": "Università degli Studi di Brescia",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/220/unknown.json",
-        "csv": "hypsometry/220/unknown.csv"
+        "json": "hypsometry/220/unibs.json",
+        "csv": "hypsometry/220/unibs.csv"
       },
       "stats": {
         "max_depth": 264.0,

@@ -10,6 +10,7 @@ import "./LakeMap.css";
 const ACCENT = "#2a6fb0";
 const NONE = -1;
 const FADE_MS = 600;
+const isMobile = () => window.matchMedia("(max-width: 760px)").matches; // same breakpoint as Explorer.css
 
 export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, hoverId, onHover, onSelect }) {
   const mapRef = useRef(null);
@@ -44,6 +45,12 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
     const [w, s, e, n] = selected.bbox;
     mapRef.current.fitBounds([[w, s], [e, n]], { padding: 60, duration: 900, maxZoom: 14 });
   }, [loaded, selected]);
+
+  // A depth or name read for the previous lake no longer applies
+  useEffect(() => {
+    depthRequest.current++;
+    setTooltip(null);
+  }, [selectedId]);
 
   // Fade the hillshade in once a DEM is known for the selected lake
   useEffect(() => {
@@ -104,7 +111,7 @@ export default function LakeMap({ lakes, outlines, visibleIds, selected, dem, ho
     <div className="lake-map">
       <Map
         ref={mapRef}
-        initialViewState={config.initialView}
+        initialViewState={isMobile() ? config.initialViewMobile : config.initialView}
         mapStyle={mapStyle}
         interactiveLayerIds={["lake-fill", "lake-points"]}
         onLoad={() => setLoaded(true)}

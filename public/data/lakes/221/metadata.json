@@ -18,7 +18,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "unipv"
   ],
   "centroid": [
     9.25933,
@@ -32,17 +32,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "unipv",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
-        "url": null
+        "id": "unipv",
+        "name": "University of Pavia",
+        "url": "https://www.unipv.it"
       },
+      "citation": "Università degli Studi di Pavia",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/221/unknown.json",
-        "csv": "hypsometry/221/unknown.csv"
+        "json": "hypsometry/221/unipv.json",
+        "csv": "hypsometry/221/unipv.csv"
       },
       "stats": {
         "max_depth": 426.0,

@@ -8,10 +8,10 @@ outline:
   eu_hydro:
   - IW35015238
 datasets:
-- id: unknown
+- id: lfu-by
   type: hypsometry
   default: true
-  provider: unknown
+  provider: lfu-by
   format: datalakes
   source: raw/hypsometry/datalakes/227.json
-  citation: null
+  citation: Bayerisches Landesamt für Umwelt (LfU)

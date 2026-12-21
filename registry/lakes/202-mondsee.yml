@@ -8,10 +8,10 @@ outline:
   eu_hydro:
   - IW35015360
 datasets:
-- id: unknown
+- id: land-ooe-bmlrt
   type: hypsometry
   default: true
-  provider: unknown
+  provider: land-ooe-bmlrt
   format: datalakes
   source: raw/hypsometry/datalakes/202.json
-  citation: null
+  citation: Commissioned by Land Oberösterreich and Bundesministerium für Landwirtschaft, Regionen und Tourismus (BMLRT)

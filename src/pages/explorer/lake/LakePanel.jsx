@@ -89,7 +89,8 @@ export default function LakePanel({ lake, meta, error, onBack }) {
       {dem && (
         <div className="hint">
           <InfoIcon size={16} />
-          <span>Hover over the lake on the map to read the depth (tap on touch screens).</span>
+          <span className="desktop-only">Hover over the lake on the map to read the depth (tap on touch screens).</span>
+          <span className="mobile-only">Open the map and tap the lake to read the depth.</span>
         </div>
       )}
 
@@ -128,7 +129,7 @@ export default function LakePanel({ lake, meta, error, onBack }) {
                   {d.provider.url ? <a href={d.provider.url} target="_blank" rel="noreferrer">{d.provider.name}</a> : d.provider.name}
                 </div>
                 {d.citation && d.citation !== d.provider.name && <div className="citation">{d.citation}</div>}
-                <div className="fine">Licence: {d.licence || "unspecified"}</div>
+                {d.licence && d.licence !== "unspecified" && <div className="fine">Licence: {d.licence}</div>}
               </li>
             ))}
           </ul>

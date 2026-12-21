@@ -15,7 +15,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "land-ooe-bml"
   ],
   "centroid": [
     13.79628,
@@ -29,17 +29,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "land-ooe-bml",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
+        "id": "land-ooe-bml",
+        "name": "Land Oberösterreich & BML, Austria",
         "url": null
       },
+      "citation": "Commissioned by Amt der Oö. Landesregierung, Direktion Umwelt und Wasserwirtschaft, and Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft (BML)",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/216/unknown.json",
-        "csv": "hypsometry/216/unknown.csv"
+        "json": "hypsometry/216/land-ooe-bml.json",
+        "csv": "hypsometry/216/land-ooe-bml.csv"
       },
       "stats": {
         "max_depth": 185.0,

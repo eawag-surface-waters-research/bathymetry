@@ -15,7 +15,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "mope-si"
   ],
   "centroid": [
     14.09395,
@@ -29,17 +29,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "mope-si",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
+        "id": "mope-si",
+        "name": "MOPE, Republic of Slovenia",
         "url": null
       },
+      "citation": "Republika Slovenija, Ministrstvo za okolje, podnebje in energijo",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/201/unknown.json",
-        "csv": "hypsometry/201/unknown.csv"
+        "json": "hypsometry/201/mope-si.json",
+        "csv": "hypsometry/201/mope-si.csv"
       },
       "stats": {
         "max_depth": 30.0,

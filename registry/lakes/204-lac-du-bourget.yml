@@ -8,10 +8,10 @@ outline:
   eu_hydro:
   - IW11005240
 datasets:
-- id: unknown
+- id: ola-inrae
   type: hypsometry
   default: true
-  provider: unknown
+  provider: ola-inrae
   format: datalakes
   source: raw/hypsometry/datalakes/204.json
-  citation: null
+  citation: Observatory on LAkes (OLA), INRAE CARRTEL, Thonon-les-Bains

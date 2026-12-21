@@ -17,7 +17,7 @@
   "has_dem": false,
   "has_3d_download": false,
   "providers": [
-    "unknown"
+    "unitn"
   ],
   "centroid": [
     11.24163,
@@ -31,17 +31,18 @@
   ],
   "datasets": [
     {
-      "id": "unknown",
+      "id": "unitn",
       "type": "hypsometry",
       "provider": {
-        "id": "unknown",
-        "name": "Unknown (from Datalakes)",
-        "url": null
+        "id": "unitn",
+        "name": "University of Trento",
+        "url": "https://www.unitn.it"
       },
+      "citation": "Università degli Studi di Trento",
       "licence": "unspecified",
       "files": {
-        "json": "hypsometry/189/unknown.json",
-        "csv": "hypsometry/189/unknown.csv"
+        "json": "hypsometry/189/unitn.json",
+        "csv": "hypsometry/189/unitn.csv"
       },
       "stats": {
         "max_depth": 48.0,

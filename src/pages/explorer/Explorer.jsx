@@ -5,6 +5,7 @@ import { filterLakes, filtersToParams, parseFilters, sortLakes } from "../../uti
 import LakeMap from "./map/LakeMap";
 import LakeList, { LakeListSkeleton } from "./sidebar/LakeList";
 import LakePanel from "./lake/LakePanel";
+import { BackIcon, MapIcon } from "../../components/Icons";
 import "./Explorer.css";
 
 export default function Explorer() {
@@ -20,7 +21,7 @@ export default function Explorer() {
   const [hoverId, setHoverId] = useState(null);
   const [meta, setMeta] = useState(null);
   const [metaError, setMetaError] = useState(null);
-  const [expanded, setExpanded] = useState(false);
+  const [mapOpen, setMapOpen] = useState(false); // mobile only: map shown full screen over the list / lake
   const scrollRef = useRef(0);
 
   useEffect(() => {
@@ -63,7 +64,9 @@ export default function Explorer() {
   const onSelect = useCallback(
     (lakeId) => {
       const lake = lakes.find((l) => l.id === lakeId);
-      if (lake) navigate({ pathname: `/lake/${lake.id}/${lake.slug}`, search: searchParams.toString() });
+      if (!lake) return;
+      setMapOpen(false);
+      navigate({ pathname: `/lake/${lake.id}/${lake.slug}`, search: searchParams.toString() });
     },
     [lakes, navigate, searchParams]
   );
@@ -72,17 +75,14 @@ export default function Explorer() {
   const dem = meta && meta.id === selectedId ? meta.datasets.find((d) => d.type === "dem") || null : null;
 
   return (
-    <div className={`explorer${selected ? " has-selection" : ""}${expanded ? " expanded" : ""}`}>
+    <div className={`explorer${selected ? " has-selection" : ""}${mapOpen ? " map-open" : ""}`}>
       <aside className="panel">
         <div className="brand">
-          <Link to="/" className="title" onClick={() => { scrollRef.current = 0; }}>
+          <Link to="/" className="title" onClick={() => { scrollRef.current = 0; setMapOpen(false); }}>
             <img src="/favicon.svg" alt="" width="22" height="22" />
             <span className="name">Lake Bathymetry</span>
           </Link>
           <Link to="/about" className="about-link">About</Link>
-          <button className="sheet-toggle" onClick={() => setExpanded((v) => !v)} aria-label="Expand panel">
-            {expanded ? "▾" : "▴"}
-          </button>
         </div>
         {error && <p className="error">Could not load the lake catalogue: {error}</p>}
         {!catalogue && !error && <LakeListSkeleton />}
@@ -113,6 +113,8 @@ export default function Explorer() {
             scrollRef={scrollRef}
           />
         )}
+        <div className="mobile-fade-out" />
+        <button className="map-button" onClick={() => setMapOpen(true)}>Map <MapIcon size={16} /></button>
       </aside>
       <main className="map-area">
         <LakeMap
@@ -125,6 +127,9 @@ export default function Explorer() {
           onHover={setHoverId}
           onSelect={onSelect}
         />
+        <button className="map-back-button" onClick={() => setMapOpen(false)} aria-label="Close map">
+          <BackIcon size={24} />
+        </button>
       </main>
     </div>
   );
